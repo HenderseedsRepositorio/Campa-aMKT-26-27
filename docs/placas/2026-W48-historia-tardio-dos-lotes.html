@@ -10,43 +10,28 @@
 <link rel="stylesheet" href="2026-W48-tardio.css">
 <style>
 body { margin: 0; background: #05070d; display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 16px; }
-#h2l { --dur-cam: 12s; }
-#h2l .zona { text-shadow: none; }
-#h2l .zona { top: 250px; left: 70px; right: 70px; }
+#h2l .cam-h2l { transform: translate(300.3px, 174.8px) scale(.8); }
+@keyframes h2lc { from { transform: translate(300.3px, 174.8px) scale(.8); } to { transform: translate(300.3px, 174.8px) scale(.84); } }
+#h2l.play .cam-h2l { animation: h2lc 12s linear both; }
+#h2l .zona { top: 240px; left: 70px; right: 70px; }
 #h2l .tt-hook { font-size: 100px; margin-top: 22px; }
-#h2l .par { position: absolute; left: 70px; right: 70px; z-index: 3; }
-#h2l .par .para { margin-bottom: 12px !important; display: inline-flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 500 26px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: #0A0F1B; background: var(--amber); padding: 12px 16px; border-radius: 8px; }
-#h2l .etiqueta { padding: 24px 32px 14px; outline-offset: -12px; }
-#h2l .etiqueta .nm { font-size: 92px; margin-top: 6px; }
-#h2l .etiqueta .tc { font-size: 26px; }
-#h2l .etiqueta dl { margin-top: 12px; }
-#h2l .etiqueta dl div { padding: 12px 0 4px; }
-#h2l .etiqueta dd { font-size: 30px; }
-#h2l .p1 { top: 505px; } #h2l .p1 .etiqueta { --rot: -1.2deg; }
-#h2l .p2 { top: 935px; } #h2l .p2 .etiqueta { --rot: 1deg; }
-#h2l .sello-tardio { font-size: 28px; }
-.cta-hist { position: absolute; left: 70px; right: 70px; top: 1372px; z-index: 4; padding: 34px 38px; border-radius: 28px; background: rgba(8, 12, 22, .88); border: 1.5px solid var(--line-2); box-shadow: 0 30px 70px rgba(0,0,0,.5); }
-.cta-hist .cta { font-size: 46px; }
-.cta-hist .cta svg { width: 50px; height: 50px; }
-.cta-hist .cta2 { margin-top: 10px; font: 500 32px/1.3 var(--f-sans); color: var(--txt-2); }
-.cta-hist .cta2 b { color: var(--txt); }
-.cta-hist .fila { display: flex; align-items: center; justify-content: space-between; margin-top: 24px; }
-.cta-hist .boton-wa { font-size: 44px; padding: 20px 32px 20px 24px; }
-.cta-hist .boton-wa svg { width: 48px; height: 48px; }
-.cta-hist .nid { height: 62px; }
-
-/* v2 (30/11): registro "papel" — crema, para que las historias no repitan el atardecer de los reels */
-#h2l .papel { position: absolute; inset: 0; pointer-events: none; opacity: .5; mix-blend-mode: multiply;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .47  0 0 0 0 .36  0 0 0 .22 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>"); }
-#h2l .tt-hook { color: #0D1B33; }
-#h2l .tt-hook .hl { color: #C97A00; }
-#h2l .kicker { color: #A86400; }
-#h2l .par .para { background: #0D2D5E; color: #F6F4EE; }
-#h2l .etiqueta { box-shadow: 0 26px 50px rgba(43, 29, 16, .28), 0 4px 10px rgba(43, 29, 16, .18); }
-#h2l .cta-hist { --txt: #F2F5FA; --txt-2: #B4C1D6; --line-2: rgba(255,255,255,.22); background: #0A1428; border-top: 4px solid var(--amber); }
-#h2l .cta-hist .cta svg { color: var(--amber); }
-#h2l .marca-fija { top: 120px; right: 70px; }
-#h2l .marca-fija img { height: 64px; filter: none; opacity: 1; }
+#h2l .pin { position: absolute; left: 70px; right: 70px; z-index: 4; }
+#h2l .rot-lote { display: none; }
+#h2l .pa { top: 650px; } #h2l .pb { top: 1150px; }
+#h2l .mini { padding: 20px 26px; gap: 18px; }
+#h2l .mini .nm { font-size: 64px; }
+#h2l .mini .tx { font-size: 28px; }
+#h2l .pin .para { display: inline-flex; margin-bottom: 12px; font: 500 26px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: #0A0F1B; background: var(--amber); padding: 12px 16px; border-radius: 8px; }
+#h2l .pin .para.claro { background: #FFD27A; }
+#h2l .pa .mini { border-left-color: var(--amber); }
+#h2l .cta-hist { position: absolute; left: 70px; right: 70px; top: 1555px; z-index: 4; padding: 30px 34px; border-radius: 28px; background: rgba(8, 12, 22, .92); border: 1.5px solid var(--line-2); border-top: 4px solid var(--amber); box-shadow: 0 30px 70px rgba(0,0,0,.5); }
+#h2l .cta-hist .cta { font-size: 44px; }
+#h2l .cta-hist { padding: 24px 30px; }
+#h2l .cta-hist .cta svg { width: 52px; height: 52px; color: var(--amber); }
+#h2l .cta-hist .fila { display: flex; align-items: center; justify-content: space-between; margin-top: 22px; }
+#h2l .cta-hist .boton-wa { font-size: 46px; padding: 20px 32px 20px 24px; }
+#h2l .cta-hist .boton-wa svg { width: 50px; height: 50px; }
+#h2l .cta-hist .nid { height: 62px; }
 </style>
 </head>
 <body>
@@ -59,65 +44,81 @@ body { margin: 0; background: #05070d; display: flex; flex-direction: column; al
 <script type="application/json" class="hs-meta">
 {
   "id": "historia-tardio-dos-lotes",
-  "concepto": "Historia · Tardío: dos híbridos, dos lotes",
+  "concepto": "Historia · El tardío se decide lote por lote (v3)",
   "pilar": "Maíz tardío 26/27",
   "semana": "2026-W48",
   "fecha": "jue 26/11 (mismo día que el reel del NS 7765) y de nuevo el mar 01/12",
-  "porque": "Resume la decisión del tardío en una pantalla: NS 7765 para el mejor lote, NS 7624 CL para el lote sucio. Posicionamiento por lote, no ranking de rinde. Sirve como historia de Instagram y como Estado de WhatsApp.",
+  "porque": "Resume la serie en una pantalla: el mapa de lotes con el Lote A → NS 7765 VIPTERA3 y el Lote B (malezas marcadas) → NS 7624 VIPTERA3 CL. Posicionamiento por lote, no ranking de rinde. Sirve como historia de Instagram y como Estado de WhatsApp.",
   "pauta": "No.",
   "hashtags": "—",
   "caption": "Historia (sin caption). Poné el sticker de ENLACE de Instagram encima del botón verde → wa.me/5492314530691 (texto del sticker: 'Escribinos'). En WhatsApp Estados va tal cual.",
   "fuentes": "Marbetes NS 7765 VIPTERA3 (MR 118, Quebrado 1, 'excelente adaptación en fechas de siembra tardías') y NS 7624 VIPTERA3 CL (ciclo corto, MR 117, 3 herramientas herbicidas). Nidera 26/27.",
   "opciones": [
-    { "slide": "h2l", "nombre": "Historia 9:16 · 10 s (MP4) + JPG", "nota": "v2: fondo papel crema (no repite el atardecer de los reels). Las dos etiquetas caen una tras otra y se estampan los sellos." }
+    { "slide": "h2l", "nombre": "Historia 9:16 · 10 s (MP4) + JPG", "nota": "v3: mapa aéreo de lotes (fotos reales de la zona): Lote A → NS 7765, Lote B (malezas marcadas) → NS 7624 CL." }
   ]
 }
 </script>
 
-<section class="slide hs story anim light" id="h2l" data-name="2026-W48-historia-tardio-dos-lotes" data-dur="10" data-hold="3">
-  <div class="bg"></div><div class="papel"></div>
+<section class="slide hs story anim" id="h2l" data-name="2026-W48-historia-tardio-dos-lotes" data-dur="10" data-hold="3">
+  <div class="mapa-wrap">
+    <div class="mapa-cam cam-h2l">
+      <div class="mapa">
+        <img class="foto" src="../assets/fotos/mapa-lotes-tardio.jpg" alt="">
+        <div class="tinte"></div>
+        <svg class="capa" viewBox="0 0 2460 3150" aria-hidden="true">
+        <g class="maleza io-pop" style="--d:2.40s;--o:999s"><circle cx="851" cy="1954" r="34"/><line x1="835" y1="1938" x2="867" y2="1970"/><line x1="867" y1="1938" x2="835" y2="1970"/></g>
+        <g class="maleza io-pop" style="--d:2.48s;--o:999s"><circle cx="924" cy="1849" r="34"/><line x1="908" y1="1833" x2="940" y2="1865"/><line x1="940" y1="1833" x2="908" y2="1865"/></g>
+        <g class="maleza io-pop" style="--d:2.56s;--o:999s"><circle cx="594" cy="1896" r="34"/><line x1="578" y1="1880" x2="610" y2="1912"/><line x1="610" y1="1880" x2="578" y2="1912"/></g>
+        <g class="maleza io-pop" style="--d:2.64s;--o:999s"><circle cx="894" cy="1859" r="34"/><line x1="878" y1="1843" x2="910" y2="1875"/><line x1="910" y1="1843" x2="878" y2="1875"/></g>
+        <g class="maleza io-pop" style="--d:2.72s;--o:999s"><circle cx="1039" cy="2019" r="34"/><line x1="1023" y1="2003" x2="1055" y2="2035"/><line x1="1055" y1="2003" x2="1023" y2="2035"/></g>
+        <g class="maleza io-pop" style="--d:2.80s;--o:999s"><circle cx="558" cy="1888" r="34"/><line x1="542" y1="1872" x2="574" y2="1904"/><line x1="574" y1="1872" x2="542" y2="1904"/></g>
+        <g class="maleza io-pop" style="--d:2.88s;--o:999s"><circle cx="964" cy="2228" r="34"/><line x1="948" y1="2212" x2="980" y2="2244"/><line x1="980" y1="2212" x2="948" y2="2244"/></g>
+        <g class="maleza io-pop" style="--d:2.96s;--o:999s"><circle cx="591" cy="2046" r="34"/><line x1="575" y1="2030" x2="607" y2="2062"/><line x1="607" y1="2030" x2="575" y2="2062"/></g>
+        <g class="maleza io-pop" style="--d:3.04s;--o:999s"><circle cx="612" cy="2234" r="34"/><line x1="596" y1="2218" x2="628" y2="2250"/><line x1="628" y1="2218" x2="596" y2="2250"/></g>
+        <rect class="lote a-draw" style="--d:.3s" x="452" y="928" width="776" height="700" rx="10" pathLength="1000"/>
+        <rect class="lote b a-draw" style="--d:.7s" x="452" y="1678" width="776" height="700" rx="10"/>
+        </svg>
+        <div class="rot-lote a-pop" style="left:470px;top:1540px;--d:0.9s"><i></i>Lote A</div>
+        <div class="rot-lote claro a-pop" style="left:470px;top:1700px;--d:1.2s"><i></i>Lote B</div>
+      </div>
+    </div>
+  </div>
+  <div class="hud">
+    <div class="grilla"></div><div class="velo-arriba"></div><div class="velo-abajo"></div>
+    <div class="esq a"></div><div class="esq b"></div><div class="esq c"></div><div class="esq d"></div>
+    <div class="scan"></div>
+    
+    <div class="ej">Ejemplo</div>
+  </div>
   <div class="topbar"></div>
-  <div class="marca-fija"><img src="../assets/logo-hs-navy-hd.png" alt="HenderSeeds"></div>
-  <div class="zona">
-    <div class="kicker"><span class="led"></span>Maíz tardío · 26/27</div>
-    <h1 class="tt-hook a-hook">Dos híbridos,<br><span class="hl">dos lotes.</span></h1>
-  </div>
-  <div class="par p1">
-    <div class="para a-up" style="--d:.5s">Para tu mejor lote</div>
-    <div class="etiqueta a-etq" style="--d:.7s">
-      <div class="tp">Nidera Semillas · Maíz</div>
-      <div class="nm">NS 7765</div>
-      <div class="tc">VIPTERA3</div>
-      <dl>
-        <div><dt>Marbete</dt><dd>Máximo potencial</dd></div>
-        <div><dt>Ciclo</dt><dd>MR 118</dd></div>
-        <div><dt>Quebrado</dt><dd>1 · excelente</dd></div>
-      </dl>
-      <div class="sello-tardio a-sello" style="--d:1.6s">Tardío ✓</div>
+  <div class="marca-fija"><img src="../assets/logo-hs-blanco-hd.png" alt="HenderSeeds"></div>
+  <div class="scene s0" style="--in:-1s">
+    <div class="zona sombra-txt">
+      <div class="kicker"><span class="led"></span>Maíz tardío · Recomendación Asista</div>
+      <h1 class="tt-hook a-hook">El tardío se decide <span class="hl">lote por lote.</span></h1>
     </div>
-  </div>
-  <div class="par p2">
-    <div class="para a-up" style="--d:2.0s">Para el lote sucio</div>
-    <div class="etiqueta a-etq" style="--d:2.2s">
-      <div class="tp">Nidera Semillas · Maíz</div>
-      <div class="nm">NS 7624</div>
-      <div class="tc">VIPTERA3 CL</div>
-      <dl>
-        <div><dt>Ciclo</dt><dd>Corto · MR 117</dd></div>
-        <div><dt>Herbicidas</dt><dd>3 herramientas</dd></div>
-        <div><dt>Quebrado</dt><dd>2</dd></div>
-      </dl>
-      <div class="sello-tardio a-sello" style="--d:3.1s">Tardío ✓</div>
+    <div class="pin pa a-up" style="--d:1.1s">
+      <div class="para">Lote A · Tu mejor ambiente</div>
+      <div class="mini" style="--d:1.1s">
+        <div><div class="nm">NS 7765</div><span class="tc2">VIPTERA3</span></div>
+        <div class="tx"><b>Máximo potencial y estabilidad</b>, con excelente adaptación en tardía.</div>
+      </div>
     </div>
-  </div>
-  <div class="cta-hist a-up" style="--d:3.7s">
-      <div class="cta"><svg><use href="#hs-dm"/></svg><span>Pasamos por tu lote.</span></div>
-      <p class="cta2">Mandanos un <b>DM</b> o escribinos al <b>WhatsApp</b>.</p>
+    <div class="pin pb a-up" style="--d:1.9s">
+      <div class="para claro">Lote B · Viene sucio</div>
+      <div class="mini" style="--d:1.9s">
+        <div><div class="nm">NS 7624</div><span class="tc2">VIPTERA3 CL</span></div>
+        <div class="tx"><b>Ciclo corto</b> y <b>3 herramientas herbicidas</b>.</div>
+      </div>
+    </div>
+    <div class="cta-hist a-up" style="--d:3.0s">
+      <div class="cta"><svg><use href="#hs-dm"/></svg><span>Te lo armamos lote por lote.</span></div>
       <div class="fila">
         <div class="boton-wa"><svg><use href="#hs-wa"/></svg>2314 53-0691</div>
         <img class="nid" src="../assets/logo-nidera-negativo.png" alt="Nidera Semillas">
       </div>
     </div>
+  </div>
 </section>
 
 <script src="../assets/hs-anim.js"></script>

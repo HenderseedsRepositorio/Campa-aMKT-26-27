@@ -11,6 +11,9 @@
 <style>
 body { margin: 0; background: #05070d; display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 16px; }
 #hch { --dur-cam: 13s; }
+#hch .cam-hch { transform: translate(300.3px, 174.8px) scale(.8); }
+#hch .velo-fin { background: rgba(5, 8, 16, .55); z-index: 1; }
+#hch .zona, #hch .chat, #hch .cta-hist { z-index: 4; }
 #hch .zona { top: 240px; left: 70px; right: 70px; }
 #hch .chat { left: 56px; right: 56px; top: 320px; }
 #hch .chat-top .av { background: var(--amber); }
@@ -55,11 +58,22 @@ body { margin: 0; background: #05070d; display: flex; flex-direction: column; al
 </script>
 
 <section class="slide hs story anim" id="hch" data-name="2026-W48-historia-tardio-chat" data-dur="12" data-hold="3">
-  <div class="escena-lote">
-    <div class="cielo"></div><div class="sol"></div><div class="disco"></div>
-    <div class="campo"><div class="suelo"></div></div>
-    <div class="luz"></div><div class="bruma"></div><div class="flare2"></div><div class="flare"></div><div class="polen"><i style="--x:560px;--y:420px;--s:8px;--t:7s;--d:-1s;--dx:40px"></i><i style="--x:640px;--y:360px;--s:11px;--t:8s;--d:-3s;--dx:-30px"></i><i style="--x:700px;--y:470px;--s:7px;--t:6.5s;--d:-2s;--dx:24px"></i><i style="--x:780px;--y:300px;--s:9px;--t:9s;--d:-5s;--dx:36px"></i><i style="--x:860px;--y:430px;--s:12px;--t:7.5s;--d:-4s;--dx:-20px"></i><i style="--x:500px;--y:330px;--s:7px;--t:8.5s;--d:-6s;--dx:30px"></i><i style="--x:930px;--y:380px;--s:8px;--t:6s;--d:-1.5s;--dx:-36px"></i><i style="--x:620px;--y:500px;--s:10px;--t:9.5s;--d:-7s;--dx:18px"></i><i style="--x:740px;--y:250px;--s:7px;--t:7s;--d:-2.5s;--dx:28px"></i><i style="--x:820px;--y:520px;--s:9px;--t:8s;--d:-3.5s;--dx:-26px"></i><i style="--x:450px;--y:460px;--s:8px;--t:7.2s;--d:-4.5s;--dx:22px"></i><i style="--x:980px;--y:300px;--s:10px;--t:8.8s;--d:-0.5s;--dx:-18px"></i></div><div class="velo"></div><div class="vineta"></div><div class="grano"></div>
+  <div class="mapa-wrap">
+    <div class="mapa-cam cam-hch">
+      <div class="mapa">
+        <img class="foto" src="../assets/fotos/mapa-lotes-tardio.jpg" alt="">
+        <div class="tinte"></div>
+        <svg class="capa" viewBox="0 0 2460 3150" aria-hidden="true">
+        
+        <rect class="lote" style="--d:.3s" x="452" y="928" width="776" height="700" rx="10" pathLength="1000"/>
+        <rect class="lote b" style="--d:.7s" x="452" y="1678" width="776" height="700" rx="10"/>
+        </svg>
+        <div class="rot-lote" style="left:470px;top:1540px;--d:0.9s"><i></i>Lote A</div>
+        <div class="rot-lote claro" style="left:470px;top:1700px;--d:1.2s"><i></i>Lote B</div>
+      </div>
+    </div>
   </div>
+  <div class="velo-fin"></div>
   <div class="topbar"></div>
   <div class="zona sombra-txt">
     <div class="kicker"><span class="led"></span>Maíz tardío · Así se arranca</div>

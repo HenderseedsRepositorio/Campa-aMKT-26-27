@@ -1,51 +1,52 @@
-# Post 01 — Reel: Tardío en tu mejor lote (NS 7765 VIPTERA3)
+# Post 01 — Reel: El tardío se decide lote por lote (NS 7765 VIPTERA3)
 
-- **Semana:** 2026-W48 · publicación: **jue 26/11/2026, 19–21 h**
-- **Pilar:** maíz tardío 26/27
+- **Semana:** 2026-W49 · publicación: **lo antes posible (lun 30/11 o mar 01/12), 19–21 h** — el tardío se empuja hasta el 05/12
+- **Pilar:** maíz tardío 26/27 · servicio (Recomendación Asista, Experiencia Nidera)
 - **Formato:** reel 9:16 · 12 s → [`docs/placas/2026-W48-reel-ns7765-tardio.html`](../../docs/placas/2026-W48-reel-ns7765-tardio.html)
   · MP4: `docs/placas/video/2026-W48-reel-ns7765-tardio.mp4` · tapa: `docs/placas/video/2026-W48-reel-ns7765-tardio-tapa.jpg`
-- **Objetivo:** conversaciones por DM/WhatsApp de productores con lote para tardío (empuje hasta el 05/12).
+- **Objetivo:** conversaciones por DM/WhatsApp de productores con lote para tardío.
 - **Pauta:** opcional → brief: [`meta-ads/briefs/2026-W48-maiz-tardio.md`](../../meta-ads/briefs/2026-W48-maiz-tardio.md)
 
 ## Copy (Instagram/Facebook)
-> Tardío en tu mejor lote: NS 7765 VIPTERA3. 🌽
+> El tardío se decide lote por lote. 🌽
 >
-> Su marbete lo dice claro: máximo potencial y estabilidad, con excelente adaptación en siembras tardías.
+> En tu mejor ambiente: NS 7765 VIPTERA3. Su marbete dice máximo potencial y estabilidad, con excelente adaptación en siembras tardías. Quebrado 1.
 >
-> Quebrado 1, la mejor nota de la escala. Roya 2. Viptera 3 para lepidópteros. MR 118.
+> Si el lote viene sucio, ahí va NS 7624 VIPTERA3 CL: ciclo corto y 3 herramientas herbicidas.
 >
-> Pasamos por tu lote y lo definimos con vos. Mandanos un DM o escribinos al WhatsApp 📲 wa.me/5492314530691
+> Con la Recomendación Asista te armamos el tardío lote por lote. Pasamos por tu lote: mandanos un DM o escribinos al WhatsApp 📲 wa.me/5492314530691
 
-## Pieza visual (v2, 30/11)
-Serie "Tardío 26/27": lote **real** de la zona (foto de implantación de maíz, oct 2026) en perspectiva bajo un
-cielo de atardecer, con cámara que avanza y se acerca, polvo a contraluz y grano de película. Logo fijo arriba a la
-derecha. **12 s, ritmo de video:** cada corte lleva una barrida ámbar.
-1. **0–2,3 s (todo visible desde el cuadro 0):** "Tardío en tu **mejor lote.**" + la etiqueta de bolsa kraft
-   (NS 7765 · VIPTERA3 · MR 118 · Temprana y tardía · Semidentado) al centro; a los 0,9 s cae el sello rojo "TARDÍO ✓".
-2. **2,4–4,9 s:** la frase del marbete en grande, línea por línea: "Excelente / adaptación en / **siembras tardías.**"
-   + chip NS 7765 VIPTERA3 · Marbete Nidera 26/27.
-3. **5,0–7,9 s:** un "1" gigante ámbar: **Quebrado 1**, "la mejor nota de la escala del marbete"; la regla 1–9 con
-   el marcador que viaja de 9 a 1.
-4. **8,0–13,5 s:** cierre que recuerda el producto ("NS 7765 VIPTERA3 · Maíz tardío"), logo, "Pasamos por tu lote.",
-   "Mandanos un DM o escribinos al WhatsApp.", botón verde 2314 53-0691, sello Nidera RED.IN.
-- **Audio:** sale mudo; sumá en Instagram un instrumental con pulso. Cortes a los 2,1 · 4,8 · 7,8 s.
-- **Tapa:** subí `…-tapa.jpg` como portada (todo entra en el recorte 3:4 de la grilla).
-- v1 (15 s, más lenta) quedó en el historial de git (commit 8d8e97a).
+## Pieza visual (v3, 30/11 — concepto "lote por lote")
+Ya no mostramos solo la bolsa: mostramos el **servicio**. Un mapa aéreo de lotes armado con fotos reales de la zona
+(implantación de maíz, oct 2026), con estética de mapa técnico: tinte navy, grilla ámbar, esquinas de visor, línea de
+escaneo y la marca **EJEMPLO** (los lotes son ilustrativos). Logo fijo arriba a la derecha.
+1. **0–2,3 s (visible desde el cuadro 0):** "El tardío se decide **lote por lote.**" sobre el mapa; pasa la línea de
+   escaneo y se dibujan los contornos del Lote A (ámbar) y del Lote B (punteado).
+2. **2,3–6,4 s:** la cámara vuela al **Lote A · Tu mejor ambiente**; el resto del campo se apaga. Cae la etiqueta de bolsa
+   NS 7765 VIPTERA3 (Máximo potencial · Tardío: excelente adaptación · Quebrado 1) y el sello "TARDÍO ✓".
+3. **6,5–9 s:** la cámara pasa al **Lote B · Viene sucio**: aparecen las malezas marcadas y la tarjeta NS 7624 VIPTERA3 CL
+   (ciclo corto y 3 herramientas herbicidas).
+4. **9–13,5 s:** barrida ámbar y cierre: "Te lo armamos lote por lote." · "Pasamos por tu lote. Mandanos un DM o escribinos
+   al WhatsApp." · botón verde 2314 53-0691 · sello Nidera RED.IN.
+- **Audio:** sale mudo; sumá en Instagram un instrumental con pulso.
+- **Tapa:** `…-tapa.jpg` (el mapa con los dos lotes + NS 7765).
+- Versiones anteriores (v1 atardecer 15 s, v2 atardecer 12 s) en el historial de git.
 
 ## Hashtags (máx 8)
-#Henderseeds #Nidera #Maiz2627 #MaizTardio #VIPTERA3 #NS7765 #Henderson #Daireaux
+#Henderseeds #Nidera #Maiz2627 #MaizTardio #NS7765 #NS7624 #Henderson #Daireaux
 
 ## CTA
 📲 "Pasamos por tu lote. Mandanos un DM o escribinos al WhatsApp" — wa.me/5492314530691
 
 ## Fuentes de los datos usados
-- Marbete oficial NS 7765 VIPTERA3, Nidera 26/27 (`contexto/marbetes/NS7765VIP3.pdf`): "Máximo potencial de rendimiento
-  y estabilidad en fechas de siembra tempranas con excelente adaptación en fechas de siembra tardías". MR 118,
-  semidentado, Viptera 3. Quebrado 1, Roya 2 (escala 1 excelente – 9 deficiente).
-- Sin kg/ha ni comparaciones de ensayo (regla del equipo 25/09: en maíz no se muestran números de ensayo).
+- Marbete NS 7765 VIPTERA3, Nidera 26/27 (`contexto/marbetes/NS7765VIP3.pdf`): "Máximo potencial de rendimiento y
+  estabilidad en fechas de siembra tempranas con excelente adaptación en fechas de siembra tardías". MR 118, Quebrado 1.
+- Marbete NS 7624 VIPTERA3 CL (`contexto/marbetes/NS7624VIPTERA3CL.pdf`): ciclo corto, 3 herramientas herbicidas.
+- Recomendación Asista / Experiencia Nidera: oferta "Plan de Campaña HenderSeeds" (`CLAUDE.md`).
+- Sin kg/ha ni comparaciones de ensayo (regla del equipo 25/09).
 
 ## Estado
-- [x] ✍️ Borrador (25/11)
+- [x] ✍️ Borrador (25/11) · v3 (30/11)
 - [ ] ✅ Aprobado
 - [ ] 📤 Publicado → link:
 - [ ] 📣 Pautado → brief:

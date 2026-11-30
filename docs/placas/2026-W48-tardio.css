@@ -184,3 +184,69 @@
 .hs .cierre2 .boton-wa { font-size: 52px; padding: 24px 38px 24px 28px; }
 .hs .cierre2 .boton-wa svg { width: 56px; height: 56px; }
 .hs .cierre2 .logo-hs { height: 96px; }
+
+/* ==========================================================================
+   v3 (30/11): "El tardío se decide lote por lote" — mapa aéreo de lotes
+   Mosaico de fotos reales de la zona (docs/assets/fotos/mapa-lotes-tardio.jpg,
+   2460×2400) girado -8°, con cámara que vuela de un lote a otro.
+   Mosaico 2460×3150. Lote A: x 430–1250, y 906–1650 · Lote B (abajo): x 430–1250, y 1656–2400.
+   ========================================================================== */
+.hs .mapa-wrap { position: absolute; inset: 0; overflow: hidden; background: #070b14; }
+.hs .mapa-cam { position: absolute; inset: 0; transform-origin: 540px 960px; transform: translate(322.8px, 106.9px) scale(.86); }
+.hs .mapa { position: absolute; left: -690px; top: -615px; width: 2460px; height: 3150px; transform: rotate(-8deg); transform-origin: 1230px 1575px; }
+.hs .mapa .foto { position: absolute; inset: 0; width: 100%; height: 100%; display: block; filter: saturate(1.05) contrast(1.15) brightness(.98); }
+.hs .mapa .tinte { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 16, 36, .45), rgba(8, 16, 36, .18) 50%, rgba(8, 16, 36, .4)); mix-blend-mode: multiply; }
+.hs .mapa svg.capa { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hs .mapa .lote { fill: rgba(245, 166, 35, 0); stroke: #F5A623; stroke-width: 7; stroke-linejoin: round; }
+.hs .mapa .lote.b { stroke: #FFD27A; stroke-dasharray: 22 14; }
+.hs .mapa .relleno { fill: rgba(245, 166, 35, .14); }
+.hs .mapa .apaga { fill: #050810; fill-opacity: .66; }
+.hs .mapa .maleza line { stroke: #FF7A3D; stroke-width: 9; stroke-linecap: round; }
+.hs .mapa .maleza circle { fill: none; stroke: rgba(255, 122, 61, .55); stroke-width: 4; }
+.hs .mapa .maleza { transform-box: fill-box; transform-origin: center; }
+/* rótulo del lote (va dentro del mapa: gira con él) */
+.hs .mapa .rot-lote { position: absolute; display: flex; align-items: center; gap: 14px; padding: 14px 20px 13px; border-radius: 12px;
+  font: 500 38px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
+  color: #0A0F1B; background: var(--amber); box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.hs .mapa .rot-lote i { width: 18px; height: 18px; border-radius: 50%; background: #0A0F1B; }
+.hs .mapa .rot-lote.claro { background: #FFE2A6; }
+/* HUD fijo sobre la pantalla */
+.hs .hud { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.hs .hud .grilla { position: absolute; inset: 0; opacity: .5;
+  background-image: linear-gradient(rgba(245, 166, 35, .07) 1px, transparent 1px), linear-gradient(90deg, rgba(245, 166, 35, .07) 1px, transparent 1px);
+  background-size: 90px 90px; }
+.hs .hud .velo-arriba { position: absolute; left: 0; right: 0; top: 0; height: 900px; background: linear-gradient(180deg, rgba(5, 8, 16, .94) 0%, rgba(5, 8, 16, .78) 40%, rgba(5, 8, 16, 0)); }
+.hs .hud .velo-abajo { position: absolute; left: 0; right: 0; bottom: 0; height: 520px; background: linear-gradient(0deg, rgba(5, 8, 16, .85), rgba(5, 8, 16, 0)); }
+.hs .hud .esq { position: absolute; width: 60px; height: 60px; border: 0 solid rgba(245, 166, 35, .8); }
+.hs .hud .esq.a { left: 40px; top: 210px; border-left-width: 4px; border-top-width: 4px; }
+.hs .hud .esq.b { right: 40px; top: 210px; border-right-width: 4px; border-top-width: 4px; }
+.hs .hud .esq.c { left: 40px; bottom: 400px; border-left-width: 4px; border-bottom-width: 4px; }
+.hs .hud .esq.d { right: 40px; bottom: 400px; border-right-width: 4px; border-bottom-width: 4px; }
+.hs .hud .coord { position: absolute; left: 84px; bottom: 430px; font: 500 22px/1.5 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 226, 166, .85); }
+.hs .hud .coord b { color: var(--amber); font-weight: 500; }
+.hs .hud .ej { position: absolute; right: 150px; bottom: 434px; font: 500 20px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 226, 166, .8); border: 1.5px solid rgba(255, 226, 166, .5); border-radius: 6px; padding: 7px 9px; }
+.hs .hud .scan { position: absolute; left: 0; right: 0; top: 0; height: 160px; opacity: 0;
+  background: linear-gradient(180deg, transparent, rgba(245, 166, 35, .16) 70%, rgba(255, 214, 140, .9) 97%, transparent); }
+@keyframes ttScan { 0% { transform: translateY(150px); opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateY(1650px); opacity: 0; } }
+.hs.play .hud .scan { animation: ttScan 1.9s cubic-bezier(.4, 0, .6, 1) var(--d, .15s) both; }
+.hs .velo-fin { position: absolute; inset: 0; z-index: 3; background: rgba(5, 8, 16, .62); }
+/* animaciones con entrada y salida (capas del mapa) */
+.hs.play .io { animation: hsFade .45s ease var(--d, 0s) both, hsOut .45s ease var(--o, 999s) forwards; }
+.hs.play .io-pop { animation: hsPop .45s var(--ease) var(--d, 0s) both, hsOut .4s ease var(--o, 999s) forwards; }
+.hs.play .mapa .lote.a-draw { stroke-dasharray: 1000; animation: hsDraw 1.3s var(--ease) var(--d, 0s) both; }
+.hs.play .mapa .lote.b.a-draw { stroke-dasharray: 22 14; animation: hsFade .9s ease var(--d, 0s) both; }
+/* tarjeta de recomendación (HUD) */
+.hs .reco { position: absolute; left: 84px; right: 130px; z-index: 4; }
+.hs .reco .para { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px; font: 500 28px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: #0A0F1B; background: var(--amber); padding: 13px 18px; border-radius: 10px; }
+.hs .reco .etiqueta .nm { font-size: 132px; }
+.hs .mini { display: flex; align-items: center; gap: 22px; padding: 26px 30px; border-radius: 24px; background: rgba(8, 12, 22, .9); border: 1.5px solid var(--line-2); border-left: 6px solid #FFD27A; box-shadow: 0 24px 60px rgba(0, 0, 0, .45); }
+.hs .mini .nm { font: 700 74px/1 'Oswald', var(--f-sans); letter-spacing: -.005em; color: var(--txt); white-space: nowrap; }
+.hs .mini .tx { font: 500 30px/1.25 var(--f-sans); color: var(--txt-2); }
+.hs .mini .tx b { color: var(--txt); font-weight: 700; }
+.hs .mini .tc2 { display: inline-block; margin-top: 8px; font: 700 26px/1 'Oswald', var(--f-sans); letter-spacing: .12em; background: #FFD27A; color: #0A0F1B; padding: 8px 10px 7px; }
+.hs .herb-linea { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.hs .herb-linea span { font: 500 28px/1 var(--f-mono); color: var(--txt); background: rgba(8, 12, 22, .88); border: 1.5px solid var(--line-2); border-radius: 999px; padding: 14px 20px; }
+.hs .herb-linea span b { color: var(--amber); font-weight: 500; margin-right: 6px; }
+
+/* las escenas van por encima del mapa, el HUD y el velo final */
+.hs .mapa-wrap ~ .scene { z-index: 5; }
