@@ -67,6 +67,8 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 > Serie visual "Tardío 26/27": lote real de la zona al atardecer + etiqueta de bolsa (`docs/placas/2026-W48-*.html`).
 > **v3 (30/11): concepto nuevo "El tardío se decide lote por lote"** — mapa aéreo de lotes (fotos reales de la zona):
 > Lote A (mejor ambiente) → NS 7765, Lote B (sucio) → NS 7624 CL. Muestra el servicio (Recomendación Asista), no solo la bolsa.
+> **Opción C (30/11): "Sellado para el tardío"** — papel kraft + sellos de goma. Mismas fechas; elegir una de las dos series
+> ([detalle y copys](posts/2026-W48/opcion-sellos.md)).
 
 | Semana | Fecha | Feed (reel) | Historias / Estados de WhatsApp |
 |--------|-------|-------------|----------------------------------|
