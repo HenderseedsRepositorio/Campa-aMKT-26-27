@@ -65,6 +65,7 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 > Decisiones vigentes del 25/11: 2 publicaciones por semana, CTA DM + WhatsApp. Ventana comercial fuerte
 > del tardío hasta el 05/12 (`estrategia/plan-oct-dic-2026.md`). Foco: **NS 7765 VIPTERA3** y **NS 7624 VIPTERA3 CL**.
 > Serie visual "Tardío 26/27": lote real de la zona al atardecer + etiqueta de bolsa (`docs/placas/2026-W48-*.html`).
+> v2 (30/11): reels de 12 s con el producto desde el cuadro 0 y cortes con barrida; historia 1 en papel crema.
 
 | Semana | Fecha | Feed (reel) | Historias / Estados de WhatsApp |
 |--------|-------|-------------|----------------------------------|

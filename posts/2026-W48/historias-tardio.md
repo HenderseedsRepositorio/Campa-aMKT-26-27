@@ -7,7 +7,7 @@ para que quien vio el reel tenga el botón para escribir a un toque.
 - **Archivo:** [`docs/placas/2026-W48-historia-tardio-dos-lotes.html`](../../docs/placas/2026-W48-historia-tardio-dos-lotes.html)
   · MP4 10 s: `docs/placas/video/2026-W48-historia-tardio-dos-lotes.mp4` · foto fija: `…-dos-lotes.jpg`
 - **Cuándo:** jue 26/11 después del reel del NS 7765, y de nuevo el mar 01/12 con el reel del NS 7624.
-- **Qué muestra:** dos etiquetas de bolsa sobre el lote real al atardecer:
+- **Qué muestra (v2, 30/11):** fondo papel crema (para que no repita el atardecer de los reels), con dos etiquetas de bolsa:
   "Para tu mejor lote" → NS 7765 VIPTERA3 (máximo potencial · MR 118 · Quebrado 1 excelente) y
   "Para el lote sucio" → NS 7624 VIPTERA3 CL (ciclo corto · MR 117 · 3 herramientas herbicidas · Quebrado 2).
   Abajo: "Pasamos por tu lote. Mandanos un DM o escribinos al WhatsApp." + botón verde 2314 53-0691.

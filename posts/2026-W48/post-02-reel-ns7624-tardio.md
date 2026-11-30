@@ -2,7 +2,7 @@
 
 - **Semana:** 2026-W49 · publicación: **mar 01/12/2026, 19–21 h** (antes del cierre fuerte del tardío, 05/12)
 - **Pilar:** maíz tardío 26/27
-- **Formato:** reel 9:16 · 15 s → [`docs/placas/2026-W48-reel-ns7624-tardio.html`](../../docs/placas/2026-W48-reel-ns7624-tardio.html)
+- **Formato:** reel 9:16 · 12 s → [`docs/placas/2026-W48-reel-ns7624-tardio.html`](../../docs/placas/2026-W48-reel-ns7624-tardio.html)
   · MP4: `docs/placas/video/2026-W48-reel-ns7624-tardio.mp4` · tapa: `docs/placas/video/2026-W48-reel-ns7624-tardio-tapa.jpg`
 - **Objetivo:** conversaciones por DM/WhatsApp de productores con lote sucio para tardío.
 - **Pauta:** opcional → brief: [`meta-ads/briefs/2026-W48-maiz-tardio.md`](../../meta-ads/briefs/2026-W48-maiz-tardio.md)
@@ -20,16 +20,18 @@
 >
 > Usá solo herbicidas identificados como CLEARFIELD® (marca registrada de BASF).
 
-## Pieza visual
+## Pieza visual (v2, 30/11)
 Misma serie que el reel del NS 7765 (lote real al atardecer), con el sol del otro lado para que la grilla no repita.
-1. **0–3,7 s (gancho, visible desde el cuadro 0):** "Tardío y / lote sucio: / **un solo híbrido.**" → cae "NS 7624"
-   + chip ámbar VIPTERA3 CL → "Ciclo corto y 3 herramientas herbicidas, según su marbete."
-2. **4,2–8,6 s:** cita del marbete "Ciclo corto con excelente performance en **siembras tardías**." + dos tarjetas
-   que cuentan: Madurez relativa **117** (ámbar) · GDU **767**; chips Quebrado 2 · Roya 2 · Semidentado.
-3. **9,1–12,5 s:** "Tres herramientas **para las malezas.**" → caen 1 Glifosato · 2 Glufosinato · 3 Imidazolinonas
+**12 s, ritmo de video**, barrida ámbar en cada corte.
+1. **0–2,3 s (todo visible desde el cuadro 0):** "Tardío y / lote sucio: / **un solo híbrido.**" + etiqueta de bolsa
+   NS 7624 · VIPTERA3 CL (Ciclo corto MR 117 · 3 herramientas · Quebrado 2); a los 0,9 s cae el sello "CICLO CORTO".
+2. **2,4–4,9 s:** "Ciclo **corto.**" en grande + Madurez relativa **117** que cuenta + la frase del marbete
+   "Ciclo corto con excelente performance en siembras tardías."
+3. **5,0–7,9 s:** "Tres herramientas **para las malezas.**" → caen 1 Glifosato · 2 Glufosinato · 3 Imidazolinonas
    (Tecnología Clearfield®) + aclaración legal CLEARFIELD®/BASF.
-4. **13–16,5 s:** el mismo cierre de la serie (DM + WhatsApp, Nidera RED.IN).
+4. **8,0–13,5 s:** cierre que recuerda el producto ("NS 7624 VIPTERA3 CL · Maíz tardío"), DM + WhatsApp, Nidera RED.IN.
 - **Audio:** el mismo del reel del NS 7765, para que la serie se reconozca.
+- v1 (15 s) quedó en el historial de git (commit 8d8e97a).
 
 ## Hashtags (máx 8)
 #Henderseeds #Nidera #Maiz2627 #MaizTardio #Clearfield #NS7624 #Daireaux #Bolivar

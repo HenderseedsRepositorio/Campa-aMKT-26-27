@@ -11,6 +11,7 @@
 <style>
 body { margin: 0; background: #05070d; display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 16px; }
 #h2l { --dur-cam: 12s; }
+#h2l .zona { text-shadow: none; }
 #h2l .zona { top: 250px; left: 70px; right: 70px; }
 #h2l .tt-hook { font-size: 100px; margin-top: 22px; }
 #h2l .par { position: absolute; left: 70px; right: 70px; z-index: 3; }
@@ -33,6 +34,19 @@ body { margin: 0; background: #05070d; display: flex; flex-direction: column; al
 .cta-hist .boton-wa { font-size: 44px; padding: 20px 32px 20px 24px; }
 .cta-hist .boton-wa svg { width: 48px; height: 48px; }
 .cta-hist .nid { height: 62px; }
+
+/* v2 (30/11): registro "papel" — crema, para que las historias no repitan el atardecer de los reels */
+#h2l .papel { position: absolute; inset: 0; pointer-events: none; opacity: .5; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .47  0 0 0 0 .36  0 0 0 .22 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>"); }
+#h2l .tt-hook { color: #0D1B33; }
+#h2l .tt-hook .hl { color: #C97A00; }
+#h2l .kicker { color: #A86400; }
+#h2l .par .para { background: #0D2D5E; color: #F6F4EE; }
+#h2l .etiqueta { box-shadow: 0 26px 50px rgba(43, 29, 16, .28), 0 4px 10px rgba(43, 29, 16, .18); }
+#h2l .cta-hist { --txt: #F2F5FA; --txt-2: #B4C1D6; --line-2: rgba(255,255,255,.22); background: #0A1428; border-top: 4px solid var(--amber); }
+#h2l .cta-hist .cta svg { color: var(--amber); }
+#h2l .marca-fija { top: 120px; right: 70px; }
+#h2l .marca-fija img { height: 64px; filter: none; opacity: 1; }
 </style>
 </head>
 <body>
@@ -55,19 +69,16 @@ body { margin: 0; background: #05070d; display: flex; flex-direction: column; al
   "caption": "Historia (sin caption). Poné el sticker de ENLACE de Instagram encima del botón verde → wa.me/5492314530691 (texto del sticker: 'Escribinos'). En WhatsApp Estados va tal cual.",
   "fuentes": "Marbetes NS 7765 VIPTERA3 (MR 118, Quebrado 1, 'excelente adaptación en fechas de siembra tardías') y NS 7624 VIPTERA3 CL (ciclo corto, MR 117, 3 herramientas herbicidas). Nidera 26/27.",
   "opciones": [
-    { "slide": "h2l", "nombre": "Historia 9:16 · 10 s (MP4) + JPG", "nota": "Las dos etiquetas caen una tras otra y se estampan los sellos." }
+    { "slide": "h2l", "nombre": "Historia 9:16 · 10 s (MP4) + JPG", "nota": "v2: fondo papel crema (no repite el atardecer de los reels). Las dos etiquetas caen una tras otra y se estampan los sellos." }
   ]
 }
 </script>
 
-<section class="slide hs story anim" id="h2l" data-name="2026-W48-historia-tardio-dos-lotes" data-dur="10" data-hold="3">
-  <div class="escena-lote">
-    <div class="cielo"></div><div class="sol"></div><div class="disco"></div>
-    <div class="campo"><div class="suelo"></div></div>
-    <div class="luz"></div><div class="bruma"></div><div class="flare2"></div><div class="flare"></div><div class="polen"><i style="--x:560px;--y:420px;--s:8px;--t:7s;--d:-1s;--dx:40px"></i><i style="--x:640px;--y:360px;--s:11px;--t:8s;--d:-3s;--dx:-30px"></i><i style="--x:700px;--y:470px;--s:7px;--t:6.5s;--d:-2s;--dx:24px"></i><i style="--x:780px;--y:300px;--s:9px;--t:9s;--d:-5s;--dx:36px"></i><i style="--x:860px;--y:430px;--s:12px;--t:7.5s;--d:-4s;--dx:-20px"></i><i style="--x:500px;--y:330px;--s:7px;--t:8.5s;--d:-6s;--dx:30px"></i><i style="--x:930px;--y:380px;--s:8px;--t:6s;--d:-1.5s;--dx:-36px"></i><i style="--x:620px;--y:500px;--s:10px;--t:9.5s;--d:-7s;--dx:18px"></i><i style="--x:740px;--y:250px;--s:7px;--t:7s;--d:-2.5s;--dx:28px"></i><i style="--x:820px;--y:520px;--s:9px;--t:8s;--d:-3.5s;--dx:-26px"></i><i style="--x:450px;--y:460px;--s:8px;--t:7.2s;--d:-4.5s;--dx:22px"></i><i style="--x:980px;--y:300px;--s:10px;--t:8.8s;--d:-0.5s;--dx:-18px"></i></div><div class="velo"></div><div class="vineta"></div><div class="grano"></div>
-  </div>
+<section class="slide hs story anim light" id="h2l" data-name="2026-W48-historia-tardio-dos-lotes" data-dur="10" data-hold="3">
+  <div class="bg"></div><div class="papel"></div>
   <div class="topbar"></div>
-  <div class="zona sombra-txt">
+  <div class="marca-fija"><img src="../assets/logo-hs-navy-hd.png" alt="HenderSeeds"></div>
+  <div class="zona">
     <div class="kicker"><span class="led"></span>Maíz tardío · 26/27</div>
     <h1 class="tt-hook a-hook">Dos híbridos,<br><span class="hl">dos lotes.</span></h1>
   </div>

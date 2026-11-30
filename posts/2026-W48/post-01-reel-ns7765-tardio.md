@@ -2,7 +2,7 @@
 
 - **Semana:** 2026-W48 · publicación: **jue 26/11/2026, 19–21 h**
 - **Pilar:** maíz tardío 26/27
-- **Formato:** reel 9:16 · 15 s → [`docs/placas/2026-W48-reel-ns7765-tardio.html`](../../docs/placas/2026-W48-reel-ns7765-tardio.html)
+- **Formato:** reel 9:16 · 12 s → [`docs/placas/2026-W48-reel-ns7765-tardio.html`](../../docs/placas/2026-W48-reel-ns7765-tardio.html)
   · MP4: `docs/placas/video/2026-W48-reel-ns7765-tardio.mp4` · tapa: `docs/placas/video/2026-W48-reel-ns7765-tardio-tapa.jpg`
 - **Objetivo:** conversaciones por DM/WhatsApp de productores con lote para tardío (empuje hasta el 05/12).
 - **Pauta:** opcional → brief: [`meta-ads/briefs/2026-W48-maiz-tardio.md`](../../meta-ads/briefs/2026-W48-maiz-tardio.md)
@@ -16,19 +16,21 @@
 >
 > Pasamos por tu lote y lo definimos con vos. Mandanos un DM o escribinos al WhatsApp 📲 wa.me/5492314530691
 
-## Pieza visual
+## Pieza visual (v2, 30/11)
 Serie "Tardío 26/27": lote **real** de la zona (foto de implantación de maíz, oct 2026) en perspectiva bajo un
-cielo de atardecer, con avance lento de cámara, polvo a contraluz y grano de película. Logo fijo arriba a la derecha.
-1. **0–3,7 s (gancho, visible desde el cuadro 0):** "Tardío en tu **mejor lote.**" → cae "NS 7765" + chip ámbar VIPTERA3
-   → "Máximo potencial y estabilidad, según su marbete."
-2. **4,2–8,6 s:** cita del marbete "Excelente adaptación en **siembras tardías**." + etiqueta de bolsa kraft
-   (NS 7765 · VIPTERA3 · MR 118 · Temprana y tardía · Semidentado) que cae y recibe el sello rojo "TARDÍO ✓".
-3. **9,1–12,5 s:** un "1" gigante ámbar: **Quebrado 1**, "la mejor nota de la escala del marbete"; regla 1–9 con el
-   marcador que viaja de 9 a 1; chips Roya 2 · Viptera 3.
-4. **13–16,5 s:** cierre: logo, "Pasamos por tu lote.", "Mandanos un DM o escribinos al WhatsApp.", botón verde
-   2314 53-0691, sello Nidera RED.IN.
-- **Audio:** sale mudo; sumá en Instagram un instrumental firme y parejo (la etiqueta cae a los 5 s, el sello a los 6 s).
+cielo de atardecer, con cámara que avanza y se acerca, polvo a contraluz y grano de película. Logo fijo arriba a la
+derecha. **12 s, ritmo de video:** cada corte lleva una barrida ámbar.
+1. **0–2,3 s (todo visible desde el cuadro 0):** "Tardío en tu **mejor lote.**" + la etiqueta de bolsa kraft
+   (NS 7765 · VIPTERA3 · MR 118 · Temprana y tardía · Semidentado) al centro; a los 0,9 s cae el sello rojo "TARDÍO ✓".
+2. **2,4–4,9 s:** la frase del marbete en grande, línea por línea: "Excelente / adaptación en / **siembras tardías.**"
+   + chip NS 7765 VIPTERA3 · Marbete Nidera 26/27.
+3. **5,0–7,9 s:** un "1" gigante ámbar: **Quebrado 1**, "la mejor nota de la escala del marbete"; la regla 1–9 con
+   el marcador que viaja de 9 a 1.
+4. **8,0–13,5 s:** cierre que recuerda el producto ("NS 7765 VIPTERA3 · Maíz tardío"), logo, "Pasamos por tu lote.",
+   "Mandanos un DM o escribinos al WhatsApp.", botón verde 2314 53-0691, sello Nidera RED.IN.
+- **Audio:** sale mudo; sumá en Instagram un instrumental con pulso. Cortes a los 2,1 · 4,8 · 7,8 s.
 - **Tapa:** subí `…-tapa.jpg` como portada (todo entra en el recorte 3:4 de la grilla).
+- v1 (15 s, más lenta) quedó en el historial de git (commit 8d8e97a).
 
 ## Hashtags (máx 8)
 #Henderseeds #Nidera #Maiz2627 #MaizTardio #VIPTERA3 #NS7765 #Henderson #Daireaux
