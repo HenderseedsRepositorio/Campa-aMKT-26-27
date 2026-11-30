@@ -28,7 +28,7 @@ escaneo y la marca **EJEMPLO** (los lotes son ilustrativos). Logo fijo arriba a 
    (ciclo corto y 3 herramientas herbicidas).
 4. **9–13,5 s:** barrida ámbar y cierre: "Te lo armamos lote por lote." · "Pasamos por tu lote. Mandanos un DM o escribinos
    al WhatsApp." · botón verde 2314 53-0691 · sello Nidera RED.IN.
-- **Audio:** sale mudo; sumá en Instagram un instrumental con pulso.
+- **Audio:** incluido (banda propia, `scripts/sonido-w48.py`): base a 100 BPM, barridos en cada vuelo de cámara, escaneo, golpe del sello y campanita del cierre.
 - **Tapa:** `…-tapa.jpg` (el mapa con los dos lotes + NS 7765).
 - Versiones anteriores (v1 atardecer 15 s, v2 atardecer 12 s) en el historial de git.
 

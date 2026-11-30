@@ -27,7 +27,7 @@ El mismo mapa aéreo de lotes que el reel del NS 7765, en orden inverso:
 3. **6,5–9 s:** la cámara pasa al **Lote A · Tu mejor ambiente** → tarjeta NS 7765 VIPTERA3 (máximo potencial y estabilidad,
    excelente adaptación en tardía).
 4. **9–13,5 s:** cierre "Te lo armamos lote por lote." + DM/WhatsApp + Nidera RED.IN.
-- **Audio:** el mismo del reel del NS 7765, para que la serie se reconozca.
+- **Audio:** incluido, la misma banda del reel del NS 7765 (serie reconocible), con clics en cada maleza marcada.
 
 ## Hashtags (máx 8)
 #Henderseeds #Nidera #Maiz2627 #MaizTardio #Clearfield #NS7624 #Daireaux #Bolivar
