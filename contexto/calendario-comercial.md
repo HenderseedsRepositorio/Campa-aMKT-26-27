@@ -4,7 +4,12 @@
 > carga acá apenas las confirma. Sin fecha confirmada, en los posts se habla de
 > "precampaña abierta" sin prometer vencimientos.
 
-## Estado actual (junio 2026)
+## Estado actual (diciembre 2026)
+- Siembra de maíz y girasol 26/27 **casi terminada** en la zona (dato Henderseeds, 01/12/2026).
+- Etapa actual: seguimiento de cultivo, cosecha fina y cierre de año. Contenido sin foco en venta de semilla.
+- Próximo hito comercial: precampaña 27/28 `[COMPLETAR: cuando Nidera la abra]`.
+
+## Estado anterior (junio 2026)
 - ✅ **Precampaña maíz y girasol 26/27: ABIERTA.**
 - Cierre estimado: **agosto/septiembre 2026** `[COMPLETAR: fecha exacta cuando Nidera la confirme]`.
 - Primer post de lanzamiento: ya publicado `[COMPLETAR: fecha y link]`.

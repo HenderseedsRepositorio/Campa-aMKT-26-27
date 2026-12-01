@@ -57,6 +57,22 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 | 2026-W39 | 21/09 | 💡 Girasol: pre-siembra en la zona | 💡 Herramientas | 💡 Técnico: dato de siembra |
 | 2026-W40 | 28/09 | 💡 Transición a campaña 26/27 sembrada | 💡 Balance de precampaña | 💡 Institucional |
 
+## Octubre–noviembre 2026
+> Sin registro en el repo (lo publicado en esos meses no se cargó acá). `[COMPLETAR si se quiere el historial]`
+
+## Diciembre 2026 — post-siembra: seguimiento de cultivo, cosecha fina y cierre de año
+> La siembra está casi terminada (01/12): **no se empuja venta de semilla**. El foco pasa a
+> acompañar el cultivo, las herramientas (cosecha fina, finanzas de fin de año) y la cercanía.
+> Placas listas en `docs/placas/2026-12-*.html` → JPG con `npm run placas`.
+
+| Semana | Lunes | Post 1 — cultivo / técnico | Post 2 — negocio | Post 3 — comunidad |
+|--------|-------|----------------------------|-------------------|---------------------|
+| 2026-W49 | 30/11 | ✍️ **mié 02/12** [Sembrado no es terminado (recorrida)](posts/2026-W49/post-01-recorrida-de-lote.md) · [placa](docs/placas/2026-12-02-recorrida-de-lote.html) | ✍️ **vie 04/12** [Rinde real, margen real (trigo + calculadora)](posts/2026-W49/post-02-margen-trigo.md) · [placa](docs/placas/2026-12-04-margen-trigo.html) | — |
+| 2026-W50 | 07/12 | ✍️ **mié 09/12** [30 días que definen el rinde (período crítico maíz)](posts/2026-W50/post-01-periodo-critico-maiz.md) · [placa](docs/placas/2026-12-09-periodo-critico-maiz.html) | ✍️ **vie 11/12** ["Son solo un 8% más" (tasa real cuotas)](posts/2026-W50/post-02-tasa-real-cuotas.md) · [placa](docs/placas/2026-12-11-tasa-real-cuotas.html) | ✍️ **sáb 12/12** [¿Cómo viene tu lote? (foto)](posts/2026-W50/post-03-foto-de-tu-lote.md) · [placa](docs/placas/2026-12-12-foto-de-tu-lote.html) |
+| 2026-W51 | 14/12 | ✍️ **mar 15/12** [Ficha de lote: lo que anotás hoy decide la 27/28](posts/2026-W51/post-01-ficha-de-lote.md) · [placa](docs/placas/2026-12-15-ficha-de-lote.html) | — | ✍️ **jue 17/12** [Gracias: campaña 26/27 sembrada](posts/2026-W51/post-02-gracias-campana-sembrada.md) · [placa](docs/placas/2026-12-17-gracias-campana-sembrada.html) |
+| 2026-W52 | 21/12 | — | — | ✍️ **mar 22/12** [Atención en las fiestas](posts/2026-W52/post-01-atencion-fiestas.md) · [placa](docs/placas/2026-12-22-atencion-fiestas.html) ⚠️ completar horarios · 🎄 **jue 24/12** [Navidad](posts/2026-W52/post-02-navidad.md) · [placa](docs/placas/2026-12-24-navidad.html) |
+| 2026-W53 | 28/12 | — | — | 🥂 **jue 31/12** [Año Nuevo](posts/2026-W53/post-01-ano-nuevo.md) · [placa](docs/placas/2026-12-31-ano-nuevo.html) |
+
 ## Reglas de mantenimiento
 - Al generar un lote semanal: actualizar el estado (💡 → ✍️) y linkear el archivo del post.
 - Al publicar: marcar 📤 con fecha real; si se pauta, 📣 + link al brief.

@@ -671,9 +671,9 @@ details .details-content {
       <div class="header-status">
         <div class="status-badge">
           <span class="pulse-dot"></span>
-          Precampa&ntilde;a abierta
+          Campa&ntilde;a 26/27 en curso
         </div>
-        <div class="last-updated">Actualizado: 8 de julio, 2026 &middot; Nuevo: placas 9 de Julio (formal) + D&iacute;a del Amigo</div>
+        <div class="last-updated">Actualizado: 1 de diciembre, 2026 &middot; Nuevo: 10 placas de diciembre (post-siembra + fiestas)</div>
       </div>
     </div>
   </div>
@@ -1319,6 +1319,16 @@ Feliz D&iacute;a de la Bandera.</div>
      ═══════════════════════════════════════════════════ -->
 <script>
   const PLACAS = [
+    { semana:"W53", fecha:"31/12", pilar:"efemeride",    titulo:"Feliz 2027 · perfil cargado", archivo:"placas/2026-12-31-ano-nuevo.html", nota:"Efeméride · sin pauta", tipo:"placa" },
+    { semana:"W52", fecha:"22/12", pilar:"institucional",titulo:"Atención en las fiestas", archivo:"placas/2026-12-22-atencion-fiestas.html", nota:"⚠️ completar horarios", tipo:"placa" },
+    { semana:"W52", fecha:"24/12", pilar:"efemeride",    titulo:"Feliz Navidad", archivo:"placas/2026-12-24-navidad.html", nota:"Efeméride · sin pauta", tipo:"placa" },
+    { semana:"W51", fecha:"15/12", pilar:"tecnico",      titulo:"Ficha de lote · decide la 27/28", archivo:"placas/2026-12-15-ficha-de-lote.html", nota:"Gestión + recuento", tipo:"placa" },
+    { semana:"W51", fecha:"17/12", pilar:"institucional",titulo:"Gracias · campaña sembrada", archivo:"placas/2026-12-17-gracias-campana-sembrada.html", nota:"Cercanía", tipo:"placa" },
+    { semana:"W50", fecha:"09/12", pilar:"tecnico",      titulo:"Período crítico del maíz", archivo:"placas/2026-12-09-periodo-critico-maiz.html", nota:"Dato técnico con fuente", tipo:"placa" },
+    { semana:"W50", fecha:"11/12", pilar:"margenes",     titulo:"“Son solo un 8% más”", archivo:"placas/2026-12-11-tasa-real-cuotas.html", nota:"Calculadora cuotas/cheques", tipo:"placa" },
+    { semana:"W50", fecha:"12/12", pilar:"institucional",titulo:"¿Cómo viene tu lote?", archivo:"placas/2026-12-12-foto-de-tu-lote.html", nota:"Interacción · foto", tipo:"placa" },
+    { semana:"W49", fecha:"02/12", pilar:"tecnico",      titulo:"Sembrado no es terminado", archivo:"placas/2026-12-02-recorrida-de-lote.html", nota:"Recorrida de lote", tipo:"placa" },
+    { semana:"W49", fecha:"04/12", pilar:"herramientas", titulo:"Rinde real, margen real", archivo:"placas/2026-12-04-margen-trigo.html", nota:"Cosecha fina · calculadora", tipo:"placa" },
     { semana:"W30", fecha:"20/07", pilar:"efemeride",    titulo:"Día del Amigo · etiquetá al amigo", archivo:"placas/2026-07-20-dia-del-amigo.html", nota:"Efeméride · interacción", tipo:"placa" },
     { semana:"W28", fecha:"09/07", pilar:"efemeride",    titulo:"9 de Julio · Independencia", archivo:"placas/2026-07-09-independencia.html", nota:"Efeméride patria · sin pauta", tipo:"placa" },
     { semana:"W28", fecha:"08/07", pilar:"girasol",      titulo:"NS 1113 CL · ensayos CREA", archivo:"placas/w28-post-01-girasol-ns1113.html", nota:"Híbrido bandera girasol", tipo:"placa" },
@@ -1331,6 +1341,11 @@ Feliz D&iacute;a de la Bandera.</div>
   // Semanas de más nueva a más vieja. Si agregás una semana nueva,
   // ponela arriba de todo. {fecha} es el lunes de esa semana.
   const ORDEN_SEMANAS = [
+    { semana:"W53", fecha:"28/12" },
+    { semana:"W52", fecha:"21/12" },
+    { semana:"W51", fecha:"14/12" },
+    { semana:"W50", fecha:"07/12" },
+    { semana:"W49", fecha:"30/11" },
     { semana:"W30", fecha:"20/07" },
     { semana:"W28", fecha:"06/07" },
     { semana:"W27", fecha:"29/06" },

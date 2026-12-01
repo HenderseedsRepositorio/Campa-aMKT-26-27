@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>HenderSeeds — Dic 31 · Feliz 2027</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0A0F1B;--navy-2:#0D2D5E;--navy-dark:#091E3E;--navy-mid:#1A4A8A;
+  --orange:#F5A623;--yellow:#F59E0B;--white:#FFFFFF;--wa:#25D366;
+  --wf:rgba(255,255,255,0.05);--wb:rgba(255,255,255,0.10);
+  --mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--arch:'Archivo Black',sans-serif;
+  --txt-dim:rgba(255,255,255,0.66);--txt-faint:rgba(255,255,255,0.38);
+}
+body{background:#06080f;display:flex;justify-content:center;align-items:flex-start;padding:20px}
+.slide{width:1080px;height:1350px;background:var(--navy);position:relative;overflow:hidden;
+  padding:86px 80px 64px;display:flex;flex-direction:column;flex-shrink:0}
+.slide::after{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(245,166,35,0.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(245,166,35,0.05) 1px,transparent 1px);
+  background-size:60px 60px}
+.slide::before{content:'';position:absolute;top:0;left:0;right:0;height:8px;background:var(--orange);z-index:10}
+.slide>*{z-index:2}
+.logo-hs{position:absolute;top:68px;right:80px;height:60px}
+.kicker{font-family:var(--mono);font-size:21px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);
+  display:flex;align-items:center;gap:12px}
+.led{width:11px;height:11px;border-radius:50%;background:var(--orange);box-shadow:0 0 14px var(--orange)}
+.title{font-family:var(--arch);color:var(--white);font-size:104px;line-height:1;letter-spacing:-4px;margin-top:44px}
+.title em{font-style:normal;color:var(--orange)}
+.subtitle{font-family:var(--sans);font-size:32px;font-weight:600;color:var(--txt-dim);margin-top:24px;line-height:1.3}
+.panel{background:rgba(0,0,0,0.28);border:1px solid var(--wb);border-radius:20px}
+.mono-tag{font-family:var(--mono);font-size:19px;letter-spacing:2px;text-transform:uppercase;color:var(--orange)}
+.spacer{flex:1}
+.cta-line{font-family:var(--sans);font-weight:700;font-size:32px;color:var(--white);display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.cta-line svg{flex-shrink:0}
+.footrow{display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px dashed rgba(255,255,255,0.14)}
+.redin-logo{display:flex;align-items:center;gap:14px}
+.redin-logo img{height:50px;background:#fff;padding:4px 8px;border-radius:8px}
+.redin-logo span{font-family:var(--mono);font-size:16px;letter-spacing:1.2px;color:var(--txt-faint);text-transform:uppercase}
+.wa-min{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:19px;letter-spacing:1px;color:var(--txt-dim)}
+.handle{font-family:var(--mono);font-size:19px;letter-spacing:1px;color:var(--txt-dim)}
+.legal{font-family:var(--mono);font-size:14px;color:rgba(255,255,255,0.30);margin-top:14px;line-height:1.5}
+.corner{position:absolute;width:34px;height:34px;border-color:rgba(245,166,35,0.22);border-style:solid}
+.corner-br{bottom:30px;right:30px;border-width:0 2px 2px 0}
+.completar{color:var(--orange);border:2px dashed var(--orange);border-radius:8px;padding:2px 12px;font-family:var(--mono);font-size:0.8em}
+
+/* ── propio de esta placa ── */
+.slide{align-items:center;text-align:center;
+  background:radial-gradient(ellipse 70% 45% at 50% 34%,rgba(245,166,35,0.16),transparent 70%),var(--navy)}
+.logo-hs{position:static;height:66px;margin-top:6px}
+.kicker{justify-content:center;margin-top:40px}
+.motif{margin-top:56px}
+.title{margin-top:44px;font-size:150px;letter-spacing:-6px;line-height:0.95}
+.lema{font-family:var(--sans);font-size:40px;font-weight:600;color:var(--white);margin-top:40px;line-height:1.3}
+.rule{width:120px;height:2px;background:rgba(245,166,35,0.6);margin:44px auto 0}
+.gracias{font-family:var(--sans);font-size:30px;color:var(--txt-dim);margin-top:36px;line-height:1.4}
+.firma{font-family:var(--mono);font-size:22px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin-top:26px}
+.footrow{width:100%}
+
+.year{font-family:var(--arch);font-size:320px;line-height:0.9;letter-spacing:-14px;margin-top:0;
+  color:transparent;-webkit-text-stroke:3px var(--orange)}
+.title{font-size:86px;letter-spacing:-3.5px;margin-top:46px;line-height:1.02}
+.lema{font-size:34px;color:var(--txt-dim);font-weight:500}
+
+</style>
+</head>
+<body>
+<div class="slide">
+  <img class="logo-hs" src="../assets/logo-henderseeds-white.png" alt="HenderSeeds">
+  <div class="kicker">Feliz año nuevo</div>
+  <div class="spacer"></div>
+  <div class="year">2027</div>
+  <div class="title">Que arranque con<br>el <em>perfil cargado.</em></div>
+  <div class="lema">Gracias por la campaña 26/27.<br>Nos vemos en el lote.</div>
+  <div class="rule"></div>
+  <div class="firma">El equipo de HenderSeeds</div>
+  <div class="spacer"></div>
+  <div class="footrow">
+    <div class="redin-logo"><img src="../assets/logo-nidera-horizontal.png" alt="Nidera Semillas"><span>RED.IN · Nidera Semillas</span></div>
+    <div class="handle">@henderseeds</div>
+  </div>
+  <span class="corner corner-br"></span>
+</div>
+
+<div class="dlbar" style="display:none">
+  <button class="btn-dl" data-fmt="feed">Descargar feed &middot; 4:5</button>
+  <button class="btn-dl" data-fmt="historia">Descargar historia &middot; 9:16</button>
+</div>
+<style>
+.dlbar{position:fixed;bottom:24px;right:24px;z-index:9999;display:flex;flex-direction:column;gap:10px}
+.btn-dl{font-family:'DM Mono',monospace;font-size:14px;font-weight:500;background:#F5A623;color:#0A0F1B;border:none;border-radius:10px;
+  padding:13px 22px;cursor:pointer;box-shadow:0 4px 20px rgba(245,166,35,0.4);text-align:left;white-space:nowrap}
+.btn-dl:disabled{opacity:.6;cursor:wait}
+</style>
+<!-- Descarga desde el navegador (html2canvas). Para máxima fidelidad usar `npm run placas`. -->
+<script>
+(function () {
+  var FILE = '2026-12-31-ano-nuevo';
+  var STORY_BG = '#05070d';
+  var SCALE = 2;
+  if (window.self !== window.top) return;
+  var bar = document.querySelector('.dlbar');
+  bar.style.display = '';
+  var s = document.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js';
+  document.head.appendChild(s);
+  var botones = bar.querySelectorAll('.btn-dl');
+  botones.forEach(function (b) { b.addEventListener('click', function () { descargar(b.getAttribute('data-fmt'), b); }); });
+  function bajar(canvas, nombre) { var a = document.createElement('a'); a.download = nombre + '.png'; a.href = canvas.toDataURL('image/png'); a.click(); }
+  function descargar(fmt, btn) {
+    var orig = btn.textContent;
+    botones.forEach(function (b) { b.disabled = true; });
+    btn.textContent = 'Generando…';
+    document.fonts.ready.then(function () {
+      var slide = document.querySelector('.slide');
+      if (fmt === 'feed') {
+        return html2canvas(slide, { scale: SCALE, useCORS: true, backgroundColor: null, width: 1080, height: 1350 })
+          .then(function (c) { bajar(c, FILE + '-feed-1080x1350'); });
+      }
+      var frame = document.createElement('div');
+      frame.style.cssText = 'position:fixed;left:-99999px;top:0;width:1080px;height:1920px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:' + STORY_BG + ';';
+      var clone = slide.cloneNode(true);
+      frame.appendChild(clone);
+      document.body.appendChild(frame);
+      return html2canvas(frame, { scale: SCALE, useCORS: true, backgroundColor: null, width: 1080, height: 1920 })
+        .then(function (c) { document.body.removeChild(frame); bajar(c, FILE + '-historia-1080x1920'); });
+    }).then(function () { btn.textContent = orig; botones.forEach(function (b) { b.disabled = false; }); })
+      .catch(function (e) { console.error(e); btn.textContent = orig; botones.forEach(function (b) { b.disabled = false; }); });
+  }
+})();
+</script>
+
+</body>
+</html>
