@@ -61,6 +61,20 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 | 2026-W39 | 21/09 | 💡 Girasol: pre-siembra en la zona | 💡 Herramientas | 💡 Técnico: dato de siembra |
 | 2026-W40 | 28/09 | 💡 Transición a campaña 26/27 sembrada | 💡 Balance de precampaña | 💡 Institucional |
 
+## Diciembre 2026 – febrero 2027 — serie "Recorrida": de vender a acompañar
+> Plan: [`estrategia/plan-dic-feb-2027.md`](estrategia/plan-dic-feb-2027.md). Dos piezas fijas por semana:
+> **Recorrida Nº X** (reel, informe de visita sobre foto real del lote) + **El viernes de Henderseeds** (lluvia, mercado,
+> dato del lote; suma contactos a la lista de difusión).
+
+| Semana | Mar/mié | Viernes |
+|--------|---------|---------|
+| 2026-W49 | Último empuje del tardío (sellos o mapa, ver abajo) | ✍️ [El viernes Nº 01](posts/2026-W49/el-viernes-01.md) — faltan los datos |
+| 2026-W50 | ✍️ [Recorrida 00 · Así nació](posts/2026-W50/post-01-recorrida-00.md) | 💡 El viernes Nº 02 |
+| 2026-W51 | 💡 Recorrida 01 `[COMPLETAR: fotos y datos del lote de esa semana]` | 💡 El viernes Nº 03 |
+| 2026-W52 | 💡 Recorrida 02 · saludo de fin de año (24/12) | — |
+| 2027-W01 | 💡 Recorrida 03 | 💡 El viernes Nº 04 |
+| Ene–feb 2027 | 💡 Recorridas + "Guardate la fecha" + jornada a campo `[COMPLETAR: fecha y lugar]` | 💡 El viernes |
+
 ## Noviembre–diciembre 2026 — empuje de maíz tardío (W48–W49) · 2 publicaciones por semana
 > Decisiones vigentes del 25/11: 2 publicaciones por semana, CTA DM + WhatsApp. Ventana comercial fuerte
 > del tardío hasta el 05/12 (`estrategia/plan-oct-dic-2026.md`). Foco: **NS 7765 VIPTERA3** y **NS 7624 VIPTERA3 CL**.

@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Serie "Recorrida" (desde W50, dic 2026) — la campaña contada lote por lote
+   como un INFORME DE VISITA (Experiencia Nidera). Registro TÉCNICO de la marca:
+   hoja de informe crema con casilleros, DM Mono, marcador ámbar, sello navy.
+   Fondo: foto/clip REAL del lote de esa semana. Navy + ámbar, nada nuevo de paleta.
+   Zona segura (reel 1080×1920): x 80–930, y 250–1540.
+   ========================================================================== */
+
+/* ---------- Foto real del lote, con paneo de cámara ---------- */
+.hs .lote-real { position: absolute; inset: 0; overflow: hidden; background: #0A0F1B; }
+.hs .lote-real .foto { position: absolute; inset: 0; background: var(--foto) 0 50% / auto 1920px no-repeat;
+  filter: saturate(1.12) contrast(1.08) brightness(.96); }
+@keyframes rcPaneo { from { background-position: 0 50%; } to { background-position: var(--paneo, -1100px) 50%; } }
+@keyframes rcZoom { from { transform: scale(1.0); } to { transform: scale(1.08); } }
+.hs.play .lote-real .foto { animation: rcPaneo var(--dur-cam, 14s) linear both, rcZoom var(--dur-cam, 14s) linear both; }
+.hs .lote-real .grade { position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(6, 10, 20, .88) 0%, rgba(6, 10, 20, .55) 26%, rgba(6, 10, 20, .12) 45%, rgba(6, 10, 20, .18) 70%, rgba(6, 10, 20, .8) 100%); }
+.hs .lote-real .tinte { position: absolute; inset: 0; background: rgba(13, 45, 94, .16); mix-blend-mode: multiply; }
+
+/* visor: esquinas + mira + etiqueta de la foto */
+.hs .visor { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.hs .visor .esq { position: absolute; width: 64px; height: 64px; border: 0 solid rgba(255, 255, 255, .85); }
+.hs .visor .esq.a { left: 44px; top: 210px; border-left-width: 4px; border-top-width: 4px; }
+.hs .visor .esq.b { right: 44px; top: 210px; border-right-width: 4px; border-top-width: 4px; }
+.hs .visor .esq.c { left: 44px; bottom: 360px; border-left-width: 4px; border-bottom-width: 4px; }
+.hs .visor .esq.d { right: 44px; bottom: 360px; border-right-width: 4px; border-bottom-width: 4px; }
+.hs .visor .mira { position: absolute; left: 540px; top: 1300px; width: 150px; height: 150px; margin: -75px 0 0 -75px; border: 3px solid rgba(245, 166, 35, .9); border-radius: 50%; }
+.hs .visor .mira::before, .hs .visor .mira::after { content: ''; position: absolute; background: rgba(245, 166, 35, .9); }
+.hs .visor .mira::before { left: 50%; top: -34px; bottom: -34px; width: 3px; margin-left: -1.5px; }
+.hs .visor .mira::after { top: 50%; left: -34px; right: -34px; height: 3px; margin-top: -1.5px; }
+@keyframes rcMira { 0%, 100% { transform: scale(1); opacity: .95; } 50% { transform: scale(1.12); opacity: .6; } }
+.hs.play .visor .mira { animation: rcMira 1.6s ease-in-out infinite; }
+.hs .visor .rec { position: absolute; left: 84px; bottom: 395px; display: flex; align-items: center; gap: 12px;
+  font: 500 22px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 255, 255, .9); }
+.hs .visor .rec i { width: 14px; height: 14px; border-radius: 50%; background: #FF4B3A; box-shadow: 0 0 12px rgba(255, 75, 58, .8); }
+.hs.play .visor .rec i { animation: hsBlink 1.2s ease-in-out infinite; }
+.hs .visor .barrido { position: absolute; left: 0; right: 0; top: 0; height: 140px; opacity: 0;
+  background: linear-gradient(180deg, transparent, rgba(245, 166, 35, .14) 70%, rgba(255, 214, 140, .85) 97%, transparent); }
+@keyframes rcBarrido { 0% { transform: translateY(240px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateY(1500px); opacity: 0; } }
+.hs.play .visor .barrido { animation: rcBarrido 1.8s cubic-bezier(.4, 0, .6, 1) var(--d, .2s) both; }
+
+/* ---------- Título de la serie ---------- */
+.hs .serie { position: absolute; left: 84px; right: 140px; top: 270px; z-index: 4; }
+.hs .serie .kicker { color: var(--amber); }
+.hs .serie .nombre { display: flex; align-items: baseline; gap: 22px; margin-top: 20px; }
+.hs .serie .nombre b { font: 400 132px/.9 var(--f-arch); letter-spacing: -.05em; color: #F2F5FA; }
+.hs .serie .nombre span { font: 400 132px/.9 var(--f-arch); letter-spacing: -.05em; color: var(--amber); }
+.hs .serie .bajada { margin-top: 22px; font: 400 64px/1.02 var(--f-arch); letter-spacing: -.03em; color: #F2F5FA; text-wrap: balance; }
+
+/* ---------- Hoja del informe de visita (registro técnico, crema) ---------- */
+.hs .informe { position: absolute; left: 70px; right: 136px; top: 600px; z-index: 5; color: #121826;
+  background: #F6F4EE; border-radius: 10px; padding: 30px 34px 26px; box-shadow: 0 34px 80px rgba(0, 0, 0, .55);
+  transform: rotate(-1.2deg);
+  background-image: linear-gradient(rgba(13, 45, 94, .05) 1px, transparent 1px); background-size: 100% 46px; }
+.hs .informe::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; border-radius: 10px 0 0 10px; background: var(--amber); }
+.hs .informe .cab { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 14px; border-bottom: 3px solid #0D2D5E; }
+.hs .informe .cab b { font: 400 50px/1 var(--f-arch); letter-spacing: -.02em; color: #0D2D5E; }
+.hs .informe .cab span { font: 500 22px/1.3 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: #4A5264; text-align: right; }
+.hs .informe .sub { margin-top: 10px; font: 500 21px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: #B36F00; }
+.hs .informe .grilla { display: grid; grid-template-columns: 1fr 1fr; border-left: 2px solid rgba(13, 45, 94, .2); margin-top: 18px; }
+.hs .informe .celda { padding: 14px 16px; border-right: 2px solid rgba(13, 45, 94, .2); border-bottom: 2px solid rgba(13, 45, 94, .2); }
+.hs .informe .celda:nth-child(-n+2) { border-top: 2px solid rgba(13, 45, 94, .2); }
+.hs .informe .celda.ancha { grid-column: span 2; }
+.hs .informe .k { font: 500 19px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: #4A5264; }
+.hs .informe .v { margin-top: 8px; font: 700 34px/1.15 var(--f-sans); color: #0D2D5E; }
+.hs .informe .v .mk { background: linear-gradient(180deg, transparent 58%, rgba(245, 166, 35, .55) 58%); padding: 0 4px; }
+.hs .informe .lista { margin-top: 16px; display: grid; gap: 12px; }
+.hs .informe .item { display: flex; align-items: center; gap: 16px; font: 600 33px/1.1 var(--f-sans); color: #121826; }
+.hs .informe .caja { width: 40px; height: 40px; flex-shrink: 0; border: 3px solid #0D2D5E; border-radius: 6px; position: relative; }
+.hs .informe .caja b { position: absolute; left: 6px; top: -10px; font: 400 44px/1 var(--f-arch); color: #E08A00; }
+.hs .informe .sello-n { position: absolute; right: 26px; bottom: 22px; transform: rotate(-9deg); text-align: center;
+  font: 700 26px/1.05 'Oswald', var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: #0D2D5E;
+  border: 4px solid #0D2D5E; border-radius: 10px; padding: 10px 14px 8px; opacity: .88; mix-blend-mode: multiply; }
+.hs .informe .sello-n small { display: block; font-size: 20px; letter-spacing: .18em; margin-top: 4px; }
+@keyframes rcHoja { from { opacity: 0; transform: translateY(160px) rotate(3deg); } to { opacity: 1; transform: rotate(-1.2deg); } }
+.hs.play .a-hoja { animation: rcHoja .8s cubic-bezier(.2, .9, .25, 1.05) var(--d, 0s) both; }
+@keyframes rcEscribe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.hs.play .a-escribe { animation: rcEscribe .5s steps(14) var(--d, 0s) both; }
+
+/* ---------- Fenología: de acá a la cosecha ---------- */
+.hs .feno { position: absolute; left: 84px; right: 140px; top: 330px; z-index: 4; }
+.hs .feno .t { font: 400 84px/1 var(--f-arch); letter-spacing: -.035em; color: #F2F5FA; text-wrap: balance; }
+.hs .feno .t .hl { color: var(--amber); }
+.hs .feno .eje { position: relative; margin-top: 70px; height: 300px; }
+.hs .feno .riel { position: absolute; left: 20px; right: 20px; top: 120px; height: 10px; border-radius: 5px; background: rgba(255, 255, 255, .2); }
+.hs .feno .lleno { position: absolute; left: 20px; top: 120px; height: 10px; width: 6%; border-radius: 5px; background: var(--amber); box-shadow: 0 0 24px rgba(245, 166, 35, .6); transform-origin: left center; }
+.hs .feno .nodo { position: absolute; top: 100px; width: 50px; height: 50px; margin-left: -25px; border-radius: 50%; background: #0A0F1B; border: 5px solid rgba(255, 255, 255, .45); }
+.hs .feno .nodo.hoy { background: var(--amber); border-color: #FFE2A6; box-shadow: 0 0 0 10px rgba(245, 166, 35, .25), 0 0 30px rgba(245, 166, 35, .8); }
+.hs .feno .et { position: absolute; top: 172px; transform: translateX(-50%); font: 500 26px/1.2 var(--f-mono); letter-spacing: .06em; color: rgba(242, 245, 250, .85); text-align: center; white-space: nowrap; }
+.hs .feno .et.hoy { color: var(--amber); }
+.hs .feno .marca-hoy { position: absolute; top: 0; transform: translateX(-30%); font: 500 26px/1.2 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: #0A0F1B; background: var(--amber); padding: 12px 16px; border-radius: 8px; white-space: nowrap; }
+.hs .feno .prox { margin-top: 30px; display: inline-flex; align-items: center; gap: 14px; padding: 18px 24px; border-radius: 14px; background: rgba(8, 12, 22, .86); border: 1.5px solid rgba(255, 255, 255, .22); font: 600 34px/1.2 var(--f-sans); color: #F2F5FA; }
+.hs .feno .prox b { color: var(--amber); }
+
+/* ---------- Cierre ---------- */
+.hs .cierre-r { position: absolute; left: 84px; right: 140px; top: 470px; z-index: 5; }
+.hs .cierre-r .endcard { gap: 26px; padding: 46px 44px; border-top: 4px solid var(--amber); background: rgba(8, 12, 22, .92); }
+.hs .cierre-r .serie-mini { font: 500 26px/1.2 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
+.hs .cierre-r .cta { font-size: 58px; line-height: 1.05; }
+.hs .cierre-r .cta svg { width: 60px; height: 60px; }
+.hs .cierre-r .cta2 { margin-top: -6px; font: 500 36px/1.3 var(--f-sans); color: var(--txt-2); }
+.hs .cierre-r .cta2 b { color: var(--txt); }
+.hs .cierre-r .boton-wa { font-size: 52px; padding: 24px 38px 24px 28px; }
+.hs .cierre-r .boton-wa svg { width: 56px; height: 56px; }
+.hs .cierre-r .logo-hs { height: 92px; }
+.hs .lote-real ~ .scene { z-index: 5; }

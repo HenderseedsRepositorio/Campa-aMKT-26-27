@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Sonido de las piezas W48 (maíz tardío): banda sintetizada acá mismo, sin música de terceros
+Sonido de las piezas W48–W50 (maíz tardío, Recorrida, El viernes): banda sintetizada acá mismo, sin música de terceros
 (no hay derechos que pagar ni riesgo de que Instagram silencie el video).
 
 Qué genera, por pieza:
@@ -198,7 +198,29 @@ def chat(m):
     m.add(7.2, pop(760), .45, pan=.3)
     m.add(8.2, campana(), .45); m.add(8.5, blip(990), .22)
 
+def recorrida(m):
+    """Recorrida 00 (W50): escaneo del visor, hoja del informe, birome, tildes, sello, línea de tiempo."""
+    base(m, 10.1, g_ritmo=.7)
+    m.add(.2, escaneo(1.8), .5)
+    m.add(.5, sello(), .55)                                      # cae el "00"
+    m.add(2.95, barrido(.55, 900, 7000), .45, pan=-.2)            # entra la hoja
+    for t, d in ((3.45, .35), (3.8, .3), (4.15, .5), (4.6, .3), (5.1, .3), (5.6, .4)): m.add(t, birome(d), .7, pan=.2)
+    for t in (4.7, 5.2, 5.7): m.add(t, pop(880), .4)              # tildes
+    m.add(6.7, sello(), 1.1)                                      # sello INCLUIDO
+    m.add(7.95, barrido(1.0, 300, 3000), .35)                     # se llena la línea de tiempo
+    for i in range(7): m.add(7.9 + i * .1, blip(880 * 2 ** (i / 12 * 2)), .18)
+    m.add(8.6, pop(620), .35); m.add(9.0, pop(700), .3)
+    m.add(10.1, barrido(.45, 800, 8000), .45)
+    m.add(10.25, campana(), .5); m.add(10.6, blip(990), .22)
+
+def viernes(m):
+    base(m, 0, con_bombo=False, suave=True)
+    for t in (.6, 1.3, 2.0): m.add(t, pop(600), .4)
+    m.add(2.8, campana(), .4)
+
 PIEZAS = {
+    '2026-W50-recorrida-00': recorrida,
+    '2026-W49-el-viernes': viernes,
     '2026-W48-sello-reel-ns7765': sellos_reel,
     '2026-W48-sello-reel-ns7624': sellos_reel,
     '2026-W48-sello-historia-tardio': sellos_historia,
@@ -224,18 +246,26 @@ def main():
     filtro_n = [a for a in sys.argv[1:] if not a.startswith('-')]
     for nombre, fn in PIEZAS.items():
         if filtro_n and not any(f in nombre for f in filtro_n): continue
-        mp4 = os.path.join(VIDEO, nombre + '.mp4')
-        if not os.path.exists(mp4): print('  falta', mp4); continue
-        m = Mezcla(duracion(mp4)); fn(m)
-        with tempfile.TemporaryDirectory() as tmp:
-            wav = os.path.join(tmp, 'a.wav'); salida = os.path.join(tmp, 'v.mp4')
-            escribir_wav(m, wav)
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp4, '-i', wav,
-                            '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy',
-                            '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
-                            '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', salida], check=True)
-            os.replace(salida, mp4)
-        print(f'  {nombre}.mp4  con sonido ({m.dur:.1f} s)')
+        if nombre.endswith('el-viernes'):
+            candidatos = sorted(f[:-4] for f in os.listdir(VIDEO) if f.startswith(nombre) and f.endswith('.mp4'))
+        else:
+            candidatos = [nombre]
+        for nombre in candidatos:
+            procesar(nombre, fn)
+
+def procesar(nombre, fn):
+    mp4 = os.path.join(VIDEO, nombre + '.mp4')
+    if not os.path.exists(mp4): print('  falta', mp4); return
+    m = Mezcla(duracion(mp4)); fn(m)
+    with tempfile.TemporaryDirectory() as tmp:
+        wav = os.path.join(tmp, 'a.wav'); salida = os.path.join(tmp, 'v.mp4')
+        escribir_wav(m, wav)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp4, '-i', wav,
+                        '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy',
+                        '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
+                        '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', salida], check=True)
+        os.replace(salida, mp4)
+    print(f'  {nombre}.mp4  con sonido ({m.dur:.1f} s)')
 
 if __name__ == '__main__':
     main()

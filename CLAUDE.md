@@ -16,6 +16,9 @@ Si cualquier otro archivo (estrategia, planes, skill, GOAL) dice otra cosa, vale
    informe de visita**, cuando se evalúa calidad de siembra. Se puede mostrar en ese contexto
    ("esto es lo que te llevás en el informe de visita"), nunca como gancho principal.
 
+**Plan vigente dic 2026 – feb 2027: `estrategia/plan-dic-feb-2027.md`** (serie semanal "Recorrida" + "El viernes de Henderseeds").
+Sonido de los videos: `python3 scripts/sonido-w48.py` después de `npm run videos` (que los deja mudos).
+
 **Estrategia vigente (07/10/2026): `docs/estrategia/index.html`** — publicada en
 https://henderseedsrepositorio.github.io/Campa-aMKT-26-27/estrategia/ . Manda sobre el resto de
 este archivo. Idea central: el motor es la venta directa planificada (mapa de cuentas en
