@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 08 · Un lote, tres lotes (croquis)</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden}
+  .ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.16%27/%3E%3C/svg%3E")}
+</style>
+<style>
+  .slide{background:#d2b583;background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.25),transparent 60%),radial-gradient(ellipse at 80% 90%,rgba(90,60,20,.25),transparent 60%)}
+  .fibras{position:absolute;inset:0;opacity:.5}
+  .lapiz{font-family:'Caveat';color:#2f2f33;font-weight:600}
+  h1{position:absolute;left:80px;top:60px;margin:0;font-size:120px;line-height:1;transform:rotate(-2deg);font-weight:700}
+  .croquis{position:absolute;left:40px;top:220px;width:1000px;height:760px;filter:url(#grafito)}
+  .cinta{position:absolute;left:90px;top:1010px;width:760px;padding:22px 30px 20px;background:rgba(245,240,225,.86);transform:rotate(-1.2deg);
+    box-shadow:0 3px 8px rgba(0,0,0,.15);font-family:'Courier Prime';font-size:29px;line-height:1.35;color:#222}
+  .cinta::before,.cinta::after{content:"";position:absolute;top:-14px;width:120px;height:40px;background:rgba(240,230,190,.75);transform:rotate(-6deg)}
+  .cinta::before{left:-40px}.cinta::after{right:-40px;transform:rotate(8deg)}
+  .cta{position:absolute;left:94px;bottom:46px;font-size:48px;line-height:1.05;font-weight:700;color:#0D2D5E;transform:rotate(-2deg)}
+  .logo{position:absolute;right:70px;bottom:60px;width:190px;mix-blend-mode:multiply}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="grafito"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="2.5"/></filter></svg>
+<div class="slide">
+  <svg class="fibras" viewBox="0 0 1080 1350"></svg>
+  <h1 class="lapiz">Un lote. Tres lotes.</h1>
+  <svg class="croquis" viewBox="0 0 1000 760" fill="none" stroke="#2f2f33" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 90 L880 70 L930 640 L120 690 Z" stroke-width="5"/>
+    <path d="M92 94 L876 74" stroke-width="2" opacity=".5"/>
+    <!-- loma: curvas de nivel -->
+    <path d="M620 140 C 760 120, 850 200, 840 280 C 830 350, 720 370, 640 330 C 560 290, 540 170, 620 140 Z" stroke-width="3"/>
+    <path d="M650 180 C 740 170, 790 220, 785 270 C 780 310, 710 320, 670 300 C 620 270, 610 200, 650 180 Z" stroke-width="3"/>
+    <path d="M690 220 C 730 215, 750 240, 745 260 C 735 285, 700 285, 685 268 C 670 250, 672 228, 690 220 Z" stroke-width="3"/>
+    <!-- bajo: rayado -->
+    <path id="bajo" d="M170 470 C 260 420, 420 440, 470 520 C 510 590, 420 650, 300 650 C 190 650, 120 560, 170 470 Z" stroke-width="3"/>
+    <g id="rayado" stroke-width="2" opacity=".75"></g>
+    <!-- tranquera y molino -->
+    <path d="M880 470 l60 -6 M880 490 l60 -6 M880 510 l60 -6 M880 462 l0 60 M940 456 l0 60" stroke-width="3"/>
+    <path d="M300 230 l0 -110 M270 230 l30 -110 l30 110 M300 120 l-34 -20 M300 120 l34 -20 M300 120 l-20 34 M300 120 l22 32" stroke-width="3"/>
+    <!-- flecha norte -->
+    <path d="M960 160 l0 -70 m-14 18 l14 -18 l14 18" stroke-width="4"/>
+    <g font-family="Caveat" font-weight="700" fill="#2f2f33" stroke="none">
+      <text x="948" y="196" font-size="42">N</text>
+      <text x="690" y="430" font-size="50">LOMA</text>
+      <text x="690" y="470" font-size="36" fill="#5a5a60">se seca primero</text>
+      <text x="320" y="400" font-size="50">MEDIA LOMA</text>
+      <text x="320" y="440" font-size="36" fill="#5a5a60">el "promedio" del lote</text>
+      <text x="200" y="720" font-size="50">BAJO</text>
+      <text x="300" y="720" font-size="36" fill="#5a5a60">guarda agua (y a veces se pasa)</text>
+      <text x="815" y="560" font-size="34">tranquera</text>
+      <text x="250" y="270" font-size="34">molino</text>
+    </g>
+    <path d="M720 395 C 716 380, 714 365, 712 345" stroke="#c62f2f" stroke-width="4"/>
+    <path d="M700 356 l12 -12 l10 14" stroke="#c62f2f" stroke-width="4"/>
+  </svg>
+  <div class="cinta">AMBIENTES. Cada parte del lote pide su híbrido y su densidad. Sembrarlo todo igual es promediar para abajo.</div>
+  <div class="lapiz cta">¿Lo dibujamos para tu campo?<br>→ 2314 53-0691</div>
+  <img class="logo" src="../assets/logo-henderseeds-navy.png" alt="Henderseeds">
+  <div class="ruido"></div>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+const f=document.querySelector('.fibras');
+for(let i=0;i<500;i++){const l=document.createElementNS(NS,'line');const x=Math.random()*1080,y=Math.random()*1350,a=Math.random()*Math.PI,L=6+Math.random()*26;
+ l.setAttribute('x1',x);l.setAttribute('y1',y);l.setAttribute('x2',x+Math.cos(a)*L);l.setAttribute('y2',y+Math.sin(a)*L);
+ l.setAttribute('stroke',Math.random()<.5?'rgba(90,60,25,.35)':'rgba(255,245,220,.35)');l.setAttribute('stroke-width',1+Math.random());f.appendChild(l)}
+const g=document.getElementById('rayado');
+for(let k=-200;k<400;k+=18){const l=document.createElementNS(NS,'line');l.setAttribute('x1',150+k);l.setAttribute('y1',680);l.setAttribute('x2',350+k);l.setAttribute('y2',420);g.appendChild(l)}
+const cp=document.createElementNS(NS,'clipPath');cp.id='cb';const u=document.createElementNS(NS,'use');u.setAttribute('href','#bajo');cp.appendChild(u);
+document.querySelector('.croquis').appendChild(cp);g.setAttribute('clip-path','url(#cb)');
+</script>
+</body></html>

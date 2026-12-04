@@ -18,7 +18,15 @@ Rotar el soporte y no repetir el mismo dos semanas seguidas:
 | Ticket / remito / boleta | Números, herramientas, márgenes | `docs/placas/2026-12-verano-02-ticket-trigo.html` |
 | Frase editorial (serif grande, firmada) | Postura, inicio de serie, reflexión | `docs/placas/2026-12-verano-03-frase-se-camina.html` |
 | Pizarrón de la oficina (tiza) | Cierres, avisos, efemérides, humor | `docs/placas/2026-12-verano-04-pizarron-cierre.html` |
-| A sumar: foto real + anotación a mano, post-it en el parabrisas, cartel pintado, mapa de lote dibujado | — | — |
+| Álbum de figuritas (carrusel coleccionable) | Plagas, malezas, enfermedades | `docs/placas/2026-12-verano-05-figuritas-plagas.html` |
+| Post-it | Recordatorios, listas, humor | `docs/placas/2026-12-verano-06-postit-parabrisas.html` |
+| Lámina ilustrada | Convocatorias, explicar un instrumento | `docs/placas/2026-12-verano-07-pluviometro.html` |
+| Croquis en papel madera | Ambientes, lotes | `docs/placas/2026-12-verano-08-croquis-lote.html` |
+| Almanaque de pared | Año nuevo, cambio de mes | `docs/placas/2026-12-verano-09-almanaque-2027.html` |
+| Sobre cerrado | Teasers, lanzamientos | `docs/placas/2026-12-verano-10-sobre-precampana-2728.html` |
+| Tapa de cuaderno | Abrir series | `docs/placas/2026-12-verano-11-diario-de-lote-tapa.html` |
+| Cartel de chapa | Alertas, frases fuertes | `docs/placas/2026-12-verano-12-cartel-calor.html` |
+| Por producir: foto real anotada, mapa dibujado, cartón en la puerta, talonario de cheques, monitor de rinde, carta manuscrita, revista/anuario, reel de celular | — | Catálogo completo en `docs/verano/` |
 
 ## Regla 2: siempre la marca de una mano
 En cada placa va al menos una de estas cosas: algo escrito a mano (Caveat), un

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Verano 26/27 · 05 · Álbum de figuritas: plagas del verano (carrusel)</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#EFE8D8;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");}
+  /* página de álbum: costura central y huecos de figuritas vacíos */
+  .album::before{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg, transparent 0 46px, rgba(0,0,0,.10) 46px 48px, transparent 48px)}
+  .hueco{position:absolute;width:300px;height:400px;border:3px dashed rgba(13,45,94,.20);border-radius:22px;
+    display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-size:90px;color:rgba(13,45,94,.12)}
+  .cab{position:absolute;left:86px;right:70px;top:62px;display:flex;justify-content:space-between;align-items:baseline;
+    font-family:'DM Mono';font-size:22px;letter-spacing:3px;color:#4A5264;text-transform:uppercase}
+  .pag{position:absolute;right:70px;bottom:52px;font-family:'Fraunces';font-style:italic;font-size:30px;color:#4A5264}
+
+  /* figurita */
+  .fig{position:absolute;left:150px;top:170px;width:780px;height:1010px;background:#fff;border-radius:34px;padding:22px;box-sizing:border-box;
+    box-shadow:0 2px 0 rgba(0,0,0,.08), 0 26px 50px rgba(40,25,10,.28);transform:rotate(-2.2deg)}
+  .fig::after{content:"";position:absolute;inset:0;border-radius:34px;pointer-events:none;
+    background:linear-gradient(120deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.35) 42%, rgba(255,255,255,0) 52%)}
+  .fig .dentro{width:100%;height:100%;border-radius:20px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+  .fig .ilus{height:560px;position:relative;overflow:hidden}
+  .fig .num{position:absolute;left:26px;top:22px;font-family:'Archivo Black';font-size:44px;color:#fff;
+    background:#0D2D5E;border-radius:50%;width:94px;height:94px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px #fff}
+  .fig .cult{position:absolute;right:24px;top:30px;font-family:'DM Mono';font-size:22px;letter-spacing:2px;text-transform:uppercase;
+    background:#fff;color:#0D2D5E;padding:10px 16px;border-radius:30px}
+  .fig .nombre{background:#0D2D5E;color:#fff;padding:22px 34px 18px}
+  .fig .nombre b{display:block;font-family:'Fraunces';font-weight:800;font-size:66px;line-height:1;letter-spacing:-1.5px}
+  .fig .nombre i{display:block;font-family:'Fraunces';font-style:italic;font-size:28px;color:#8FA0BE;margin-top:8px}
+  .fig .datos{flex:1;background:#FBF8F1;padding:22px 34px;font-family:'DM Sans';font-size:27px;line-height:1.38;color:#15181E}
+  .fig .datos p{margin:0 0 14px}
+  .fig .datos .k{font-family:'DM Mono';font-size:19px;letter-spacing:2.5px;text-transform:uppercase;color:#4A5264;display:block;margin-bottom:2px}
+  .nota{position:absolute;font-family:'Caveat';font-weight:700;color:#c62f2f;font-size:52px;line-height:1;transform:rotate(-6deg)}
+
+  /* tapa: sobre de figuritas */
+  .sobre{position:absolute;left:170px;top:150px;width:740px;height:1000px;transform:rotate(4deg);
+    background:linear-gradient(160deg,#0D2D5E 0%,#091E3E 70%);box-shadow:0 30px 60px rgba(40,25,10,.4)}
+  .sobre::before,.sobre::after{content:"";position:absolute;left:0;right:0;height:40px;
+    background:repeating-linear-gradient(90deg,#0b2550 0 10px,#123a74 10px 20px)}
+  .sobre::before{top:0} .sobre::after{bottom:0}
+  .sobre .brillo{position:absolute;inset:0;background:linear-gradient(115deg,transparent 25%,rgba(255,255,255,.18) 38%,transparent 50%)}
+  .sobre .t1{position:absolute;left:60px;right:60px;top:110px;font-family:'DM Mono';color:#F5A623;font-size:26px;letter-spacing:5px;text-transform:uppercase}
+  .sobre .t2{position:absolute;left:56px;right:40px;top:160px;font-family:'Fraunces';font-weight:800;color:#fff;font-size:120px;line-height:.92;letter-spacing:-3px}
+  .sobre .t3{position:absolute;left:60px;right:60px;top:445px;font-family:'Fraunces';font-style:italic;color:#E8EEF7;font-size:46px;line-height:1.1}
+  .sobre .estrella{position:absolute;right:50px;top:600px;width:230px;height:230px;border-radius:50%;background:#F5A623;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);
+    font-family:'Archivo Black';color:#0A0F1B;text-align:center;line-height:1}
+  .sobre .estrella b{font-size:92px} .sobre .estrella span{font-size:24px;letter-spacing:1px}
+  .sobre .logo{position:absolute;left:60px;bottom:90px;width:230px}
+  .sobre .oruga-tapa{position:absolute;left:30px;top:560px;width:430px;height:260px}
+  .desliza{position:absolute;left:86px;bottom:60px;font-family:'Caveat';font-weight:700;font-size:50px;color:#0D2D5E;transform:rotate(-3deg)}
+
+  /* cierre */
+  .mini{position:absolute;width:250px;height:330px;background:#fff;border-radius:20px;padding:12px;box-sizing:border-box;box-shadow:0 12px 24px rgba(40,25,10,.22)}
+  .mini .in{width:100%;height:100%;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+  .mini .ilu{flex:1;position:relative}
+  .mini .nm{background:#0D2D5E;color:#fff;font-family:'Fraunces';font-weight:800;font-size:28px;padding:12px 14px;line-height:1}
+  .cierre-t{position:absolute;left:86px;right:86px;top:900px;font-family:'Fraunces';color:#15181E;font-size:74px;line-height:1.02;letter-spacing:-2px}
+  .cierre-t em{color:#0D2D5E}
+  .cierre-s{position:absolute;left:86px;right:120px;top:1085px;font-family:'DM Sans';font-size:30px;line-height:1.45;color:#3a4150}
+  .wa{position:absolute;left:86px;bottom:70px;font-family:'DM Mono';font-size:30px;color:#0D2D5E;background:#F5A623;padding:14px 22px;border-radius:10px}
+</style>
+</head>
+<body>
+
+<!-- 1 · Tapa -->
+<div class="slide album">
+  <div class="cab"><span>Álbum del verano · 26/27</span><span>Carrusel 1/6</span></div>
+  <div class="sobre">
+    <div class="t1">Henderseeds presenta</div>
+    <div class="t2">Plagas del verano</div>
+    <div class="t3">Las 4 figuritas que no querés encontrar en tu lote.</div>
+    <svg class="oruga-tapa" data-oruga="recta" data-color="#9DBF5B" data-cabeza="#3d4a1f" viewBox="0 0 430 260"></svg>
+    <div class="estrella"><b>4</b><span>FIGURITAS</span></div>
+    <img class="logo" src="../assets/logo-henderseeds-white.png" alt="Henderseeds">
+    <div class="brillo"></div>
+  </div>
+  <div class="desliza">deslizá y completá el álbum →</div>
+</div>
+
+<!-- 2 · Gusano cortador -->
+<div class="slide album">
+  <div class="cab"><span>Álbum del verano · 26/27</span><span>Plagas</span></div>
+  <div class="hueco" style="left:70px;top:120px">01</div>
+  <div class="fig">
+    <div class="dentro">
+      <div class="ilus" style="background:radial-gradient(circle at 50% 40%,#c99a63,#8a5a2e)">
+        <svg data-suelo="1" style="position:absolute;inset:0" viewBox="0 0 736 560"></svg>
+        <svg data-oruga="c" data-color="#7a6a58" data-cabeza="#3a2c20" style="position:absolute;left:170px;top:120px;width:400px;height:360px" viewBox="0 0 400 360"></svg>
+        <div class="num">01</div><div class="cult">Maíz · Girasol</div>
+      </div>
+      <div class="nombre"><b>Gusano cortador</b><i>Agrotis spp.</i></div>
+      <div class="datos">
+        <p><span class="k">Cuándo</span>Implantación: las primeras semanas del cultivo.</p>
+        <p><span class="k">La señal</span>Plantas cortadas al ras y fallas en la línea. Trabaja de noche.</p>
+        <p><span class="k">Dónde mirar</span>Escarbá al lado de la planta cortada: aparece enroscado en forma de C.</p>
+      </div>
+    </div>
+  </div>
+  <div class="nota" style="right:60px;top:1190px">de noche no avisa</div>
+  <div class="pag">pág. 2</div>
+</div>
+
+<!-- 3 · Cogollero -->
+<div class="slide album">
+  <div class="cab"><span>Álbum del verano · 26/27</span><span>Plagas</span></div>
+  <div class="hueco" style="right:60px;top:120px">02</div>
+  <div class="fig" style="transform:rotate(1.8deg)">
+    <div class="dentro">
+      <div class="ilus" style="background:radial-gradient(circle at 40% 30%,#bfe08a,#5d8a2e)">
+        <svg data-hojas="1" style="position:absolute;inset:0" viewBox="0 0 736 560"></svg>
+        <svg data-oruga="recta" data-color="#6f6a4a" data-cabeza="#2a2418" data-y="1" style="position:absolute;left:120px;top:190px;width:500px;height:260px" viewBox="0 0 430 260"></svg>
+        <div class="num">02</div><div class="cult">Maíz</div>
+      </div>
+      <div class="nombre"><b>Cogollero</b><i>Spodoptera frugiperda</i></div>
+      <div class="datos">
+        <p><span class="k">Cuándo</span>Todo el ciclo vegetativo. El maíz tardío es el más expuesto.</p>
+        <p><span class="k">La señal</span>Hojas raspadas o con agujeros y "aserrín" adentro del cogollo.</p>
+        <p><span class="k">Cómo reconocerlo</span>Una Y invertida, clarita, en la cabeza.</p>
+      </div>
+    </div>
+  </div>
+  <div class="nota" style="left:70px;top:1195px">mirale la Y</div>
+  <div class="pag">pág. 3</div>
+</div>
+
+<!-- 4 · Isoca de la espiga -->
+<div class="slide album">
+  <div class="cab"><span>Álbum del verano · 26/27</span><span>Plagas</span></div>
+  <div class="hueco" style="left:70px;top:860px">03</div>
+  <div class="fig" style="transform:rotate(-1deg)">
+    <div class="dentro">
+      <div class="ilus" style="background:radial-gradient(circle at 60% 30%,#f3dc8c,#c89a2c)">
+        <svg data-espiga="1" style="position:absolute;inset:0" viewBox="0 0 736 560"></svg>
+        <svg data-oruga="arco" data-color="#a5b86a" data-cabeza="#8a5a2a" data-rayas="1" style="position:absolute;left:250px;top:40px;width:430px;height:260px" viewBox="0 0 430 260"></svg>
+        <div class="num">03</div><div class="cult">Maíz</div>
+      </div>
+      <div class="nombre"><b>Isoca de la espiga</b><i>Helicoverpa zea</i></div>
+      <div class="datos">
+        <p><span class="k">Cuándo</span>Desde floración, cuando aparecen los estigmas (el "pelo").</p>
+        <p><span class="k">La señal</span>Punta de la espiga comida y granos dañados: puerta de entrada a hongos.</p>
+        <p><span class="k">Dónde mirar</span>Abrí la chala en la punta de algunas espigas.</p>
+      </div>
+    </div>
+  </div>
+  <div class="nota" style="right:70px;top:1190px">abrí la chala</div>
+  <div class="pag">pág. 4</div>
+</div>
+
+<!-- 5 · Isoca medidora -->
+<div class="slide album">
+  <div class="cab"><span>Álbum del verano · 26/27</span><span>Plagas</span></div>
+  <div class="hueco" style="right:60px;top:860px">04</div>
+  <div class="fig" style="transform:rotate(2.4deg)">
+    <div class="dentro">
+      <div class="ilus" style="background:radial-gradient(circle at 50% 30%,#d9ec9a,#6f9a33)">
+        <svg data-girasol="1" style="position:absolute;inset:0" viewBox="0 0 736 560"></svg>
+        <svg data-oruga="medidora" data-color="#7fb446" data-cabeza="#55802a" data-rayas="1" style="position:absolute;left:150px;top:170px;width:470px;height:300px" viewBox="0 0 430 260"></svg>
+        <div class="num">04</div><div class="cult">Girasol</div>
+      </div>
+      <div class="nombre"><b>Isoca medidora</b><i>Rachiplusia nu</i></div>
+      <div class="datos">
+        <p><span class="k">Cuándo</span>Pleno verano, con el girasol en hoja.</p>
+        <p><span class="k">La señal</span>Defoliación: hojas comidas y agujereadas.</p>
+        <p><span class="k">Cómo reconocerla</span>Camina arqueando el cuerpo, "midiendo". Buscala en el envés de la hoja.</p>
+      </div>
+    </div>
+  </div>
+  <div class="nota" style="left:70px;top:1200px">camina midiendo</div>
+  <div class="pag">pág. 5</div>
+</div>
+
+<!-- 6 · Cierre -->
+<div class="slide album">
+  <div class="cab"><span>Álbum del verano · 26/27</span><span>¿Completo?</span></div>
+  <div class="mini" style="left:90px;top:150px;transform:rotate(-4deg)"><div class="in"><div class="ilu" style="background:#a87a48"><svg data-oruga="c" data-color="#7a6a58" data-cabeza="#3a2c20" style="position:absolute;inset:20px" viewBox="0 0 400 360"></svg></div><div class="nm">Cortador</div></div></div>
+  <div class="mini" style="left:330px;top:120px;transform:rotate(3deg)"><div class="in"><div class="ilu" style="background:#86b54e"><svg data-oruga="recta" data-color="#6f6a4a" data-cabeza="#2a2418" data-y="1" style="position:absolute;inset:40px 10px" viewBox="0 0 430 260"></svg></div><div class="nm">Cogollero</div></div></div>
+  <div class="mini" style="left:570px;top:160px;transform:rotate(-2deg)"><div class="in"><div class="ilu" style="background:#e2bd57"><svg data-oruga="arco" data-color="#a5b86a" data-cabeza="#8a5a2a" data-rayas="1" style="position:absolute;inset:40px 10px" viewBox="0 0 430 260"></svg></div><div class="nm">Isoca espiga</div></div></div>
+  <div class="hueco" style="left:700px;top:440px;width:230px;height:310px;font-size:110px;transform:rotate(5deg)">?</div>
+  <div class="mini" style="left:330px;top:470px;transform:rotate(-5deg)"><div class="in"><div class="ilu" style="background:#9cc458"><svg data-oruga="medidora" data-color="#7fb446" data-cabeza="#55802a" data-rayas="1" style="position:absolute;inset:40px 10px" viewBox="0 0 430 260"></svg></div><div class="nm">Medidora</div></div></div>
+  <div class="nota" style="left:660px;top:790px;color:#0D2D5E;font-size:42px">¿la que te falta<br>está en tu lote?</div>
+  <div class="cierre-t">¿Viste un bicho y no sabés <em>cuál es?</em></div>
+  <div class="cierre-s">Sacale una foto y mandánosla. Te decimos qué es y si vale la pena hacer algo.</div>
+  <div class="wa">WhatsApp · 2314 53-0691</div>
+</div>
+
+<script>
+/* Ilustraciones dibujadas con SVG: orugas y fondos. Sin fotos de stock. */
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e}
+function puntos(tipo,n){
+  const P=[];
+  for(let i=0;i<n;i++){const t=i/(n-1);let x,y;
+    if(tipo==='recta'){x=50+t*330;y=150+Math.sin(t*Math.PI*2)*12}
+    else if(tipo==='arco'){x=50+t*330;y=190-Math.sin(t*Math.PI)*90}
+    else if(tipo==='medidora'){x=60+t*310;y=200-Math.pow(Math.sin(t*Math.PI),.7)*150}
+    else {const a=Math.PI*0.15+t*Math.PI*1.55;x=200+Math.cos(a)*120;y=180+Math.sin(a)*120}
+    P.push([x,y])}
+  return P}
+document.querySelectorAll('svg[data-oruga]').forEach(s=>{
+  const tipo=s.dataset.oruga,col=s.dataset.color,cab=s.dataset.cabeza;const n=tipo==='c'?13:12;
+  const P=puntos(tipo,n);const r=tipo==='c'?30:26;
+  el('ellipse',{cx:215,cy:tipo==='c'?320:235,rx:170,ry:16,fill:'rgba(0,0,0,.18)'},s);
+  // patitas
+  P.forEach((p,i)=>{ if(tipo==='medidora'&&i>2&&i<n-3)return; if(i===n-1)return;
+    el('line',{x1:p[0],y1:p[1]+r*.6,x2:p[0]-4,y2:p[1]+r*1.15,stroke:'rgba(0,0,0,.45)','stroke-width':6,'stroke-linecap':'round'},s)});
+  P.forEach((p,i)=>{ if(i===n-1)return; const rr=r*(i===0?.8:1);
+    el('circle',{cx:p[0],cy:p[1],r:rr,fill:col,stroke:'rgba(0,0,0,.25)','stroke-width':2},s);
+    el('circle',{cx:p[0]-rr*.3,cy:p[1]-rr*.35,r:rr*.35,fill:'rgba(255,255,255,.22)'},s);
+    if(s.dataset.rayas) el('path',{d:`M${p[0]-rr*.8} ${p[1]+2} Q ${p[0]} ${p[1]+rr*.3} ${p[0]+rr*.8} ${p[1]+2}`,stroke:'rgba(255,255,255,.55)','stroke-width':4,fill:'none'},s);
+    el('circle',{cx:p[0]+rr*.2,cy:p[1]+rr*.1,r:3.2,fill:'rgba(0,0,0,.45)'},s);
+  });
+  const h=P[n-1];const hr=r*1.12;
+  el('circle',{cx:h[0],cy:h[1],r:hr,fill:cab,stroke:'rgba(0,0,0,.3)','stroke-width':2},s);
+  el('circle',{cx:h[0]-hr*.25,cy:h[1]-hr*.35,r:hr*.3,fill:'rgba(255,255,255,.18)'},s);
+  if(s.dataset.y) el('path',{d:`M${h[0]} ${h[1]-hr*.7} L${h[0]} ${h[1]} M${h[0]} ${h[1]} L${h[0]-hr*.55} ${h[1]+hr*.6} M${h[0]} ${h[1]} L${h[0]+hr*.55} ${h[1]+hr*.6}`,stroke:'#f4ecd2','stroke-width':6,'stroke-linecap':'round',fill:'none'},s);
+  el('circle',{cx:h[0]+hr*.35,cy:h[1]+hr*.1,r:5,fill:'#111'},s);
+});
+// fondo: suelo con planta cortada
+document.querySelectorAll('svg[data-suelo]').forEach(s=>{
+  el('rect',{x:0,y:400,width:736,height:160,fill:'rgba(70,40,15,.35)'},s);
+  for(let i=0;i<70;i++) el('circle',{cx:Math.random()*736,cy:380+Math.random()*180,r:2+Math.random()*7,fill:'rgba(60,35,15,'+(.2+Math.random()*.3)+')'},s);
+  el('path',{d:'M600 400 L604 330',stroke:'#6b8f3a','stroke-width':12,'stroke-linecap':'round'},s);
+  el('path',{d:'M560 300 Q 610 260 660 230 M600 320 Q 640 300 700 300',stroke:'#7da447','stroke-width':14,fill:'none','stroke-linecap':'round',transform:'rotate(70 600 330)'},s);
+});
+// fondo: hojas de maíz
+document.querySelectorAll('svg[data-hojas]').forEach(s=>{
+  [[-40,560,300,0,'#4f7d24'],[736,560,420,-10,'#6a9a32'],[300,600,380,40,'#3f6a1c']].forEach(([x,y,l,o,c])=>{
+    el('path',{d:`M${x} ${y} Q ${x+(x<300?260:-260)} ${y-l*.6} ${x+(x<300?420:-420)} ${y-l-o}`,stroke:c,'stroke-width':70,fill:'none','stroke-linecap':'round',opacity:.85},s)});
+  for(let i=0;i<9;i++) el('ellipse',{cx:120+Math.random()*500,cy:80+Math.random()*350,rx:10+Math.random()*16,ry:6+Math.random()*8,fill:'rgba(240,240,200,.55)'},s);
+});
+// fondo: espiga
+document.querySelectorAll('svg[data-espiga]').forEach(s=>{
+  el('path',{d:'M140 600 Q 120 380 250 230 Q 330 170 360 200 Q 350 300 260 420 Q 200 520 210 600 Z',fill:'#8fb04a'},s);
+  for(let r=0;r<9;r++)for(let c=0;c<4;c++) el('ellipse',{cx:215+c*28-r*6,cy:520-r*34,rx:13,ry:15,fill:r>6?'#b98a3a':'#f2d36b',stroke:'rgba(0,0,0,.15)'},s);
+  for(let i=0;i<14;i++) el('path',{d:`M300 220 q ${20+i*6} ${-60-i*4} ${60+i*10} ${-90+i*3}`,stroke:'#c9824a','stroke-width':3,fill:'none',opacity:.8},s);
+});
+// fondo: hoja de girasol con agujeros
+document.querySelectorAll('svg[data-girasol]').forEach(s=>{
+  el('path',{d:'M-30 520 C 120 120, 520 40, 760 140 C 640 420, 300 600, -30 520 Z',fill:'#4f8a2a'},s);
+  el('path',{d:'M-20 515 C 220 380, 480 230, 750 150',stroke:'rgba(255,255,255,.25)','stroke-width':6,fill:'none'},s);
+  for(let i=0;i<10;i++) el('ellipse',{cx:100+Math.random()*520,cy:200+Math.random()*260,rx:12+Math.random()*22,ry:8+Math.random()*14,fill:'#cfe58e'},s);
+});
+</script>
+</body>
+</html>

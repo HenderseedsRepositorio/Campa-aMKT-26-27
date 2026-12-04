@@ -110,4 +110,8 @@ meta-ads/
 - ✅ Estructura inicial creada (junio 2026, semana W24).
 - ✅ Primer post de lanzamiento de precampaña 26/27 ya publicado por Henderseeds,
   previo a este repo. `[COMPLETAR: link o texto del post para mantener coherencia]`
+- ✅ Dic 2026: arranca la **Temporada de lote · Verano 26/27** (post-siembra). Línea visual
+  nueva "toque humano" (`brand/linea-verano-toque-humano.md`), 12 piezas listas y plan
+  dic→may en `docs/verano/` (datos en `docs/verano/datos.js`). Para contenido de verano,
+  seguir esa línea y no la estética navy agro-tech de la precampaña.
 - ⏳ Datos pendientes de carga: ver los `[COMPLETAR]` en `contexto/` y `brand/`.

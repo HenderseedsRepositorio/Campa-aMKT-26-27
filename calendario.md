@@ -57,6 +57,29 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 | 2026-W39 | 21/09 | 💡 Girasol: pre-siembra en la zona | 💡 Herramientas | 💡 Técnico: dato de siembra |
 | 2026-W40 | 28/09 | 💡 Transición a campaña 26/27 sembrada | 💡 Balance de precampaña | 💡 Institucional |
 
+## Temporada de lote · Verano 26/27 (dic 2026 → may 2027)
+
+> Plan completo, piezas listas, copys y descargas en la página
+> **[Verano 26/27](docs/verano/index.html)** (`docs/verano/`, publicada en GitHub Pages).
+> La fuente de verdad del plan es `docs/verano/datos.js`: al publicar una pieza, cambiar
+> su `estado` a `"publicada"`. Línea visual: `brand/linea-verano-toque-humano.md`.
+
+| Semana | Lunes | Pieza | Estilo | Estado |
+|--------|-------|-------|--------|--------|
+| 2026-W50 | 07/12 | En diciembre el lote se camina | Frase editorial | ✅ lista |
+| 2026-W50 | 07/12 | Recorrida de diciembre: qué miramos | Libreta | ✅ lista |
+| 2026-W50 | 07/12 | Ticket de cosecha: ¿te cerró el trigo? | Ticket | ✅ lista |
+| 2026-W51 | 14/12 | Álbum del verano: 4 plagas (carrusel 6) | Figuritas | ✅ lista |
+| 2026-W51 | 14/12 | Un lote, tres lotes (ambientes) | Croquis | ✅ lista |
+| 2026-W51 | 14/12 | Post-it: antes del 31 | Post-it | ✅ lista |
+| 2026-W52 | 21/12 | Pizarrón: cierre 2026 y felices fiestas | Pizarrón | ✅ lista |
+| 2026-W53 | 28/12 | ¿Cuánto llovió en tu campo? (convocatoria) | Lámina | ✅ lista |
+| 2026-W53 | 28/12 | Almanaque 2027 | Almanaque | ✅ lista |
+| 2027-W01 | 04/01 | Diario de lote · Ep. 0 | Tapa de cuaderno | ✅ lista `[COMPLETAR: lote y fotógrafo]` |
+| 2027-W02 | 11/01 | Calor en floración | Cartel de chapa | ✅ lista |
+| 2027-W19 | 10/05 | Sobre cerrado: precampaña 27/28 | Sobre | ✅ lista |
+| ene → may | — | 23 ideas en banco (Diario de lote, mapa de lluvias, carnaval, cheques, Expoagro, cosecha, anuario…) | varios | 💡 ver página |
+
 ## Reglas de mantenimiento
 - Al generar un lote semanal: actualizar el estado (💡 → ✍️) y linkear el archivo del post.
 - Al publicar: marcar 📤 con fecha real; si se pauta, 📣 + link al brief.

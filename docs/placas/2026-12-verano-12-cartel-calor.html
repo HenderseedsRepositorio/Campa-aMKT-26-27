@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 12 · Cartel de chapa: calor en floración</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden}
+  .ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.16%27/%3E%3C/svg%3E")}
+</style>
+<style>
+  .slide{background:linear-gradient(180deg,#f6d98a 0%,#f3b25a 45%,#e48a3a 62%,#7a6a2a 63%,#5d5422 100%)}
+  .sol{position:absolute;left:640px;top:80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#fff6d0 0%,#ffe08a 40%,rgba(255,200,90,0) 70%)}
+  .poste{position:absolute;width:26px;top:860px;bottom:0;background:linear-gradient(90deg,#4a3420,#6e4f30,#3e2b1a)}
+  .alambre{position:absolute;left:0;right:0;height:2px;background:rgba(40,30,20,.7)}
+  .chapa{position:absolute;left:80px;top:180px;width:920px;height:700px;transform:rotate(-2.5deg);border-radius:6px;
+    background:#7d8a8f;background-image:
+      radial-gradient(ellipse 160px 90px at 12% 85%,rgba(150,70,20,.75),transparent 70%),
+      radial-gradient(ellipse 120px 60px at 88% 12%,rgba(150,70,20,.7),transparent 70%),
+      radial-gradient(ellipse 80px 140px at 95% 70%,rgba(120,55,15,.6),transparent 70%),
+      radial-gradient(ellipse 200px 60px at 50% 100%,rgba(140,65,20,.55),transparent 70%),
+      repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 40px,rgba(0,0,0,.14) 40px 80px),
+      linear-gradient(160deg,#2c4462,#18283d);
+    box-shadow:0 30px 40px rgba(60,30,10,.45)}
+  .tornillo{position:absolute;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ddd,#444)}
+  .pintura{position:absolute;left:60px;right:60px;top:70px;font-family:'Permanent Marker';color:#fbf7ea;font-size:92px;line-height:1.02;filter:url(#pintado);text-shadow:0 0 1px rgba(255,255,255,.5)}
+  .pintura .am{color:#F5A623}
+  .goteo{position:absolute;inset:0}
+  .bajada{position:absolute;left:80px;right:80px;top:960px;font-family:'DM Sans';font-size:31px;line-height:1.45;color:#fff;text-shadow:0 1px 8px rgba(40,20,0,.5)}
+  .bajada b{color:#fff}
+  .pie{position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end}
+  .pie span{font-family:'DM Mono';font-size:24px;letter-spacing:2px;color:#fff3dc}
+  .pie img{width:200px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="pintado"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" result="r"/><feColorMatrix in="r" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.55" result="h"/><feComposite in="SourceGraphic" in2="h" operator="in" result="g"/><feTurbulence type="turbulence" baseFrequency=".04" numOctaves="1" result="o"/><feDisplacementMap in="g" in2="o" scale="4"/></filter></svg>
+<div class="slide">
+  <div class="sol"></div>
+  <div class="alambre" style="top:940px"></div><div class="alambre" style="top:990px"></div>
+  <div class="poste" style="left:160px"></div><div class="poste" style="left:880px"></div>
+  <div class="chapa">
+    <div class="tornillo" style="left:24px;top:24px"></div><div class="tornillo" style="right:24px;top:24px"></div>
+    <div class="tornillo" style="left:24px;bottom:24px"></div><div class="tornillo" style="right:24px;bottom:24px"></div>
+    <div class="pintura">CON CALOR EN FLORACIÓN EL MAÍZ NO SE QUEJA.<br><span class="am">PERO SUFRE.</span></div>
+      </div>
+  <div class="bajada">Si un golpe de calor cae justo en floración, cuesta la polinización y se pierden granos. <b>Unas dos semanas después, abrí algunas espigas y contá cuántos granos quedaron.</b></div>
+  <div class="pie"><span>¿DUDAS? 2314 53-0691</span><img src="../assets/logo-henderseeds-white.png" alt="Henderseeds"></div>
+  <div class="ruido"></div>
+</div>
+</body></html>

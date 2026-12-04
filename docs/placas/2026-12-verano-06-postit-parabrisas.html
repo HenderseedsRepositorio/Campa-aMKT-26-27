@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 06 · Post-it en el parabrisas</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden}
+  .ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.16%27/%3E%3C/svg%3E")}
+</style>
+<style>
+  .cielo{position:absolute;inset:0;background:linear-gradient(180deg,#9cc3e0 0%,#cfe0e8 38%,#f2e3b8 52%,#d7b85d 54%,#b99a3e 62%,#7e8f3a 70%,#5f7330 100%);filter:blur(6px);transform:scale(1.05)}
+  .surcos{position:absolute;left:-200px;right:-200px;top:740px;bottom:0;filter:blur(5px);opacity:.5;
+    background:repeating-linear-gradient(100deg,rgba(60,80,20,.5) 0 8px,transparent 8px 40px)}
+  .vidrio{position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 60%,rgba(255,255,255,.12) 70%,rgba(255,255,255,0) 80%)}
+  .polvo{position:absolute;inset:0}
+  .marco{position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse 140% 120% at 50% 35%,transparent 58%,rgba(15,18,24,.9) 75%)}
+  .tablero{position:absolute;left:-40px;right:-40px;bottom:0;height:240px;border-radius:50% 50% 0 0/40% 40% 0 0;
+    background:linear-gradient(#2b2e33,#17191c);box-shadow:0 -10px 30px rgba(0,0,0,.5)}
+  .tablero::before{content:"";position:absolute;left:0;right:0;top:0;height:18px;border-radius:inherit;background:rgba(255,255,255,.06)}
+  .postit{position:absolute;left:170px;top:170px;width:740px;height:720px;background:#ffe66b;transform:rotate(-3deg);
+    box-shadow:0 28px 30px -18px rgba(0,0,0,.45), 0 4px 8px rgba(0,0,0,.15);
+    background-image:linear-gradient(180deg,rgba(0,0,0,.05) 0,rgba(0,0,0,0) 14%),linear-gradient(0deg,rgba(0,0,0,.08),rgba(0,0,0,0) 10%)}
+  .postit::after{content:"";position:absolute;right:0;bottom:0;width:90px;height:90px;
+    background:linear-gradient(135deg,#ffe66b 0 49%,#e6c94a 50%,#f2d75a 100%);box-shadow:-6px -6px 12px rgba(0,0,0,.12);border-top-left-radius:6px}
+  .pt{position:absolute;left:58px;right:40px;top:44px;font-family:'Permanent Marker';color:#1d1d1d}
+  .pt h2{margin:0;font-weight:400;font-size:76px;line-height:1;letter-spacing:1px}
+  .pt ul{list-style:none;padding:0;margin:26px 0 0;font-family:'Caveat';font-weight:700;font-size:54px;line-height:72px}
+  .pt li::before{content:"";display:inline-block;width:30px;height:30px;border:4px solid #1d1d1d;border-radius:4px;margin-right:18px;transform:translateY(2px) rotate(-3deg)}
+  .pt li.ok::before{background:linear-gradient(45deg,transparent 45%,#1d1d1d 45% 55%,transparent 55%),linear-gradient(-45deg,transparent 45%,#1d1d1d 45% 55%,transparent 55%)}
+  .pt .ult{color:#0D2D5E}
+  .sticker{position:absolute;right:70px;top:80px;width:200px;opacity:.85;transform:rotate(4deg)}
+  .copy{position:absolute;left:80px;right:80px;bottom:90px;color:#E8EEF7;font-family:'Fraunces';font-style:italic;font-size:46px;line-height:1.1;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+  .copy span{font-family:'DM Mono';font-style:normal;font-size:22px;letter-spacing:3px;display:block;margin-top:14px;color:#F5A623}
+</style></head><body>
+<div class="slide">
+  <div class="cielo"></div><div class="surcos"></div><div class="vidrio"></div>
+  <svg class="polvo" viewBox="0 0 1080 1350"></svg>
+  <div class="marco"></div>
+  <img class="sticker" src="../assets/logo-henderseeds-white.png" alt="Henderseeds">
+  <div class="postit"><div class="pt">
+    <h2>ANTES DEL 31</h2>
+    <ul>
+      <li class="ok">recorrer el maíz tardío</li>
+      <li>¿cómo viene el girasol?</li>
+      <li class="ok">números del trigo</li>
+      <li>yerba para el termo</li>
+      <li class="ult">llamar a los de Henderseeds</li>
+    </ul>
+  </div></div>
+  <div class="tablero"></div>
+  <div class="copy">La lista que todos tenemos pegada en algún lado.<span>2314 53-0691 · WHATSAPP</span></div>
+  <div class="ruido"></div>
+</div>
+<script>
+const s=document.querySelector('.polvo');
+for(let i=0;i<260;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+ c.setAttribute('cx',Math.random()*1080);c.setAttribute('cy',Math.random()*1000);c.setAttribute('r',Math.random()*2.6+.4);
+ c.setAttribute('fill','rgba(255,250,235,'+(Math.random()*.35+.1)+')');s.appendChild(c)}
+// barrido del limpiaparabrisas
+const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+p.setAttribute('d','M120 1100 A 760 760 0 0 1 700 300');p.setAttribute('stroke','rgba(255,255,255,.10)');p.setAttribute('stroke-width','60');p.setAttribute('fill','none');s.appendChild(p);
+</script>
+</body></html>
