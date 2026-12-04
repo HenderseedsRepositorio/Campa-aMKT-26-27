@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 07 · ¿Cuánto llovió en tu campo?</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden}
+  .ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.16%27/%3E%3C/svg%3E")}
+</style>
+<style>
+  .slide{background:#F3EFE5}
+  .top{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;font-family:'DM Mono';font-size:22px;letter-spacing:3px;color:#4A5264;text-transform:uppercase}
+  h1{position:absolute;left:76px;top:130px;width:560px;margin:0;font-family:'Fraunces';font-weight:400;font-size:112px;line-height:.95;letter-spacing:-3.5px;color:#15181E}
+  h1 em{color:#0D2D5E}
+  .pluvio{position:absolute;right:70px;top:90px;width:330px;height:1140px}
+  .txt{position:absolute;left:80px;width:520px;top:540px;font-family:'DM Sans';font-size:31px;line-height:1.45;color:#3a4150}
+  .txt b{color:#15181E}
+  .mapa{position:absolute;left:60px;top:800px;width:600px;height:330px}
+  .mano{font-family:'Caveat';font-weight:700}
+  .cta{position:absolute;left:80px;bottom:72px;display:flex;align-items:center;gap:22px}
+  .cta .wa{font-family:'DM Mono';font-size:30px;color:#fff;background:#0D2D5E;padding:16px 24px;border-radius:10px}
+  .cta .n{font-family:'Caveat';font-weight:700;font-size:46px;color:#0D2D5E;transform:rotate(-3deg)}
+  .logo{position:absolute;left:690px;bottom:74px;width:160px;mix-blend-mode:multiply}
+</style></head><body>
+<div class="slide">
+  <div class="top"><span>Serie · El agua de la zona</span><span>Mensual</span></div>
+  <h1>¿Cuánto llovió en <em>tu</em> campo?</h1>
+  <div class="txt">Mandanos la foto de tu pluviómetro. Juntamos los de <b>Henderson, Daireaux y Bolívar</b> y todos los meses publicamos el mapa de lluvias de la zona.</div>
+
+  <svg class="mapa" viewBox="0 0 600 330" fill="none" stroke-linecap="round">
+    <path d="M30 40 C 200 20, 420 30, 570 60 C 590 150, 560 250, 540 310 C 380 300, 180 320, 40 300 C 20 220, 40 120, 30 40 Z" stroke="#9aa3b5" stroke-width="3" stroke-dasharray="2 10"/>
+    <g font-family="Caveat" font-weight="700" fill="#0D2D5E" stroke="none">
+      <circle cx="140" cy="95" r="12" fill="#0D2D5E"/><text x="164" y="104" font-size="44">Henderson</text>
+      <text x="164" y="146" font-size="38" fill="#c62f2f">¿__ mm?</text><text x="250" y="212" font-size="38" fill="#c62f2f" transform="rotate(-4 250 212)">¿y en tu campo?</text>
+      <circle cx="160" cy="240" r="12" fill="#0D2D5E"/><text x="184" y="252" font-size="44">Daireaux</text>
+      <text x="184" y="292" font-size="38" fill="#c62f2f">¿__ mm?</text>
+      <circle cx="450" cy="120" r="12" fill="#0D2D5E"/><text x="380" y="80" font-size="44">Bolívar</text>
+      <text x="410" y="170" font-size="38" fill="#c62f2f">¿__ mm?</text>
+    </g>
+    <path d="M520 230 l0 -50 m-10 14 l10 -14 l10 14" stroke="#0D2D5E" stroke-width="4"/>
+    <text x="510" y="262" font-family="Caveat" font-size="34" fill="#0D2D5E" stroke="none">N</text>
+  </svg>
+
+  <svg class="pluvio" viewBox="0 0 330 1140">
+    <defs>
+      <linearGradient id="vid" x1="0" x2="1"><stop offset="0" stop-color="#cfd8e3" stop-opacity=".9"/><stop offset=".25" stop-color="#ffffff" stop-opacity=".85"/><stop offset=".6" stop-color="#e6edf4" stop-opacity=".6"/><stop offset="1" stop-color="#b8c4d2" stop-opacity=".9"/></linearGradient>
+      <linearGradient id="agua" x1="0" x2="1"><stop offset="0" stop-color="#5d86b8"/><stop offset=".3" stop-color="#8db3dd"/><stop offset="1" stop-color="#4c74a6"/></linearGradient>
+      <linearGradient id="pal" x1="0" x2="1"><stop offset="0" stop-color="#8a6440"/><stop offset=".5" stop-color="#a77d52"/><stop offset="1" stop-color="#6e4c2c"/></linearGradient>
+    </defs>
+    <rect x="135" y="560" width="70" height="600" fill="url(#pal)"/>
+    <g stroke="#7a5a3a" stroke-width="3" opacity=".5"><path d="M150 600 l4 200 M185 700 l-3 260 M165 900 l2 200"/></g>
+    <rect x="120" y="600" width="100" height="22" rx="4" fill="#555"/><rect x="120" y="680" width="100" height="22" rx="4" fill="#555"/>
+    <path d="M60 40 L270 40 L215 150 L125 150 Z" fill="url(#vid)" stroke="#8b97a8" stroke-width="3"/>
+    <rect x="105" y="150" width="130" height="560" rx="14" fill="url(#vid)" stroke="#8b97a8" stroke-width="3"/>
+    <rect x="110" y="470" width="120" height="236" rx="10" fill="url(#agua)" opacity=".85"/>
+    <ellipse cx="170" cy="470" rx="60" ry="8" fill="#a9c8ea"/>
+    <g font-family="DM Mono" font-size="18" fill="#2d3a4f">
+      
+    </g>
+    <g id="marcas" stroke="#2d3a4f" stroke-width="2"></g>
+    <path d="M118 180 L118 680" stroke="rgba(255,255,255,.8)" stroke-width="8" stroke-linecap="round"/>
+  </svg>
+
+  <div class="cta"><span class="wa">WhatsApp · 2314 53-0691</span></div>
+  <img class="logo" src="../assets/logo-henderseeds-navy.png" alt="Henderseeds">
+  <div class="ruido"></div>
+</div>
+<script>
+const g=document.getElementById('marcas');
+for(let mm=0;mm<=100;mm+=5){const y=700-mm*5;const l=document.createElementNS('http://www.w3.org/2000/svg','line');
+ l.setAttribute('x1',235-(mm%10?18:34));l.setAttribute('x2',235);l.setAttribute('y1',y);l.setAttribute('y2',y);g.appendChild(l);
+ if(mm%20===0&&mm>0){const t=document.createElementNS('http://www.w3.org/2000/svg','text');t.textContent=mm;t.setAttribute('x',150);t.setAttribute('y',y+6);
+ t.setAttribute('font-family','DM Mono');t.setAttribute('font-size','20');t.setAttribute('fill','#2d3a4f');t.setAttribute('stroke','none');g.appendChild(t)}}
+</script>
+</body></html>

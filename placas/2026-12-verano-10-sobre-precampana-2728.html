@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 10 · Sobre cerrado: precampaña 27/28 (teaser)</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden}
+  .ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.16%27/%3E%3C/svg%3E")}
+</style>
+<style>
+  .slide{background:#3a2a1c;background-image:repeating-linear-gradient(88deg,rgba(0,0,0,.18) 0 2px,transparent 2px 26px),linear-gradient(160deg,#5a3f28,#2e2016)}
+  .sobre{position:absolute;left:110px;top:260px;width:860px;height:600px;transform:rotate(-3deg);background:#c8a46a;
+    background-image:radial-gradient(ellipse at 30% 30%,rgba(255,255,255,.22),transparent 60%),linear-gradient(0deg,rgba(0,0,0,.08),transparent 40%);
+    box-shadow:0 40px 60px rgba(0,0,0,.55);border-radius:4px}
+  .solapa{position:absolute;left:0;top:0;width:860px;height:330px}
+  .etiq{position:absolute;left:70px;top:350px;width:560px;padding:18px 26px;background:#f4efe2;font-family:'Courier Prime';font-size:27px;line-height:1.45;color:#222;transform:rotate(1deg);box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  .etiq b{font-size:32px}
+  .lacre{position:absolute;left:378px;top:262px;width:120px;height:120px;border-radius:50%;
+    background:radial-gradient(circle at 38% 34%,#ffd27a,#F5A623 45%,#b5700c 100%);box-shadow:0 6px 10px rgba(0,0,0,.4), inset 0 0 0 10px rgba(0,0,0,.08);
+    display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-weight:800;font-size:60px;color:#7a4a08}
+  .sello{position:absolute;right:50px;top:130px;width:270px;padding:14px 10px;border:6px solid rgba(198,47,47,.8);color:rgba(198,47,47,.85);
+    font-family:'Archivo Black';font-size:30px;line-height:1.1;text-align:center;transform:rotate(-12deg);border-radius:8px;letter-spacing:1px;filter:url(#tinta)}
+  .h{position:absolute;left:80px;right:80px;top:80px;font-family:'Fraunces';font-weight:400;font-size:84px;line-height:1;letter-spacing:-2px;color:#F3EFE5}
+  .h em{color:#F5A623}
+  .nota{position:absolute;left:120px;top:930px;font-family:'Caveat';font-weight:700;font-size:58px;color:#F3EFE5;transform:rotate(-3deg);line-height:1.05}
+  .pie{position:absolute;left:80px;right:80px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end}
+  .pie span{font-family:'DM Mono';font-size:22px;letter-spacing:3px;color:#d9c7a8}
+  .pie img{width:200px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="tinta"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="r"/><feColorMatrix in="r" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.8 1.5" result="h"/><feComposite in="SourceGraphic" in2="h" operator="in"/></filter></svg>
+<div class="slide">
+  <div class="h">Ya estamos armando <em>la que viene.</em></div>
+  <div class="sobre">
+    <svg class="solapa" viewBox="0 0 860 330"><path d="M0 0 L430 320 L860 0 Z" fill="#b8925a"/><path d="M0 0 L430 320 L860 0" stroke="rgba(0,0,0,.18)" stroke-width="3" fill="none"/></svg>
+    <div class="lacre">H</div>
+    <div class="etiq"><b>PRECAMPAÑA 27/28</b><br>De: Henderseeds<br>Para: el productor de la zona<br>Abrir: otoño 2027</div>
+    <div class="sello">NO ABRIR<br>TODAVÍA</div>
+  </div>
+  <div class="nota">Por ahora, solo te podemos decir<br>que vale la pena esperarlo.</div>
+  <div class="pie"><span>HENDERSON · DAIREAUX · BOLÍVAR</span><img src="../assets/logo-henderseeds-white.png" alt="Henderseeds"></div>
+  <div class="ruido"></div>
+</div>
+</body></html>

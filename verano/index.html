@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HenderSeeds — Temporada de lote · Verano 26/27</title>
+<meta name="description" content="Plan de contenido de verano 26/27: piezas listas, banco de ideas, estilos y copys.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+:root{
+  --crema:#F3EFE5; --papel:#FBF8F1; --arena:#E8E0CE; --tinta:#15181E; --gris:#4A5264; --gris2:#7b8191;
+  --navy:#0D2D5E; --navy-d:#091E3E; --ambar:#F5A623; --rojo:#c62f2f; --wa:#25D366;
+  --borde:rgba(21,24,30,.12); --sombra:0 1px 2px rgba(40,30,10,.08),0 10px 30px -12px rgba(40,30,10,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--crema);color:var(--tinta);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+a{color:inherit}
+.mono{font-family:'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.mano{font-family:'Caveat',cursive;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+
+/* nav */
+.topnav{position:sticky;top:0;z-index:40;background:rgba(243,239,229,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--borde)}
+.topnav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+.topnav img{height:30px;display:block}
+.topnav nav{display:flex;gap:18px;margin-left:auto;overflow-x:auto}
+.topnav nav a{text-decoration:none;color:var(--gris);white-space:nowrap}
+.topnav nav a:hover,.topnav nav a.on{color:var(--navy)}
+.topnav nav a.on{border-bottom:2px solid var(--ambar);padding-bottom:3px}
+
+/* hero */
+.hero{padding:72px 0 40px;border-bottom:1px solid var(--borde)}
+.hero .grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:end}
+.hero .kicker{color:var(--gris);margin-bottom:18px;display:flex;gap:14px;align-items:center}
+.hero .kicker i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ambar)}
+.hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(56px,8.4vw,118px);line-height:.92;letter-spacing:-.04em;margin:0}
+.hero h1 em{color:var(--navy);position:relative;white-space:nowrap}
+.hero h1 svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.3em}
+.hero .lead{font-size:19px;color:#3a4150;max-width:520px;margin:28px 0 0}
+.hero .lead b{color:var(--tinta)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--borde);border-radius:14px;background:var(--papel);overflow:hidden;box-shadow:var(--sombra)}
+.stats div{padding:20px 18px;border-right:1px solid var(--borde)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:'Fraunces';font-weight:600;font-size:46px;line-height:1;letter-spacing:-.03em}
+.stats span{color:var(--gris)}
+.nota-hero{font-size:30px;color:var(--rojo);transform:rotate(-3deg);margin:0 0 18px 6px;line-height:1}
+
+/* idea */
+.idea{padding:56px 0;border-bottom:1px solid var(--borde)}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-h h2{font-family:'Fraunces';font-weight:400;font-size:44px;letter-spacing:-.03em;margin:0;line-height:1}
+.sec-h h2 em{color:var(--navy)}
+.sec-h p{margin:0;color:var(--gris);max-width:520px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tres article{background:var(--papel);border:1px solid var(--borde);border-radius:14px;padding:24px 24px 22px;box-shadow:var(--sombra)}
+.tres article .n{font-family:'Fraunces';font-style:italic;font-size:22px;color:var(--ambar)}
+.tres article h3{font-family:'Fraunces';font-weight:600;font-size:24px;margin:6px 0 8px;letter-spacing:-.01em}
+.tres article p{margin:0;color:#3a4150}
+.ejes{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.eje{display:inline-flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--borde);border-radius:30px;padding:8px 14px 8px 10px;font-size:14px}
+.eje i{width:10px;height:10px;border-radius:50%}
+.eje small{color:var(--gris2)}
+
+/* filtros */
+.filtros{position:sticky;top:60px;z-index:30;background:rgba(243,239,229,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--borde);padding:12px 0}
+.filtros .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chip{appearance:none;border:1px solid var(--borde);background:var(--papel);color:var(--tinta);border-radius:30px;padding:7px 14px;font:500 13px 'DM Sans';cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--navy)}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.filtros .sep{width:1px;height:22px;background:var(--borde);margin:0 4px}
+.filtros select{border:1px solid var(--borde);background:var(--papel);border-radius:30px;padding:7px 12px;font:500 13px 'DM Sans';color:var(--tinta)}
+.filtros .cuenta{margin-left:auto;color:var(--gris)}
+
+/* calendario */
+.mes{padding:56px 0 20px}
+.mes-h{display:grid;grid-template-columns:280px 1fr;gap:40px;margin-bottom:26px;align-items:end}
+.mes-h h2{font-family:'Fraunces';font-weight:400;font-size:64px;line-height:.9;letter-spacing:-.04em;margin:0}
+.mes-h h2 small{display:block;font-size:20px;font-style:italic;color:var(--gris);letter-spacing:0;margin-top:8px}
+.mes-h .ctx{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mes-h .ctx div{border-left:3px solid var(--arena);padding-left:14px}
+.mes-h .ctx div:last-child{border-left-color:var(--ambar)}
+.mes-h .ctx b{display:block;margin-bottom:4px;color:var(--gris)}
+.semana{display:grid;grid-template-columns:120px 1fr;gap:22px;padding:18px 0;border-top:1px dashed rgba(21,24,30,.18)}
+.semana .lbl b{display:block;font-family:'Fraunces';font-size:26px;font-weight:600;line-height:1}
+.semana .lbl span{color:var(--gris)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+
+.card{position:relative;background:var(--papel);border:1px solid var(--borde);border-radius:14px;overflow:hidden;cursor:pointer;box-shadow:var(--sombra);
+  transition:transform .18s, box-shadow .18s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-3px) rotate(-.3deg);box-shadow:0 2px 4px rgba(40,30,10,.1),0 22px 40px -16px rgba(40,30,10,.35)}
+.thumb{position:relative;aspect-ratio:4/5;background:#ddd5c3;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb iframe{position:absolute;left:0;top:0;border:0;pointer-events:none;transform-origin:0 0}
+.thumb .slides{position:absolute;right:10px;top:10px;background:rgba(10,15,27,.75);color:#fff;padding:4px 8px;border-radius:20px}
+.card .meta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-family:'Fraunces';font-weight:600;font-size:19px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.card .fila{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--gris);font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.estado{position:absolute;left:10px;top:10px;padding:4px 9px;border-radius:20px;font:500 11px 'DM Mono';letter-spacing:.08em;text-transform:uppercase}
+.estado.lista{background:var(--ambar);color:#0a0a0a}
+.estado.publicada{background:var(--wa);color:#05310f}
+.estado.idea{background:#fff;color:var(--gris);border:1px solid var(--borde)}
+.falta{color:var(--rojo);font-size:13px}
+
+/* tarjeta "idea" estilo ficha */
+.ficha{aspect-ratio:4/5;padding:22px 20px;position:relative;
+  background:#fffdf6;background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(70,120,190,.18) 31px 32px);
+  border-bottom:1px solid var(--borde)}
+.ficha::before{content:"";position:absolute;left:0;right:0;top:56px;border-top:2px solid rgba(198,47,47,.45)}
+.ficha .obj{position:absolute;right:14px;top:16px;max-width:62%;text-align:right;font-size:10px;line-height:1.5;color:var(--gris)}
+.ficha .t{font-family:'Caveat';font-weight:700;font-size:31px;line-height:32px;color:#1d3a8f;margin-top:56px}
+.ficha .ic{position:absolute;right:16px;bottom:14px;font-size:34px;opacity:.85}
+
+/* estilos */
+.estilos{padding:70px 0;border-top:1px solid var(--borde);background:rgba(232,224,206,.45)}
+.est-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.est{background:var(--papel);border:1px solid var(--borde);border-radius:14px;overflow:hidden;box-shadow:var(--sombra)}
+.est .thumb{aspect-ratio:16/11}
+.est .thumb img,.est .thumb iframe{object-position:top}
+.est .vacio{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;
+  background:repeating-linear-gradient(45deg,rgba(13,45,94,.05) 0 10px,transparent 10px 20px);color:var(--gris)}
+.est .vacio .mano{font-size:30px;color:var(--navy)}
+.est .b{padding:16px 18px 18px}
+.est h3{margin:0 0 4px;font-family:'Fraunces';font-weight:600;font-size:21px}
+.est .tipo{color:var(--gris)}
+.est p{margin:8px 0 0;font-size:14.5px;color:#3a4150}
+.est .usos{margin-top:10px;font-size:13px;color:var(--gris)}
+
+/* reglas */
+.reglas{padding:70px 0;border-top:1px solid var(--borde)}
+.reglas .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.lista-reglas{list-style:none;margin:0;padding:0;counter-reset:r}
+.lista-reglas li{counter-increment:r;padding:16px 0 16px 56px;border-top:1px solid var(--borde);position:relative}
+.lista-reglas li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:'Fraunces';font-style:italic;font-size:28px;color:var(--ambar)}
+.lista-reglas b{display:block;font-size:17px}
+.lista-reglas span{color:#3a4150}
+.no{background:#1b2230;color:#E8EEF7;border-radius:16px;padding:28px 30px;box-shadow:var(--sombra)}
+.no h3{font-family:'Fraunces';font-weight:400;font-size:30px;margin:0 0 14px}
+.no ul{margin:0;padding-left:20px;color:#c6cfdd}
+.no li{margin:8px 0}
+.no .mano{color:var(--ambar);font-size:30px;margin-top:18px;transform:rotate(-2deg)}
+
+footer{padding:40px 0 60px;border-top:1px solid var(--borde);color:var(--gris);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;display:none;background:rgba(10,15,27,.72);backdrop-filter:blur(4px);padding:28px}
+.modal.on{display:flex;align-items:center;justify-content:center}
+.caja{background:var(--papel);width:min(1180px,100%);height:min(880px,calc(100vh - 56px));grid-template-rows:100%;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.prev{background:#1b2230;position:relative;display:flex;align-items:center;justify-content:center;padding:26px;min-height:0}
+.prev .marco{position:relative;width:100%;max-width:470px;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#ddd5c3;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.prev .marco img{width:100%;height:100%;object-fit:cover;display:block}
+.prev .marco iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}
+.prev .nav{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.prev .nav button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.35);cursor:pointer;padding:0}
+.prev .nav button.on{background:var(--ambar)}
+.prev .flecha{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;cursor:pointer}
+.prev .flecha:hover{background:rgba(255,255,255,.25)}
+.prev .izq{left:14px}.prev .der{right:14px}
+.prev .ficha{width:100%;max-width:470px;border-radius:6px}
+.info{padding:30px 34px;overflow:auto}
+.info .cerrar{float:right;border:0;background:transparent;font-size:28px;line-height:1;cursor:pointer;color:var(--gris);margin:-8px -10px 0 0}
+.info h2{font-family:'Fraunces';font-weight:400;font-size:36px;line-height:1.02;letter-spacing:-.03em;margin:8px 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tag{border:1px solid var(--borde);border-radius:20px;padding:5px 11px;font-size:13px;background:#fff}
+.bloque{margin:18px 0}
+.bloque .mono{color:var(--gris);display:block;margin-bottom:8px}
+.copy{white-space:pre-wrap;background:#fff;border:1px solid var(--borde);border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.55;position:relative}
+.hash{color:#1A4A8A;margin-top:10px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--navy);background:var(--navy);color:#fff;text-decoration:none;border-radius:10px;padding:10px 14px;font:600 14px 'DM Sans';cursor:pointer}
+.btn.sec{background:transparent;color:var(--navy)}
+.btn.ok{background:#0a7a35;border-color:#0a7a35}
+.lis{margin:0;padding-left:18px}
+.lis li{margin:4px 0}
+.lis.rojo li{color:var(--rojo)}
+.kv{display:grid;grid-template-columns:120px 1fr;gap:6px 14px;font-size:14.5px}
+.kv dt{color:var(--gris)} .kv dd{margin:0}
+
+@media (max-width:900px){
+  .hero .grid,.reglas .cols,.mes-h,.mes-h .ctx{grid-template-columns:1fr}
+  .tres{grid-template-columns:1fr}
+  .semana{grid-template-columns:1fr;gap:10px}
+  .caja{grid-template-columns:1fr;grid-template-rows:auto;max-height:none;height:100%;overflow:auto}
+  .info .cerrar{position:fixed;top:12px;right:14px;z-index:5;width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.3);margin:0}
+  .modal{padding:0}
+  .caja{border-radius:0}
+  .prev .marco{max-width:360px}
+  .topnav nav{font-size:10px}
+}
+</style>
+</head>
+<body>
+
+<header class="topnav">
+  <div class="wrap">
+    <a href="../"><img src="../assets/logo-henderseeds-navy.png" alt="Henderseeds" style="mix-blend-mode:multiply"></a>
+    <nav class="mono">
+      <a href="../">Dashboard</a>
+      <a href="./" class="on">Verano 26/27</a>
+      <a href="#calendario">Calendario</a>
+      <a href="#estilos">Estilos</a>
+      <a href="#reglas">Reglas</a>
+      <a href="../placas/img/">Bajar placas</a>
+      <a href="../fechas/">Fechas</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <div class="kicker mono"><i></i>Plan de contenido · Dic 2026 → May 2027</div>
+      <h1>Temporada de <em>lote.<svg viewBox="0 0 600 60" preserveAspectRatio="none"><path d="M6 38 C 120 22, 260 44, 380 30 S 560 20, 594 34" stroke="#F5A623" stroke-width="10" fill="none" stroke-linecap="round"/></svg></em></h1>
+      <p class="lead">La semilla ya está sembrada. Este verano dejamos de ser <b>"los que venden la bolsa"</b> y pasamos a ser <b>los que están en el lote</b>: útiles, cercanos y con datos propios. En mayo, la precampaña 27/28 se apoya en todo lo que mostramos acá.</p>
+    </div>
+    <div>
+      <div class="mano nota-hero">cada pieza, un objeto distinto ↓</div>
+      <div class="stats">
+        <div><b id="st-listas">0</b><span>piezas listas</span></div>
+        <div><b id="st-ideas">0</b><span>ideas en banco</span></div>
+        <div><b id="st-estilos">0</b><span>estilos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="idea">
+  <div class="wrap">
+    <div class="sec-h"><h2>La idea, en <em>tres</em> líneas</h2><p>Por qué cambiamos el tono y el estilo para el verano.</p></div>
+    <div class="tres">
+      <article><div class="n">01</div><h3>Del producto al lote</h3><p>En verano nadie compra semilla, pero todos se hacen preguntas: cómo viene, qué bicho es, cuánto llovió, cuánto me queda. Respondemos eso.</p></article>
+      <article><div class="n">02</div><h3>Hecho por manos, no por plantillas</h3><p>Cada placa imita un objeto real del campo: la libreta, el ticket, el pizarrón, el almanaque. Nada de glow ni grillas: que se note una persona atrás.</p></article>
+      <article><div class="n">03</div><h3>Datos propios para la 27/28</h3><p>El Diario de lote y el mapa de lluvias nos dejan, en cosecha, rindes y datos con fuente propia. Esa es la base de la próxima precampaña.</p></article>
+    </div>
+    <div class="ejes" id="ejes"></div>
+  </div>
+</section>
+
+<div class="filtros" id="calendario">
+  <div class="wrap">
+    <span class="mono" style="color:var(--gris)">Mes</span>
+    <div id="f-mes" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    <span class="sep"></span>
+    <div id="f-estado" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    <select id="f-eje"><option value="">Todos los ejes</option></select>
+    <span class="cuenta mono" id="cuenta"></span>
+  </div>
+</div>
+
+<main class="wrap" id="meses"></main>
+
+<section class="estilos" id="estilos">
+  <div class="wrap">
+    <div class="sec-h"><h2>Catálogo de <em>estilos</em></h2><p>Los "objetos" de la temporada. Regla: no repetir el mismo dos semanas seguidas. Los que tienen rayado todavía no tienen pieza: son para producir.</p></div>
+    <div class="est-grid" id="est-grid"></div>
+  </div>
+</section>
+
+<section class="reglas" id="reglas">
+  <div class="wrap">
+    <div class="sec-h"><h2>Reglas de la <em>línea</em></h2><p>Lo que hace que no "suene a IA". Detalle completo en <code>brand/linea-verano-toque-humano.md</code>.</p></div>
+    <div class="cols">
+      <ol class="lista-reglas">
+        <li><b>Un objeto por pieza.</b><span>Libreta, ticket, pizarrón, almanaque, post-it… Si no se puede decir "es un ___", no sirve.</span></li>
+        <li><b>Siempre la marca de una mano.</b><span>Una nota a birome, un círculo imperfecto, una flecha, un sticker torcido. Nada perfectamente centrado.</span></li>
+        <li><b>Navy + ámbar siguen siendo la marca.</b><span>El ámbar va en una sola cosa por pieza. El logo, chico y como objeto (sticker, sello, banda).</span></li>
+        <li><b>Hablamos en primera persona y firmamos.</b><span>"Lo que vimos", "lo que anotamos". Firmado: el equipo de Henderseeds.</span></li>
+        <li><b>Fotos: reales o ninguna.</b><span>Foto de celular de la zona, con anotaciones encima. Nunca stock ni imágenes generadas.</span></li>
+        <li><b>Un CTA que abra una charla.</b><span>"Mandanos la foto", "¿lo recorremos juntos?". Siempre a WhatsApp, nunca precios ni descuentos.</span></li>
+      </ol>
+      <div class="no">
+        <h3>Lo que no va más</h3>
+        <ul>
+          <li>Fondo navy con grilla naranja y glow en cada placa.</li>
+          <li>El esquema fijo titular + dato + CTA en el mismo lugar.</li>
+          <li>Emojis en cadena, "¡imperdible!", "calidad premium".</li>
+          <li>Dos piezas seguidas con el mismo layout.</li>
+          <li>Datos sin fuente: si falta, va <code>[COMPLETAR]</code>.</li>
+        </ul>
+        <div class="mano">si parece una plantilla, rehacela.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>HenderSeeds · Henderson · Daireaux · Bolívar — uso interno</span>
+    <a class="wa" href="https://wa.me/5492314530691" target="_blank" rel="noopener">WhatsApp comercial · 2314 53-0691</a>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="caja">
+    <div class="prev" id="m-prev"></div>
+    <div class="info" id="m-info"></div>
+  </div>
+</div>
+
+<script src="datos.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const ICONOS={libreta:'📓',ticket:'🧾',editorial:'❝',pizarron:'🟩',album:'🃏',postit:'📌',lamina:'📐',croquis:'✏️',almanaque:'📅',sobre:'✉️',cuaderno:'📒',chapa:'🪧',foto:'📷',mapa:'🗺️',carton:'📦',cheque:'💵',monitor:'🖥️',carta:'✍️',revista:'📰',reel:'🎬'};
+const IMG='../placas/img/', SRC='../placas/';
+const estadoTxt={lista:'Lista',idea:'Idea',publicada:'Publicada'};
+const filtro={mes:'',estado:'',eje:''};
+
+function imgNombre(p,i){ const suf=(p.slides>1)?'-slide-'+String(i+1).padStart(2,'0'):''; return IMG+p.placa+suf+'-feed-1080x1350.jpg'; }
+function histNombre(p,i){ const suf=(p.slides>1)?'-slide-'+String(i+1).padStart(2,'0'):''; return IMG+p.placa+suf+'-historia-1080x1920.jpg'; }
+
+/* Vista previa: usa el JPG que genera GitHub Actions; si todavía no existe
+   (ej. mirando el repo local), cae al HTML de la placa escalado en un iframe. */
+function vista(cont,p,i){
+  cont.querySelectorAll('img,iframe').forEach(n=>n.remove());
+  const img=new Image(); img.alt=p.titulo; img.loading='lazy'; img.src=imgNombre(p,i||0);
+  img.onerror=()=>{ img.remove(); const f=document.createElement('iframe'); f.src=SRC+p.placa+'.html'; f.tabIndex=-1; f.setAttribute('scrolling','no');
+    const ajustar=()=>{const w=cont.clientWidth; const s=w/1080; f.style.width='1160px'; f.style.height=(1430+(i||0)*1390)+'px';
+      f.style.transform='scale('+s+') translate(-40px,'+(-40-(i||0)*1390)+'px)';};
+    ajustar(); new ResizeObserver(ajustar).observe(cont); cont.prepend(f); };
+  cont.prepend(img);
+}
+
+function fichaHTML(p){
+  const o=OBJETOS[p.objeto]||{nombre:p.objeto};
+  return `<div class="ficha"><div class="obj mono">${o.nombre} · ${p.formato||''}</div><div class="t">${p.titulo}</div><div class="ic">${ICONOS[p.objeto]||'•'}</div></div>`;
+}
+
+function card(p){
+  const e=EJES[p.eje], o=OBJETOS[p.objeto]||{nombre:p.objeto};
+  const d=document.createElement('article'); d.className='card'; d.tabIndex=0;
+  const tieneImg=!!p.placa;
+  d.innerHTML=(tieneImg?`<div class="thumb">${p.slides>1?`<span class="slides mono">${p.slides} slides</span>`:''}</div>`:fichaHTML(p))+
+    `<span class="estado ${p.estado}">${estadoTxt[p.estado]||p.estado}</span>
+     <div class="meta"><h3>${p.titulo}</h3>
+       <div class="fila"><span class="dot" style="background:${e.color}"></span>${e.nombre}</div>
+       <div class="fila mono" style="font-size:10.5px">${p.fecha} · ${o.nombre} · ${p.formato||''}</div>
+       ${p.completar&&p.completar.length?`<div class="falta">● Falta: ${p.completar.length} dato${p.completar.length>1?'s':''}</div>`:''}
+     </div>`;
+  if(tieneImg) vista(d.querySelector('.thumb'),p,0);
+  d.onclick=()=>abrir(p); d.onkeydown=ev=>{if(ev.key==='Enter')abrir(p)};
+  return d;
+}
+
+function render(){
+  const cont=$('#meses'); cont.innerHTML=''; let total=0;
+  MESES.forEach(m=>{
+    if(filtro.mes&&filtro.mes!==m.id) return;
+    const posts=POSTS.filter(p=>p.mes===m.id&&(!filtro.estado||p.estado===filtro.estado)&&(!filtro.eje||p.eje===filtro.eje));
+    if(!posts.length) return; total+=posts.length;
+    const sec=document.createElement('section'); sec.className='mes'; sec.id='mes-'+m.id;
+    sec.innerHTML=`<div class="mes-h"><h2>${m.nombre}<small>${m.anio}</small></h2>
+      <div class="ctx"><div><b class="mono">En el lote</b>${m.momento}</div><div><b class="mono">Foco de comunicación</b>${m.foco}</div></div></div>`;
+    const semanas=[...new Set(posts.map(p=>p.semana))];
+    semanas.forEach(s=>{
+      const ps=posts.filter(p=>p.semana===s);
+      const w=document.createElement('div'); w.className='semana';
+      w.innerHTML=`<div class="lbl"><b>${s.split('-')[1]}</b><span class="mono">${ps[0].fecha.split(' ')[1]} ·${s.slice(0,4)}</span></div><div class="cards"></div>`;
+      ps.forEach(p=>w.querySelector('.cards').appendChild(card(p)));
+      sec.appendChild(w);
+    });
+    cont.appendChild(sec);
+  });
+  $('#cuenta').textContent=total+' piezas';
+  if(!total) cont.innerHTML='<p style="padding:60px 0;color:var(--gris)">No hay piezas con esos filtros.</p>';
+}
+
+let actual=null, slide=0;
+function abrir(p){
+  actual=p; slide=0; const e=EJES[p.eje], o=OBJETOS[p.objeto]||{nombre:p.objeto};
+  pintarPrev();
+  const lst=(arr,cls)=>arr&&arr.length?`<ul class="lis ${cls||''}">${arr.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
+  const desc=p.placa?`
+    <div class="bloque"><span class="mono">Descargar</span><div class="btns">
+      <a class="btn" href="${imgNombre(p,0)}" download id="b-feed">⬇ Feed 4:5</a>
+      <a class="btn sec" href="${histNombre(p,0)}" download id="b-hist">⬇ Historia 9:16</a>
+      <a class="btn sec" href="${SRC+p.placa}.html" target="_blank">Abrir HTML</a>
+    </div><div class="mono" style="margin-top:8px;color:var(--gris2);letter-spacing:.06em;text-transform:none;font-size:11px">${p.slides>1?'En carruseles, cada botón baja el slide que estás viendo.':''}</div></div>`:'';
+  $('#m-info').innerHTML=`
+    <button class="cerrar" aria-label="Cerrar" onclick="cerrar()">×</button>
+    <span class="mono" style="color:var(--gris)">${p.semana} · ${p.fecha}</span>
+    <h2>${p.titulo}</h2>
+    <div class="tags">
+      <span class="tag"><span class="dot" style="background:${e.color}"></span> ${e.nombre}</span>
+      <span class="tag">${ICONOS[p.objeto]||''} ${o.nombre}</span>
+      <span class="tag">${p.formato||''}</span>
+      <span class="tag">${estadoTxt[p.estado]}</span>
+    </div>
+    ${p.completar&&p.completar.length?`<div class="bloque"><span class="mono" style="color:var(--rojo)">Completar antes de publicar</span>${lst(p.completar,'rojo')}</div>`:''}
+    <div class="bloque"><span class="mono">${p.estado==='idea'?'Cómo sería':'Copy final'}</span>
+      <div class="copy" id="m-copy">${p.copy}</div>
+      ${p.hashtags?`<div class="hash">${p.hashtags}</div>`:''}
+      ${p.estado!=='idea'?`<div class="btns"><button class="btn" id="b-copiar">Copiar copy + hashtags</button></div>`:''}
+    </div>
+    ${desc}
+    ${(p.horario||p.pauta)?`<div class="bloque"><span class="mono">Publicación</span><dl class="kv">
+      ${p.horario?`<dt>Horario</dt><dd>${p.horario}</dd>`:''}${p.pauta?`<dt>Pauta</dt><dd>${p.pauta}</dd>`:''}</dl></div>`:''}
+    ${p.notas&&p.notas.length?`<div class="bloque"><span class="mono">Notas</span>${lst(p.notas)}</div>`:''}
+    <div class="bloque"><span class="mono">Estilo</span><div style="color:#3a4150">${o.nombre}: ${o.uso||''} <span style="color:var(--gris2)">(${o.tipo||''})</span></div></div>`;
+  const bc=$('#b-copiar'); if(bc) bc.onclick=()=>{ navigator.clipboard.writeText(p.copy+(p.hashtags?'\n\n'+p.hashtags:'')).then(()=>{bc.textContent='✓ Copiado';bc.classList.add('ok');setTimeout(()=>{bc.textContent='Copiar copy + hashtags';bc.classList.remove('ok')},1800)}) };
+  $('#modal').classList.add('on'); document.body.style.overflow='hidden';
+}
+function pintarPrev(){
+  const p=actual, cont=$('#m-prev');
+  if(!p.placa){ cont.innerHTML=fichaHTML(p); return; }
+  cont.innerHTML='<div class="marco"></div>';
+  vista(cont.querySelector('.marco'),p,slide);
+  if(p.slides>1){
+    cont.insertAdjacentHTML('beforeend',`<button class="flecha izq" aria-label="Anterior">‹</button><button class="flecha der" aria-label="Siguiente">›</button><div class="nav">${Array.from({length:p.slides},(_,i)=>`<button class="${i===slide?'on':''}" data-i="${i}" aria-label="Slide ${i+1}"></button>`).join('')}</div>`);
+    cont.querySelector('.izq').onclick=()=>irA(slide-1); cont.querySelector('.der').onclick=()=>irA(slide+1);
+    cont.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>irA(+b.dataset.i));
+  }
+  const bf=$('#b-feed'), bh=$('#b-hist'); if(bf){bf.href=imgNombre(p,slide); bh.href=histNombre(p,slide);}
+}
+function irA(i){ const n=actual.slides; slide=(i+n)%n; pintarPrev(); }
+function cerrar(){ $('#modal').classList.remove('on'); document.body.style.overflow=''; }
+$('#modal').onclick=e=>{ if(e.target.id==='modal') cerrar(); };
+document.addEventListener('keydown',e=>{ if(!$('#modal').classList.contains('on')) return;
+  if(e.key==='Escape') cerrar(); if(actual&&actual.slides>1){ if(e.key==='ArrowRight') irA(slide+1); if(e.key==='ArrowLeft') irA(slide-1);} });
+
+/* filtros */
+function chips(cont,items,key){
+  const el=$(cont);
+  items.forEach(([v,t])=>{ const b=document.createElement('button'); b.className='chip'+(filtro[key]===v?' on':''); b.textContent=t;
+    b.onclick=()=>{ filtro[key]=v; el.querySelectorAll('.chip').forEach(c=>c.classList.remove('on')); b.classList.add('on'); render(); }; el.appendChild(b); });
+}
+chips('#f-mes',[['','Todo'],...MESES.map(m=>[m.id,m.nombre.slice(0,3)])],'mes');
+chips('#f-estado',[['','Todas'],['lista','Listas'],['idea','Ideas']],'estado');
+Object.entries(EJES).forEach(([k,e])=>{ $('#f-eje').insertAdjacentHTML('beforeend',`<option value="${k}">${e.n}. ${e.nombre}</option>`);
+  $('#ejes').insertAdjacentHTML('beforeend',`<span class="eje"><i style="background:${e.color}"></i>${e.nombre} <small>· ${e.desc}</small></span>`); });
+$('#f-eje').onchange=e=>{ filtro.eje=e.target.value; render(); };
+
+/* estilos */
+const usados={}; POSTS.forEach(p=>{(usados[p.objeto]=usados[p.objeto]||[]).push(p)});
+Object.entries(OBJETOS).forEach(([k,o])=>{
+  const d=document.createElement('article'); d.className='est';
+  const n=(usados[k]||[]).length;
+  d.innerHTML=`<div class="thumb">${o.ejemplo?'':`<div class="vacio"><span style="font-size:40px">${ICONOS[k]||''}</span><span class="mano">por producir</span></div>`}</div>
+    <div class="b"><h3>${ICONOS[k]||''} ${o.nombre}</h3><div class="tipo mono" style="letter-spacing:.06em;text-transform:none;font-size:12px">${o.tipo}</div><p>${o.uso}</p>
+    <div class="usos">${n?`Usado en ${n} pieza${n>1?'s':''} del plan`:'Sin piezas asignadas todavía'}</div></div>`;
+  if(o.ejemplo){ const p=POSTS.find(x=>x.placa===o.ejemplo)||{placa:o.ejemplo,titulo:o.nombre}; vista(d.querySelector('.thumb'),p,0); }
+  if(o.ejemplo){ d.style.cursor='pointer'; d.onclick=()=>{ const p=POSTS.find(x=>x.placa===o.ejemplo); if(p) abrir(p); }; }
+  $('#est-grid').appendChild(d);
+});
+
+$('#st-listas').textContent=POSTS.filter(p=>p.estado!=='idea').length;
+$('#st-ideas').textContent=POSTS.filter(p=>p.estado==='idea').length;
+$('#st-estilos').textContent=Object.keys(OBJETOS).length;
+render();
+</script>
+</body>
+</html>
