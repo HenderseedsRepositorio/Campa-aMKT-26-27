@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Verano 26/27 · 02 · Ticket de cosecha (trigo)</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;justify-content:center;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#0A0F1B;
+    background-image:radial-gradient(ellipse at 70% 60%, rgba(245,166,35,.10), transparent 55%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");}
+  .titulo{position:absolute;left:68px;top:72px;width:470px;color:#E8EEF7}
+  .titulo .a{font-family:'Fraunces',serif;font-weight:400;font-size:86px;line-height:.98;letter-spacing:-2px}
+  .titulo .b{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:58px;line-height:1.05;color:#F5A623;margin-top:28px}
+  .titulo .c{font-family:'DM Sans';font-size:27px;line-height:1.45;color:#8FA0BE;margin-top:34px;width:380px}
+
+  .ticket{position:absolute;right:36px;top:-30px;width:430px;padding:120px 30px 40px;
+    background:#f3efe4;
+    background-image:linear-gradient(to bottom, rgba(0,0,0,.05), transparent 12%, transparent 85%, rgba(0,0,0,.06));
+    transform:rotate(3.5deg);transform-origin:top center;
+    font-family:'Courier Prime',monospace;color:#2a2a2a;font-size:24px;line-height:38px;
+    box-shadow:0 30px 50px rgba(0,0,0,.6)}
+  .ticket::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:16px;
+    background:linear-gradient(-45deg, transparent 11px, #f3efe4 0) 0 0/22px 16px,
+               linear-gradient(45deg, transparent 11px, #f3efe4 0) 0 0/22px 16px;}
+  .ticket .centro{text-align:center}
+  .ticket .marca{font-weight:700;font-size:34px;letter-spacing:4px}
+  .ticket hr{border:0;border-top:2px dashed #777;margin:14px 0}
+  .fila{display:flex;align-items:baseline}
+  .fila .l{white-space:nowrap}
+  .fila .d{flex:1;border-bottom:3px dotted #999;margin:0 6px;transform:translateY(-7px)}
+  .fila .v{white-space:nowrap}
+  .total{font-weight:700;font-size:29px}
+  .barras{height:64px;margin:20px 10px 4px;
+    background:repeating-linear-gradient(90deg,#222 0 3px,transparent 3px 5px,#222 5px 6px,transparent 6px 10px,#222 10px 14px,transparent 14px 16px,#222 16px 17px,transparent 17px 21px)}
+  .mano{font-family:'Caveat',cursive;font-weight:700;color:#d9480f;position:absolute}
+  .circulo{position:absolute;right:14px;width:150px;height:80px}
+  .nota1{right:-8px;width:240px;font-size:44px;line-height:42px;transform:rotate(-6deg);text-align:center}
+
+  .pie{position:absolute;left:68px;bottom:78px;width:560px}
+  .pie .cta{font-family:'Caveat';font-weight:700;font-size:56px;color:#F5A623;line-height:1;transform:rotate(-2deg)}
+  .pie .url{font-family:'DM Mono';font-size:26px;color:#E8EEF7;margin-top:18px;letter-spacing:.5px}
+  .pie svg{display:block;margin:8px 0 0 260px}
+  .logo{position:absolute;right:70px;bottom:78px;width:220px;opacity:.95}
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="titulo">
+    <div class="a">Se termina<br>el trigo.</div>
+    <div class="b">¿Sabés cuánto te quedó por hectárea?</div>
+    <div class="c">No lo que rindió: lo que te queda <b style="color:#E8EEF7">después</b> de pagar todo.</div>
+  </div>
+
+  <div class="ticket">
+    <div class="centro marca">HENDERSEEDS</div>
+    <div class="centro">Henderson · Bs. As.</div>
+    <hr>
+    <div class="centro"><b>TICKET DE COSECHA</b></div>
+    <div class="centro">TRIGO 26/27</div>
+    <hr>
+    <div class="fila"><span class="l">Rinde</span><span class="d"></span><span class="v">___ qq/ha</span></div>
+    <div class="fila"><span class="l">Precio neto</span><span class="d"></span><span class="v">US$ ___</span></div>
+    <div class="fila"><span class="l">Insumos</span><span class="d"></span><span class="v">- ___</span></div>
+    <div class="fila"><span class="l">Labores</span><span class="d"></span><span class="v">- ___</span></div>
+    <div class="fila"><span class="l">Cosecha</span><span class="d"></span><span class="v">- ___</span></div>
+    <div class="fila"><span class="l">Flete</span><span class="d"></span><span class="v">- ___</span></div>
+    <div class="fila"><span class="l">Alquiler</span><span class="d"></span><span class="v">- ___</span></div>
+    <hr>
+    <div class="fila total" style="position:relative"><span class="l">MARGEN/ha</span><span class="d"></span><span class="v">US$ ???</span>
+      <svg class="circulo" style="top:-22px;right:-18px" viewBox="0 0 150 80"><path d="M20 44 C 14 14, 128 6, 140 34 C 150 62, 40 78, 18 52 C 10 40, 40 22, 70 18" stroke="#d9480f" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+    </div>
+    <hr>
+    <div class="centro">GRACIAS POR SEMBRAR</div>
+    <div class="barras"></div>
+    <div class="centro" style="font-size:20px">0006-00026627</div>
+    <div class="mano nota1" style="bottom:-130px">eso es lo que<br>importa</div>
+  </div>
+
+  <img class="logo" src="../assets/logo-henderseeds-white.png" alt="Henderseeds">
+  <div class="pie">
+    <div class="cta">Cargalo en 2 minutos</div>
+    <div class="url">margen.henderseeds.com</div>
+  </div>
+</div>
+</body>
+</html>

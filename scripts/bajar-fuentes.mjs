@@ -25,6 +25,12 @@ const FAMILIAS = [
   { nombre: 'Archivo Black', query: 'Archivo+Black:wght@400' },
   { nombre: 'DM Sans', query: 'DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900;1,9..40,700' },
   { nombre: 'DM Mono', query: 'DM+Mono:wght@400;500' },
+  // Linea "toque humano" (verano 26/27): letra a mano, serif editorial,
+  // maquina de escribir/ticket y fibron.
+  { nombre: 'Caveat', query: 'Caveat:wght@400;500;600;700' },
+  { nombre: 'Fraunces', query: 'Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600' },
+  { nombre: 'Courier Prime', query: 'Courier+Prime:wght@400;700' },
+  { nombre: 'Permanent Marker', query: 'Permanent+Marker' },
 ];
 
 async function bajar(url, binario = false) {

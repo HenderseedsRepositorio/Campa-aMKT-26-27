@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Verano 26/27 · 04 · Pizarrón de cierre de año</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;justify-content:center;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#6b4a2b;
+    background-image:repeating-linear-gradient(92deg, rgba(0,0,0,.10) 0 3px, transparent 3px 19px),
+      linear-gradient(135deg,#7d5634,#5a3b20)}
+  .pizarra{position:absolute;inset:44px 44px 120px;background:#1f2a25;border-radius:6px;
+    box-shadow:inset 0 0 0 4px rgba(0,0,0,.35), inset 0 0 80px rgba(0,0,0,.6);
+    background-image:
+      radial-gradient(ellipse at 30% 25%, rgba(255,255,255,.07), transparent 40%),
+      radial-gradient(ellipse at 75% 70%, rgba(255,255,255,.06), transparent 45%),
+      radial-gradient(ellipse 300px 90px at 70% 18%, rgba(255,255,255,.05), transparent 70%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.10'/%3E%3C/svg%3E");}
+  .tiza{font-family:'Caveat',cursive;color:#f1efe6;filter:url(#tiza)}
+  .titulo{position:absolute;left:84px;top:60px;font-weight:700;font-size:130px;line-height:1;transform:rotate(-2deg)}
+  .subr{position:absolute;left:84px;top:200px;width:520px;height:30px}
+  .lista{position:absolute;left:90px;right:70px;top:290px;font-size:62px;line-height:64px}
+  .lista div{margin-bottom:44px;padding-left:66px;position:relative}
+  .lista .ok{position:absolute;left:0;top:-2px;color:#F5A623;font-weight:700}
+  .marcas{display:inline-block;vertical-align:middle;margin-left:14px}
+  .gracias{position:absolute;left:90px;right:70px;bottom:70px;font-size:66px;line-height:68px;font-weight:700}
+  .gracias .am{color:#F5A623}
+  .bandeja{position:absolute;left:44px;right:44px;bottom:84px;height:36px;background:linear-gradient(#8a6440,#5e4024);box-shadow:0 -4px 10px rgba(0,0,0,.4)}
+  .tizita{position:absolute;bottom:104px;left:260px;width:90px;height:18px;background:#f4f1e6;border-radius:4px;transform:rotate(-4deg)}
+  .borrador{position:absolute;bottom:100px;right:300px;width:210px;height:44px;background:#3a3a3a;border-radius:6px;
+    box-shadow:inset 0 -12px 0 #d8d2c4;transform:rotate(3deg)}
+  .logo{position:absolute;right:70px;bottom:20px;width:200px}
+  .zona{position:absolute;left:62px;bottom:34px;font-family:'DM Mono';font-size:22px;letter-spacing:3px;color:rgba(255,240,220,.85)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="tiza">
+    <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" result="ruido"/>
+    <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.6" result="huecos"/>
+    <feComposite in="SourceGraphic" in2="huecos" operator="in" result="granulado"/>
+    <feTurbulence type="turbulence" baseFrequency=".05" numOctaves="2" result="onda"/>
+    <feDisplacementMap in="granulado" in2="onda" scale="3"/>
+  </filter>
+</svg>
+<div class="slide">
+  <div class="pizarra">
+    <div class="tiza titulo">Cierre 2026</div>
+    <svg class="subr" viewBox="0 0 520 30" style="filter:url(#tiza)"><path d="M4 18 C 140 8, 300 24, 514 12" stroke="#f1efe6" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+
+    <div class="lista tiza">
+      <div><span class="ok">✓</span>13 híbridos para la 26/27</div>
+      <div><span class="ok">✓</span>la calculadora de márgenes, andando</div>
+      <div><span class="ok">✓</span>lotes caminados en Henderson, Daireaux y Bolívar</div>
+      <div><span class="ok">✓</span>mates: perdimos la cuenta
+        <svg class="marcas" width="120" height="56" viewBox="0 0 120 56" stroke="#f1efe6" stroke-width="5" stroke-linecap="round"><path d="M14 6 L12 50 M32 4 L30 50 M50 6 L49 52 M68 5 L66 50 M4 40 L82 14"/></svg></div>
+      <div><span class="ok">→</span>2027: más lote, menos oficina</div>
+    </div>
+
+    <div class="gracias tiza">Gracias por la confianza.<br><span class="am">¡Felices fiestas!</span></div>
+  </div>
+  <div class="bandeja"></div>
+  <div class="tizita"></div>
+  <div class="borrador"></div>
+  <div class="zona">HENDERSON · DAIREAUX · BOLÍVAR</div>
+  <img class="logo" src="../assets/logo-henderseeds-white.png" alt="Henderseeds">
+</div>
+</body>
+</html>

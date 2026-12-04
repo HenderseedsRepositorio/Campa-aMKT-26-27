@@ -86,12 +86,25 @@ async function main() {
     //    nunca cargo, no hay ninguna @font-face pendiente y check() devuelve
     //    true igual, aunque el texto se dibuje con la tipografia del sistema.
     //    Lo que hay que mirar es el registro real de FontFace cargadas.
+    //    Se exige solo lo que la placa USA: una placa hecha toda a mano (Caveat)
+    //    no tiene por que cargar DM Mono. Si no usa ninguna tipografia propia,
+    //    se exigen las de marca como antes.
     const faltantes = await pagina.evaluate((fuentes) => {
       const cargadas = new Set();
+      const propias = new Set();
       document.fonts.forEach((f) => {
-        if (f.status === 'loaded') cargadas.add(f.family.replace(/["']/g, ''));
+        const fam = f.family.replace(/["']/g, '');
+        propias.add(fam);
+        if (f.status === 'loaded') cargadas.add(fam);
       });
-      return fuentes.filter((f) => !cargadas.has(f));
+      const usadas = new Set();
+      for (const el of document.querySelectorAll('.slide, .slide *')) {
+        if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue;
+        const fam = getComputedStyle(el).fontFamily.split(',')[0].replace(/["']/g, '').trim();
+        if (propias.has(fam)) usadas.add(fam);
+      }
+      const exigidas = usadas.size ? [...usadas] : fuentes;
+      return exigidas.filter((f) => !cargadas.has(f));
     }, FUENTES_MARCA);
 
     if (faltantes.length) {
