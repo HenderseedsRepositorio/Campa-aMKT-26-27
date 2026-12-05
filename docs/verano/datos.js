@@ -36,16 +36,18 @@ window.OBJETOS = {
   monitor:   { nombre: "Monitor de rinde",      tipo: "Pantalla de cosechadora + anotaciones", uso: "Resultados de cosecha con dato real.", ejemplo: null },
   carta:     { nombre: "Carta manuscrita",      tipo: "Papel carta + firma", uso: "Testimonios reales, agradecimientos.", ejemplo: null },
   revista:   { nombre: "Revista / anuario",     tipo: "Tapa de revista + sumario", uso: "Balance de campaña, resúmenes.", ejemplo: null },
+  recorte:   { nombre: "Recorte de diario en el corcho", tipo: "Fraunces de diario + chinches + post-it", uso: "Noticias técnicas del sector con fuente (REM, INTA, Bolsa).", ejemplo: "2026-12-verano-13-recorte-yuyo-colorado" },
+  laminaescolar: { nombre: "Lámina escolar", tipo: "Lámina Rivadavia + ilustración didáctica", uso: "Explicar estadios, procesos, conceptos técnicos.", ejemplo: "2026-12-verano-14-lamina-escolar-v6" },
   reel:      { nombre: "Reel de celular",       tipo: "Vertical, sin editar, con subtítulos", uso: "Un día de recorrida, cosecha, la oficina.", ejemplo: null }
 };
 
 window.MESES = [
-  { id: "dic", nombre: "Diciembre", anio: 2026, momento: "Implantación y primeros estadíos. Cosecha de trigo. Cierre de año.", foco: "Abrir la temporada: pasamos de vender la bolsa a estar en el lote." },
-  { id: "ene", nombre: "Enero", anio: 2027, momento: "Floración del maíz temprano. Girasol en botón y floración. Calor y plagas.", foco: "Ser útiles: qué mirar, qué hacer. Arranca el Diario de lote." },
-  { id: "feb", nombre: "Febrero", anio: 2027, momento: "Llenado de grano. Maíz tardío en floración. Estimación de rinde.", foco: "Números: estimar rinde, financiar, prepararse para cosechar." },
-  { id: "mar", nombre: "Marzo", anio: 2027, momento: "Cosecha de girasol. Expoagro.", foco: "Primeros resultados reales de nuestros lotes." },
-  { id: "abr", nombre: "Abril", anio: 2027, momento: "Cosecha de maíz temprano. Balance.", foco: "Datos propios con fuente: lo que rindió cada ambiente." },
-  { id: "may", nombre: "Mayo", anio: 2027, momento: "Cosecha de maíz tardío. Se definen los planes de la 27/28.", foco: "Cerrar el arco y abrir la precampaña 27/28." }
+  { id: "dic", temas: ["Maíz tardío: cerró la ventana de siembra; foco en nitrógeno desde V6 y monitoreo temprano","Chicharrita: informes de la Red Nacional de Monitoreo (capturas bajas, seguir monitoreando)","Yuyo colorado: primera resistencia a un preemergente PPO (REM-Aapresid)","El Niño: pico en el verano 2027; oeste bonaerense cerca de lo normal con focos de exceso","Girasol récord: 3 M ha (Bolsa de Cereales)","Cosecha de trigo y variedades nuevas"], nombre: "Diciembre", anio: 2026, momento: "Implantación y primeros estadíos. Cosecha de trigo. Cierre de año.", foco: "Abrir la temporada: pasamos de vender la bolsa a estar en el lote." },
+  { id: "ene", temas: ["Floración del girasol: se definen los granos; manchas foliares (Alternaria, Phoma), Verticillium","Golpe de calor en floración del maíz temprano","Monitoreo semanal de plagas desde V3","Nitrógeno tardío si hay humedad"], nombre: "Enero", anio: 2027, momento: "Floración del maíz temprano. Girasol en botón y floración. Calor y plagas.", foco: "Ser útiles: qué mirar, qué hacer. Arranca el Diario de lote." },
+  { id: "feb", temas: ["Llenado de grano y estimación de rinde","Chicharrita: el vector crece en verano","Previa de Expoagro: anuncios de lanzamientos"], nombre: "Febrero", anio: 2027, momento: "Llenado de grano. Maíz tardío en floración. Estimación de rinde.", foco: "Números: estimar rinde, financiar, prepararse para cosechar." },
+  { id: "mar", temas: ["Expoagro 2027: 9 al 12/3 en San Nicolás","Cosecha de girasol","Lanzamientos de híbridos y campaña de trigo"], nombre: "Marzo", anio: 2027, momento: "Cosecha de girasol. Expoagro.", foco: "Primeros resultados reales de nuestros lotes." },
+  { id: "abr", temas: ["Cosecha de maíz","Resultados de ensayos y brechas de manejo","Jornadas de resultados"], nombre: "Abril", anio: 2027, momento: "Cosecha de maíz temprano. Balance.", foco: "Datos propios con fuente: lo que rindió cada ambiente." },
+  { id: "may", temas: ["Cierre de cosecha","Lanzamiento de campañas comerciales (Nidera lanzó la 26/27 en junio con RED.IN)"], nombre: "Mayo", anio: 2027, momento: "Cosecha de maíz tardío. Se definen los planes de la 27/28.", foco: "Cerrar el arco y abrir la precampaña 27/28." }
 ];
 
 const H = "#Henderseeds #Nidera #Henderson #Daireaux #Bolivar";
@@ -251,9 +253,9 @@ Qué hacer: unas dos semanas después de la floración, abrí algunas espigas en
 
   /* ─────────────── MARZO ─────────────── */
   { id: "v24", mes: "mar", semana: "2027-W09", fecha: "lun 01/03", eje: "gente", objeto: "sobre", formato: "Placa + historia",
-    titulo: "Expoagro: nos vemos ahí", estado: "idea",
+    titulo: "Expoagro 2027 (9 al 12/3): nos vemos ahí", estado: "idea",
     copy: `Credencial de expositor/visitante dibujada, colgada de una cinta, con "¿Vas a Expoagro? Avisanos y nos tomamos un mate en el stand de Nidera".`,
-    completar: ["Fechas reales de Expoagro 2027 y si el equipo va."] },
+    completar: ["Confirmar si el equipo va a Expoagro (fechas según sitio oficial: 9 al 12/3/2027, San Nicolás)."] },
 
   { id: "v25", mes: "mar", semana: "2027-W10", fecha: "mar 09/03", eje: "lote", objeto: "monitor", formato: "Carrusel 3",
     titulo: "Cosecha de girasol: lo que marcó el monitor", estado: "idea",
@@ -313,5 +315,54 @@ Muy pronto, novedades.`,
   { id: "v35", mes: "may", semana: "2027-W22", fecha: "lun 31/05", eje: "numeros", objeto: "editorial", formato: "Carrusel",
     titulo: "Lanzamiento precampaña 27/28", estado: "idea",
     copy: `Abre la venta. Se apoya en los datos propios de la temporada (Diario de lote + rindes por ambiente).`,
-    completar: ["Fecha y condiciones generales de Nidera (sin publicar % ni precios)."] }
+    completar: ["Fecha y condiciones generales de Nidera (sin publicar % ni precios)."] },
+  /* ─────── Sumados por el radar de marcas (05/12/2026) ─────── */
+  { id: "r01", mes: "dic", semana: "2026-W50", fecha: "sáb 12/12", eje: "mirar", objeto: "recorte", formato: "Placa",
+    titulo: "Recorte: yuyo colorado resistente (REM)", estado: "lista", placa: "2026-12-verano-13-recorte-yuyo-colorado",
+    copy: `Lo leímos y lo pinchamos en el corcho de la oficina 📌
+
+La REM de Aapresid confirmó el primer caso en el país de yuyo colorado resistente a un preemergente del grupo PPO. La maleza ya está en más de 25 millones de hectáreas.
+
+Qué hacer este verano: recorrer los lotes de maíz y girasol, atacar los escapes cuando son chicos y no depender de un solo control. El que se escapa ahora llena el lote de semilla.
+
+¿Tenés escapes? Mandanos una foto: wa.me/5492314530691`,
+    hashtags: `${H} #Malezas #YuyoColorado`,
+    horario: "8–10 h", pauta: "Opcional: Mensajes de WhatsApp, 3 días.",
+    notas: ["Tema que hoy están empujando REM-Aapresid y los medios agro. Fuente citada en la placa."] },
+
+  { id: "r02", mes: "dic", semana: "2026-W51", fecha: "lun 14/12", eje: "mirar", objeto: "laminaescolar", formato: "Placa",
+    titulo: "Lámina escolar: V6 y el nitrógeno en el maíz tardío", estado: "lista", placa: "2026-12-verano-14-lamina-escolar-v6",
+    copy: `Como en la escuela, pero para el maíz tardío 🌽
+
+Desde V6 (seis hojas desplegadas) el maíz entra en crecimiento activo y acelera su demanda de nitrógeno. Por eso es un buen momento para medir nitratos en el suelo y ajustar la fertilización, ambiente por ambiente (fuente: INTA).
+
+¿Querés que midamos tu lote antes de decidir? wa.me/5492314530691`,
+    hashtags: `${H} #MaizTardio #Nitrogeno`,
+    horario: "8–10 h", pauta: "Sí: Mensajes de WhatsApp, 5 días. Es el tema técnico del momento.",
+    completar: ["Confirmar si ofrecemos el muestreo de nitratos en V6 (o con qué laboratorio)."] },
+
+  { id: "r03", mes: "dic", semana: "2026-W52", fecha: "mié 23/12", eje: "mirar", objeto: "mapa", formato: "Placa",
+    titulo: "Chicharrita: qué dice el último monitoreo", estado: "idea",
+    copy: `Mapa dibujado de la región Centro-Sur con lo que informa la Red Nacional de Monitoreo (Maizar / Gobierno) para la zona, y el mensaje: aunque las capturas vengan bajas, el maíz tardío se sigue monitoreando. Link al informe oficial.`,
+    completar: ["Datos del informe vigente de la Red Nacional de Monitoreo para la zona Centro-Sur."] },
+
+  { id: "r04", mes: "ene", semana: "2027-W01", fecha: "vie 08/01", eje: "gente", objeto: "carta", formato: "Carrusel 3",
+    titulo: "Lo que no se ve: un verano con El Niño", estado: "idea",
+    copy: `En la línea de las campañas que humanizan al productor: una nota manuscrita del equipo sobre lo que pesa en un verano con El Niño (mirar el cielo, el pronóstico que cambia, la cabeza en el lote). Cierra con "No estás solo en esto: escribinos". Sin dramatizar ni hablar de productos.`,
+    notas: ["Inspirado en el enfoque de Syngenta 'Las otras plagas' (tema, no formato ni marca)."] },
+
+  { id: "r05", mes: "ene", semana: "2027-W03", fecha: "lun 18/01", eje: "mirar", objeto: "chapa", formato: "Placa",
+    titulo: "Girasol: en floración se definen los granos", estado: "idea",
+    copy: `Cartel pintado: "EN FLORACIÓN EL GIRASOL SE JUEGA LOS GRANOS". Bajada: la floración dura 7 a 10 días y ahí se define cuántos granos fija el capítulo. Cuidar la hoja: defoliación y manchas foliares pegan fuerte. Fuente: INTA / boletines técnicos.`,
+    completar: ["Validar texto con el técnico."] },
+
+  { id: "r06", mes: "feb", semana: "2027-W08", fecha: "jue 25/02", eje: "servicio", objeto: "carton", formato: "Placa + historia",
+    titulo: "Jornada a campo Henderseeds (convocatoria)", estado: "idea",
+    copy: `Como hacen las grandes (Campo Líder, jornadas a campo), pero a nuestra escala: una mañana en un lote de la zona para ver el maíz y el girasol antes de cosechar. Convocatoria escrita a mano en cartón, con mate y facturas.`,
+    completar: ["Fecha, lote y si se hace con Nidera / RED.IN."] },
+
+  { id: "r07", mes: "abr", semana: "2027-W15", fecha: "vie 16/04", eje: "lote", objeto: "revista", formato: "Carrusel 5",
+    titulo: "Nuestras brechas: dónde se pierde rinde en la zona", estado: "idea",
+    copy: `A la manera de los programas de "brechas" de las grandes, pero con datos propios: lo que vimos en el Diario de lote y en las recorridas (densidad, malezas, nitrógeno, fecha). Un aprendizaje por slide.`,
+    completar: ["Datos reales de la temporada."] }
 ];

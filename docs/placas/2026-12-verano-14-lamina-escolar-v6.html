@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 14 · Lámina escolar: estadios del maíz (V6)</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<style>
+  html,body{margin:0;background:#1b1f27}
+  body{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden}
+  .ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.16%27/%3E%3C/svg%3E")}
+</style>
+<style>
+  .slide{background:#2a3440}
+  .lamina{position:absolute;left:70px;top:70px;right:70px;bottom:150px;background:#fbf6e6;border-radius:4px;box-shadow:0 26px 40px rgba(0,0,0,.45);overflow:hidden}
+  .lamina::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.05),transparent 8%,transparent 92%,rgba(0,0,0,.05)),repeating-linear-gradient(0deg,transparent 0 3px,rgba(160,130,60,.03) 3px 4px)}
+  .cab{position:absolute;left:0;right:0;top:0;height:112px;background:#c62f2f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+  .cab b{font-family:'Archivo Black';font-size:40px;white-space:nowrap;letter-spacing:1px}
+  .cab span{font-family:'DM Mono';font-size:17px;letter-spacing:2px;text-align:right;line-height:1.4}
+  .sub{position:absolute;left:40px;right:40px;top:132px;font-family:'Fraunces';font-style:italic;font-size:30px;color:#333}
+  .plantas{position:absolute;left:20px;right:20px;top:190px;height:560px}
+  .tierra{position:absolute;left:0;right:0;top:690px;height:40px;background:repeating-linear-gradient(90deg,#8a6440 0 12px,#7a5636 12px 20px);opacity:.9}
+  .cuadro{position:absolute;left:40px;right:40px;top:770px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .cuadro div{border:3px solid #1a1a1a;padding:16px 20px;font-family:'DM Sans';font-size:23px;line-height:1.38;color:#1a1a1a;background:rgba(255,255,255,.6)}
+  .cuadro b{font-family:'Archivo Black';font-weight:400;font-size:20px;letter-spacing:1px;display:block;margin-bottom:6px}
+  .cuadro .am{border-color:#c62f2f}
+  .fte{position:absolute;left:40px;bottom:18px;font-family:'DM Mono';font-size:15px;color:#666}
+  .mano{position:absolute;font-family:'Caveat';font-weight:700;color:#1d3a8f;font-size:46px;line-height:1;transform:rotate(-5deg)}
+  .pie{position:absolute;left:80px;right:80px;bottom:52px;display:flex;justify-content:space-between;align-items:center}
+  .pie span{font-family:'Caveat';font-weight:700;font-size:48px;color:#F5A623}
+  .pie img{width:190px}
+</style></head><body>
+<div class="slide">
+  <div class="lamina">
+    <div class="cab"><b>LÁMINA N.º 6 · MAÍZ</b><span>CIENCIAS DEL CAMPO<br>MAÍZ TARDÍO · DIC 2026</span></div>
+    <div class="sub">Estadios vegetativos: cuántas hojas desplegadas tiene la planta.</div>
+    <svg class="plantas" viewBox="0 0 900 560" id="pl"></svg>
+    <div class="tierra"></div>
+    <div class="mano" style="left:600px;top:176px">acá ↓</div>
+    <div class="cuadro">
+      <div class="am"><b>V6 · POR QUÉ IMPORTA</b>Desde V6 el maíz entra en crecimiento activo y acelera su demanda de nitrógeno. Es un buen momento para medir nitratos en el suelo y ajustar la fertilización.</div>
+      <div><b>EN EL TARDÍO</b>Cada ambiente pide una dosis distinta. Medí antes de decidir: el análisis de suelo en V6 te dice cuánto falta.</div>
+    </div>
+    <div class="fte">Fuentes: INTA (V6 y nitratos en suelo); Fertilizar (dosis en maíz tardío).</div>
+  </div>
+  <div class="pie"><span>¿Medimos tu lote? → 2314 53-0691</span><img src="../assets/logo-henderseeds-white.png" alt="Henderseeds"></div>
+  <div class="ruido"></div>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('pl');
+function el(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);s.appendChild(e);return e}
+const etapas=[['VE',1],['V2',2],['V4',4],['V6',6],['V8',8]];
+etapas.forEach(([n,h],i)=>{
+  const x=90+i*180, base=500, alto=60+h*48;
+  if(n==='V6'){ el('rect',{x:x-82,y:base-alto-60,width:164,height:alto+120,rx:14,fill:'rgba(245,166,35,.18)',stroke:'#c62f2f','stroke-width':4,'stroke-dasharray':'10 8'}); }
+  el('path',{d:`M${x} ${base} L${x} ${base-alto}`,stroke:'#4f7d24','stroke-width':9,'stroke-linecap':'round'});
+  for(let k=0;k<h;k++){const y=base-12-k*(alto-20)/Math.max(h,1);const dir=k%2?1:-1;const L=50+Math.min(k,5)*12;
+    el('path',{d:`M${x} ${y} Q ${x+dir*L*.6} ${y-34} ${x+dir*L} ${y-6}`,stroke:k===h-1?'#7fb446':'#5e8f2c','stroke-width':10,fill:'none','stroke-linecap':'round'});}
+  // raíces
+  for(let r=-2;r<=2;r++) el('path',{d:`M${x} ${base+30} q ${r*14} 24 ${r*24} 50`,stroke:'#a07a50','stroke-width':3,fill:'none'});
+  const t=el('text',{x:x,y:base-alto-24,'text-anchor':'middle','font-family':'Archivo Black','font-size':34,fill:n==='V6'?'#c62f2f':'#1a1a1a'});t.textContent=n;
+});
+</script>
+</body></html>
