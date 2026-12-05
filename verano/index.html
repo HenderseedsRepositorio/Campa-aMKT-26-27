@@ -77,12 +77,14 @@ a{color:inherit}
 
 /* calendario */
 .mes{padding:56px 0 20px}
-.mes-h{display:grid;grid-template-columns:280px 1fr;gap:40px;margin-bottom:26px;align-items:end}
-.mes-h h2{font-family:'Fraunces';font-weight:400;font-size:64px;line-height:.9;letter-spacing:-.04em;margin:0}
+.mes-h{display:grid;grid-template-columns:230px 1fr;gap:40px;margin-bottom:26px;align-items:end}
+.mes-h h2{font-family:'Fraunces';font-weight:400;font-size:52px;line-height:.9;letter-spacing:-.04em;margin:0}
 .mes-h h2 small{display:block;font-size:20px;font-style:italic;color:var(--gris);letter-spacing:0;margin-top:8px}
-.mes-h .ctx{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mes-h .ctx{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:18px}
+.mes-h .ctx ul{margin:0;padding-left:16px;font-size:14px;color:#3a4150}
+.mes-h .ctx div.radar{border-left-color:#1A4A8A}
 .mes-h .ctx div{border-left:3px solid var(--arena);padding-left:14px}
-.mes-h .ctx div:last-child{border-left-color:var(--ambar)}
+.mes-h .ctx div:nth-child(2){border-left-color:var(--ambar)}
 .mes-h .ctx b{display:block;margin-bottom:4px;color:var(--gris)}
 .semana{display:grid;grid-template-columns:120px 1fr;gap:22px;padding:18px 0;border-top:1px dashed rgba(21,24,30,.18)}
 .semana .lbl b{display:block;font-family:'Fraunces';font-size:26px;font-weight:600;line-height:1}
@@ -184,6 +186,7 @@ footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
 
 @media (max-width:900px){
   .hero .grid,.reglas .cols,.mes-h,.mes-h .ctx{grid-template-columns:1fr}
+  #radar .tres{grid-template-columns:1fr!important}
   .tres{grid-template-columns:1fr}
   .semana{grid-template-columns:1fr;gap:10px}
   .caja{grid-template-columns:1fr;grid-template-rows:auto;max-height:none;height:100%;overflow:auto}
@@ -203,6 +206,7 @@ footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
     <nav class="mono">
       <a href="../">Dashboard</a>
       <a href="./" class="on">Verano 26/27</a>
+      <a href="#radar">Radar</a>
       <a href="#calendario">Calendario</a>
       <a href="#estilos">Estilos</a>
       <a href="#reglas">Reglas</a>
@@ -239,6 +243,18 @@ footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
       <article><div class="n">03</div><h3>Datos propios para la 27/28</h3><p>El Diario de lote y el mapa de lluvias nos dejan, en cosecha, rindes y datos con fuente propia. Esa es la base de la próxima precampaña.</p></article>
     </div>
     <div class="ejes" id="ejes"></div>
+  </div>
+</section>
+
+<section class="idea" id="radar" style="background:rgba(13,45,94,.04)">
+  <div class="wrap">
+    <div class="sec-h"><h2>Radar: qué comunican <em>las grandes</em></h2><p>Relevamiento del 05/12/2026 (Syngenta, Nidera, Corteva/Pioneer, Bayer, Advanta, Stine). Copiamos temas y momentos, nunca productos. Informe con fuentes en <code>contexto/radar-marcas-verano-26-27.md</code>.</p></div>
+    <div class="tres" style="grid-template-columns:repeat(4,1fr)">
+      <article><div class="n">Syngenta</div><h3>Humanizar</h3><p>"Las otras plagas": historias reales sobre la incertidumbre y el desgaste del productor. Cero producto.</p></article>
+      <article><div class="n">Nidera · Bayer</div><h3>Acompañar todo el ciclo</h3><p>Nidera dejó de "ofrecer solo semillas" y acompaña todo el proceso con RED.IN. Es nuestra Temporada de lote.</p></article>
+      <article><div class="n">Pioneer</div><h3>Brechas con datos</h3><p>Ensayos en campos de productores: dónde se pierde rinde por manejo. Lo nuestro: Diario de lote y rindes por ambiente.</p></article>
+      <article><div class="n">Todas</div><h3>Ir al lote</h3><p>Jornadas a campo, Campo Líder y Expoagro (9 al 12/3/2027). A nuestra escala: una mañana en un lote de la zona.</p></article>
+    </div>
   </div>
 </section>
 
@@ -306,7 +322,7 @@ footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
 <script src="datos.js"></script>
 <script>
 const $=s=>document.querySelector(s);
-const ICONOS={libreta:'📓',ticket:'🧾',editorial:'❝',pizarron:'🟩',album:'🃏',postit:'📌',lamina:'📐',croquis:'✏️',almanaque:'📅',sobre:'✉️',cuaderno:'📒',chapa:'🪧',foto:'📷',mapa:'🗺️',carton:'📦',cheque:'💵',monitor:'🖥️',carta:'✍️',revista:'📰',reel:'🎬'};
+const ICONOS={recorte:'📌',laminaescolar:'🏫',libreta:'📓',ticket:'🧾',editorial:'❝',pizarron:'🟩',album:'🃏',postit:'📌',lamina:'📐',croquis:'✏️',almanaque:'📅',sobre:'✉️',cuaderno:'📒',chapa:'🪧',foto:'📷',mapa:'🗺️',carton:'📦',cheque:'💵',monitor:'🖥️',carta:'✍️',revista:'📰',reel:'🎬'};
 const IMG='../placas/img/', SRC='../placas/';
 const estadoTxt={lista:'Lista',idea:'Idea',publicada:'Publicada'};
 const filtro={mes:'',estado:'',eje:''};
@@ -355,7 +371,7 @@ function render(){
     if(!posts.length) return; total+=posts.length;
     const sec=document.createElement('section'); sec.className='mes'; sec.id='mes-'+m.id;
     sec.innerHTML=`<div class="mes-h"><h2>${m.nombre}<small>${m.anio}</small></h2>
-      <div class="ctx"><div><b class="mono">En el lote</b>${m.momento}</div><div><b class="mono">Foco de comunicación</b>${m.foco}</div></div></div>`;
+      <div class="ctx"><div><b class="mono">En el lote</b>${m.momento}</div><div><b class="mono">Foco de comunicación</b>${m.foco}</div>${m.temas?`<div class="radar"><b class="mono">Lo que se habla en el agro</b><ul>${m.temas.map(t=>`<li>${t}</li>`).join('')}</ul></div>`:''}</div></div>`;
     const semanas=[...new Set(posts.map(p=>p.semana))];
     semanas.forEach(s=>{
       const ps=posts.filter(p=>p.semana===s);
