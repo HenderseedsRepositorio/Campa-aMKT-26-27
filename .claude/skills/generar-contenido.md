@@ -36,6 +36,30 @@ Leer en este orden:
    - **Post 3 — Comunidad:** técnico (manejo, densidades, dato agronómico) o
      institucional (equipo, zona, RED.IN, historia con productor).
 
+## PASO 2b — Traducir un tema de la industria a un post nuestro
+
+Los temas del momento salen de `contexto/radar-marcas-verano-26-27.md` (lo que comunican
+Nidera, Syngenta, Pioneer, Bayer, etc.) y de la columna "Lo que se habla en el agro" en
+`docs/verano/`. **Copiamos el tema y el momento, nunca el producto ni la marca de otro.**
+
+Cada tema pasa por este "traductor" de 5 preguntas. Si alguna no tiene respuesta, el tema no
+se convierte en post (queda como idea).
+
+| # | Pregunta | Ejemplo (yuyo colorado resistente) |
+|---|----------|------------------------------------|
+| 1 | **¿Qué le pasa a un productor de Henderson, Daireaux o Bolívar ESTA semana con este tema?** (bajarlo a su lote) | Tiene escapes de yuyo en el maíz o el girasol y no sabe si es "el resistente". |
+| 2 | **¿Qué es lo útil que le podemos decir en una línea, con fuente pública?** (INTA, REM, Bolsa, Red de Monitoreo) | "Atacalo chico y no dependas de un solo control" (REM-Aapresid). |
+| 3 | **¿Qué ponemos nosotros que no pone una multinacional?** Zona, dato propio, cara del equipo o servicio | Recorremos tu lote y te decimos qué hay. |
+| 4 | **¿Qué objeto lo cuenta mejor?** (ver catálogo de estilos en `docs/verano/`; no repetir el de la semana anterior) | Recorte de diario en el corcho + post-it. |
+| 5 | **¿Qué conversación abre el CTA?** (siempre a WhatsApp, pidiendo algo concreto: una foto, un dato, una visita) | "¿Tenés escapes? Mandanos una foto". |
+
+Reglas del traductor:
+- **Un tema, un post, una idea.** Si el tema es grande (El Niño), elegir UN ángulo por semana.
+- **El momento manda:** el tema tiene que estar pasando en el lote esa semana o la siguiente.
+- **Si la fuente es nota patrocinada de una empresa, no usamos sus números.**
+- **Mezcla semanal:** 1 tema de la industria "traducido" + 1 del Diario de lote o un servicio +
+  1 de gente o números. El radar no reemplaza lo nuestro: lo pone en contexto.
+
 ## PASO 3 — Generar cada post
 
 Para cada post, seguir `posts/_plantilla-post.md`. Producir:
