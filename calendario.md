@@ -61,6 +61,8 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 
 > Plan completo, piezas listas, copys y descargas en la página
 > **[Verano 26/27](docs/verano/index.html)** (`docs/verano/`, publicada en GitHub Pages).
+> 📋 **Revisión 11/12/2026 + calendario rebalanceado (propuesta a aprobar):**
+> [`estrategia/revision-verano-26-27.md`](estrategia/revision-verano-26-27.md).
 > Temas de la industria por mes: `contexto/radar-marcas-verano-26-27.md` (relevamiento 05/12/2026).
 > La fuente de verdad del plan es `docs/verano/datos.js`: al publicar una pieza, cambiar
 > su `estado` a `"publicada"`. Línea visual: `brand/linea-verano-toque-humano.md`.
