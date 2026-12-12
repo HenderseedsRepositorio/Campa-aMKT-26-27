@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>A · V6</title>
+<link rel="stylesheet" href="../../../docs/assets/fonts/fuentes.css"><link rel="stylesheet" href="_A.css">
+<style>
+.lamina{position:absolute;left:64px;right:64px;top:100px;bottom:200px;background:#fbf6e6;box-shadow:0 24px 40px rgba(0,0,0,.45);transform:rotate(-.6deg)}
+.cab{background:#c62f2f;color:#fff;padding:26px 40px 22px;font-family:'Archivo Black';font-size:64px;letter-spacing:-1.5px;line-height:1}
+.cab small{display:block;font-family:'DM Mono';font-size:20px;letter-spacing:3px;margin-top:10px;font-weight:400}
+svg.pl{position:absolute;left:10px;right:10px;top:200px;width:932px;height:520px}
+.tierra{position:absolute;left:0;right:0;top:700px;height:26px;background:repeating-linear-gradient(90deg,#8a6440 0 12px,#7a5636 12px 20px)}
+.claim{position:absolute;left:40px;right:40px;top:752px;font-family:'DM Sans';font-size:38px;line-height:1.25;color:#15181E;font-weight:500}
+.claim b{background:linear-gradient(transparent 55%,rgba(245,166,35,.55) 55%)}
+.fte{position:absolute;left:40px;bottom:20px;font-family:'DM Mono';font-size:17px;color:#666}
+</style></head><body>
+<div class="slide">
+  <div class="tag">Notas de verano · <b>Qué mirar</b></div>
+  <div class="lamina">
+    <div class="cab">V6: el maíz pide nitrógeno<small>LÁMINA N.º 6 · MAÍZ TARDÍO · DIC 2026</small></div>
+    <svg class="pl" viewBox="0 0 932 520" id="pl"></svg>
+    <div class="tierra"></div>
+    <div class="mano" style="left:420px;top:560px;font-size:48px;transform:rotate(-6deg)">6 hojas →</div>
+    <div class="claim">Desde V6 acelera la demanda de nitrógeno. <b>Medí nitratos antes de decidir la dosis</b>, ambiente por ambiente.</div>
+    <div class="fte">Fuente: INTA, nitratos en suelo en V6.</div>
+  </div>
+  <div class="banda"><img src="../../../docs/assets/logo-henderseeds-white.png" alt="Henderseeds">
+    <div class="cta"><div class="dm" data-ico="dm">Mandanos un DM</div><div class="wa" data-ico="wa">2314 53-0691</div></div></div>
+  <div class="ruido"></div>
+</div>
+<script src="../comun.js"></script><script>
+dibujarMaiz(document.getElementById('pl'),{x0:100,dx:183,base:500,destacar:'V6',hoja:'#6f9a3e',hojaOn:'#3f7a1f',op:.55,
+ marco:(s,x,b,a)=>svgEl(s,'ellipse',{cx:x,cy:b-a/2-10,rx:96,ry:a/2+48,fill:'none',stroke:'#c62f2f','stroke-width':5,transform:`rotate(-4 ${x} ${b-a/2})`}),
+ etiq:{dy:-0,font:'Archivo Black',size:0,on:'#c62f2f',off:'#555'}});
+[['VE',100],['V2',283],['V4',466],['V6',649],['V8',832]].forEach(([n,x])=>{const t=svgEl(document.getElementById('pl'),'text',{x,y:30,'text-anchor':'middle','font-family':'Archivo Black','font-size':n==='V6'?44:30,fill:n==='V6'?'#c62f2f':'#777'});t.textContent=n;});
+</script></body></html>

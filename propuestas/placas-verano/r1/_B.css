@@ -1,0 +1,14 @@
+html,body{margin:0;background:#1b1f27}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F3EEE2;color:#15181E}
+.ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.10%27/%3E%3C/svg%3E")}
+.mast{position:absolute;left:72px;right:72px;top:56px;display:flex;justify-content:space-between;font-family:'DM Mono';font-size:19px;letter-spacing:3px;text-transform:uppercase;color:#4A5264;border-bottom:2px solid #15181E;padding-bottom:14px}
+.h{position:absolute;left:72px;right:72px;font-family:'Fraunces';font-weight:600;letter-spacing:-2px;line-height:.98;color:#0D2D5E}
+.h i{font-weight:500}
+.mano{position:absolute;font-family:'Caveat';font-weight:700;color:#1d3a8f;line-height:1}
+.pie{position:absolute;left:72px;right:72px;bottom:56px;border-top:2px solid #15181E;padding-top:22px;display:flex;justify-content:space-between;align-items:center}
+.pie img{height:54px}
+.cta{text-align:right}
+.cta .dm{font-family:'DM Sans';font-weight:700;font-size:32px;display:flex;align-items:center;gap:12px;justify-content:flex-end;color:#0D2D5E}
+.cta .wa{font-family:'DM Mono';font-size:18px;color:#4A5264;display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:6px}
+.cta .wa svg{width:20px;height:20px}
+.fte{font-family:'DM Mono';font-size:16px;color:#4A5264}

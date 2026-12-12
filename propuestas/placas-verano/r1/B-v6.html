@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>B · V6</title>
+<link rel="stylesheet" href="../../../docs/assets/fonts/fuentes.css"><link rel="stylesheet" href="_B.css">
+<style>
+.h{top:110px;font-size:104px}
+svg.pl{position:absolute;left:40px;top:420px;width:1000px;height:560px}
+.txt{position:absolute;left:72px;width:560px;top:1000px;font-family:'DM Sans';font-size:32px;line-height:1.32}
+.fte{position:absolute;left:72px;top:1155px}
+.big{position:absolute;right:72px;top:990px;text-align:right;font-family:'Fraunces';font-size:150px;line-height:.8;color:#0D2D5E;font-weight:600}
+.big small{display:block;font-family:'DM Mono';font-size:18px;letter-spacing:3px;color:#4A5264;margin-top:14px}
+</style></head><body>
+<div class="slide">
+  <div class="mast"><span>Notas de verano · N.º 05</span><span>Maíz tardío</span></div>
+  <div class="h">Seis hojas.<br><i>Hora de medir.</i></div>
+  <svg class="pl" viewBox="0 0 1000 560" id="pl"></svg>
+  <div class="mano" style="left:600px;top:430px;font-size:46px;transform:rotate(-5deg)">↙ acá arranca la demanda</div>
+  <div class="txt">Desde <b>V6</b> el maíz acelera su demanda de nitrógeno. Medí nitratos en suelo y ajustá la dosis ambiente por ambiente.</div>
+  <div class="big">V6<small>6 hojas desplegadas</small></div>
+  <div class="fte" >Fuente: INTA.</div>
+  <div class="pie"><img src="../../../docs/assets/logo-henderseeds-navy.png" alt="Henderseeds">
+    <div class="cta"><div class="dm" data-ico="dm">¿Medimos tu lote? Mandanos un DM</div><div class="wa" data-ico="wa">2314 53-0691</div></div></div>
+  <div class="ruido"></div>
+</div>
+<script src="../comun.js"></script><script>
+const s=document.getElementById('pl');
+dibujarMaiz(s,{x0:110,dx:195,base:520,destacar:'V6',hoja:'#15181E',hojaOn:'#0D2D5E',op:.55,tallo:5,ancho:5,
+ marco:(s,x,b,a)=>{svgEl(s,'path',{d:`M${x-90} ${b-a-30} q 90 -30 190 10 q 20 ${a/2} -10 ${a+40} q -100 30 -190 -10 q -20 ${-a/2} 10 ${-a-40}`,fill:'rgba(245,166,35,.28)',stroke:'none'})},
+ etiq:{dy:36,font:'DM Mono',size:24,on:'#0D2D5E',off:'#8a8a8a'}});
+svgEl(s,'line',{x1:20,y1:522,x2:980,y2:522,stroke:'#15181E','stroke-width':2});
+</script></body></html>

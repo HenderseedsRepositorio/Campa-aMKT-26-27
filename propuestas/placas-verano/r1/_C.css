@@ -1,0 +1,14 @@
+html,body{margin:0;background:#1b1f27}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#0D2D5E;color:#fff}
+.slide::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.07),transparent 60%),radial-gradient(ellipse at 80% 90%,rgba(0,0,0,.25),transparent 60%)}
+.ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.18%27/%3E%3C/svg%3E")}
+.h{position:absolute;left:70px;right:70px;font-family:'Permanent Marker';line-height:1.02;color:#fff}
+.sub{position:absolute;left:70px;right:70px;font-family:'DM Sans';font-size:34px;line-height:1.3;color:#E8EEF7}
+.mano{position:absolute;font-family:'Caveat';font-weight:700;color:#E8EEF7;line-height:1}
+.pie{position:absolute;left:70px;right:70px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end}
+.pie img{height:56px}
+.cta{text-align:right}
+.cta .dm{font-family:'DM Sans';font-weight:700;font-size:32px;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#0D2D5E;padding:14px 26px;border-radius:40px}
+.cta .wa{font-family:'DM Mono';font-size:18px;color:#a9b8d3;display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:12px}
+.cta .wa svg{width:20px;height:20px}
+.fte{position:absolute;left:70px;font-family:'DM Mono';font-size:17px;color:#8FA0BE}

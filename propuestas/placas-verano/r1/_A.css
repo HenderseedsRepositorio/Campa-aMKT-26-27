@@ -1,0 +1,13 @@
+html,body{margin:0;background:#1b1f27}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#24303d}
+.ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.14%27/%3E%3C/svg%3E")}
+/* Marco fijo de la serie: tag arriba, banda abajo */
+.tag{position:absolute;left:64px;top:44px;font-family:'DM Mono';font-size:20px;letter-spacing:4px;color:#c9d3e2;text-transform:uppercase}
+.tag b{color:#F5A623;font-weight:500}
+.banda{position:absolute;left:0;right:0;bottom:0;height:150px;background:#0A0F1B;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.banda img{height:58px}
+.cta{text-align:right;color:#E8EEF7}
+.cta .dm{font-family:'DM Sans';font-weight:700;font-size:34px;display:flex;align-items:center;gap:12px;justify-content:flex-end}
+.cta .wa{font-family:'DM Mono';font-size:18px;color:#8FA0BE;display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:8px}
+.cta .wa svg{width:20px;height:20px}
+.mano{position:absolute;font-family:'Caveat';font-weight:700;color:#1d3a8f;line-height:1}

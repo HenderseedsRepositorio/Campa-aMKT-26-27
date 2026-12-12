@@ -1,0 +1,25 @@
+/* Sistema "Notas de verano" v2: masthead + titular serif + pie de marca fijo y liviano */
+html,body{margin:0;background:#1b1f27}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;--tx:#15181E;--tit:#0D2D5E;--sec:#4A5264;--reg:#15181E;--mano:#1d3a8f;background:#F3EEE2;color:var(--tx)}
+.slide.navy{--tx:#E8EEF7;--tit:#FFFFFF;--sec:#a9b8d3;--reg:rgba(255,255,255,.55);--mano:#E8EEF7;background:#0D2D5E}
+.ruido{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27/%3E%3C/filter%3E%3Crect width=%27300%27 height=%27300%27 filter=%27url(%23n)%27 opacity=%27.12%27/%3E%3C/svg%3E")}
+.navy .ruido{opacity:1.4}
+.mast{position:absolute;left:72px;right:72px;top:54px;display:flex;justify-content:space-between;white-space:nowrap;font-family:'DM Mono';font-size:19px;letter-spacing:2px;text-transform:uppercase;color:var(--sec);border-bottom:3px solid var(--reg);padding-bottom:14px}
+.h{position:absolute;left:72px;right:72px;top:112px;font-family:'Fraunces';font-weight:700;font-size:118px;letter-spacing:-3px;line-height:.96;color:var(--tit)}
+.h i{font-weight:600}
+.cuerpo{position:absolute;left:72px;font-family:'DM Sans';font-size:37px;line-height:1.3;color:var(--tx)}
+.cuerpo b{font-weight:700}
+.resalt{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='12' viewBox='0 0 200 12'%3E%3Cpath d='M2 8 Q 50 3 100 7 T 198 6' stroke='%231d3a8f' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:repeat-x;background-position:0 100%;background-size:200px 12px;padding-bottom:6px}
+.navy .resalt{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='12' viewBox='0 0 200 12'%3E%3Cpath d='M2 8 Q 50 3 100 7 T 198 6' stroke='%23ffffff' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
+.mano{position:absolute;font-family:'Caveat';font-weight:700;color:var(--mano);line-height:1}
+.fte{position:absolute;left:72px;font-family:'DM Mono';font-size:21px;color:var(--sec)}
+.pie{position:absolute;left:72px;right:72px;bottom:44px;border-top:3px solid var(--reg);padding-top:22px;display:flex;justify-content:space-between;align-items:center}
+.marca{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.marca img.hs{height:76px}
+.crema .marca img.hs{mix-blend-mode:multiply}
+.marca .red{font-family:'DM Mono';font-size:18px;letter-spacing:3px;color:var(--sec);text-transform:uppercase}
+.cta{text-align:right;white-space:nowrap}
+.cta .q{font-family:'DM Sans';font-size:26px;color:var(--sec)}
+.cta .dm{font-family:'DM Sans';font-weight:700;font-size:36px;display:flex;align-items:center;gap:12px;justify-content:flex-end;color:var(--tit)}
+.cta .wa{font-family:'DM Sans';font-weight:600;font-size:29px;color:var(--tx);display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:4px}
+.cta .wa svg{width:26px;height:26px}
