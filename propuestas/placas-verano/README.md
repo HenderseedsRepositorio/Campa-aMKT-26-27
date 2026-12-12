@@ -20,8 +20,11 @@ que confirmar Henderseeds (lista abajo).
 | D-v6: el mismo sistema en navy | 8,5 | 7 | 8 |
 | D-calc: el mismo sistema en navy | 8 | 7 | 7 |
 
-**Recomendación: E-v6 + E-calc.** Es el primer puesto para marketing y para el productor.
-Para diseño, E-v6 + B2-calc fue la mejor grilla.
+**Recomendación (actualizada el 12/12):** Henderseeds hace muestreo, pero no quiere que las
+publicaciones se centren en eso. Por eso **E-v6 (bolsita) no va como pieza principal**.
+El par recomendado es **B2-v6 + E-calc**: etapas del maíz más la servilleta.
+**D-v6** queda para alternar en navy. E-v6 queda guardada como pieza ocasional.
+El CTA de V6 ya no ofrece el servicio: "¿Cómo viene tu tardío? Contanos. Mandanos un DM".
 
 ## El sistema (qué cambia respecto de las placas de diciembre)
 - **El mismo marco en todas las piezas**, para que la serie se reconozca en la grilla:
@@ -41,8 +44,7 @@ Para diseño, E-v6 + B2-calc fue la mejor grilla.
 - **Navy (D):** solo para alternar en piezas técnicas o urgentes. Nunca dos D ni dos E seguidas.
 
 ## Antes de publicar (datos que confirma Henderseeds)
-- `[COMPLETAR: ¿ofrecen recorrida o muestreo de nitratos en enero?]` → define el CTA de V6.
-  El productor pidió "pasamos a sacar la muestra", pero no se promete un servicio sin confirmarlo.
+- Muestreo: confirmado que se hace, pero **no es foco de comunicación** (12/12). No usar CTA de "traenos la muestra".
 - `[COMPLETAR: quién contesta «números» y en cuánto tiempo]` → dejar armada una respuesta
   rápida que pida cultivo, hectáreas y zona.
 - `[VERIFICAR: cita exacta de INTA Balcarce, nitratos 0–60 cm en V6]`. Si hay un dato de la zona, mejor.
