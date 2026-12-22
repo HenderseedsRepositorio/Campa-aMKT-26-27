@@ -6,7 +6,7 @@
    (a 1080 de ancho eso son ~12px en un celular). Fuentes citadas: 26px.
    ========================================================================== */
 :root{
-  --navy:#0D2D5E; --noche:#0A1F44; --ambar:#F5A623; --rojo:#D2331F;
+  --navy:#0D2D5E; --noche:#0A1F44; --ambar:#F5A623; --rojo:#D2331F; --rojo-tinta:#B01E0E; /* para escribir sobre papel claro o de color */
   --blanco:#FFFDF7; --amarillo:#FFD21F; --rosa:#FFA9B8; --celeste:#BFE3F5;
   --trigo:#F0BE55; --verde:#14603C; --ruta:#0A6B45;
 }

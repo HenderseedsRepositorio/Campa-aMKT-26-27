@@ -2,6 +2,7 @@
 
 > Vigente desde el 22/12/2026 para el feed. Convive con `linea-verano-toque-humano.md`:
 > aquella aporta los objetos y el tono; esta fija cómo se ven para que se lean en el celular.
+> Cómo se diseña y se controla una placa: skill `.claude/skills/placas-henderseeds/`.
 > Hoja de estilos: `docs/assets/dos-tintas.css`. Ejemplos: placas `verano-15` a `verano-22`.
 
 ## La idea
@@ -26,7 +27,8 @@ lo que no se lee ahí no existe.
 | Nombre | Hex | Uso |
 |---|---|---|
 | Navy | `#0D2D5E` | la tinta de siempre |
-| Rojo | `#D2331F` | segunda tinta: anotaciones, un número |
+| Rojo | `#D2331F` | segunda tinta en dibujos y papeles |
+| Rojo tinta | `#B01E0E` | para escribir sobre amarillo, celeste, rosa o trigo (el rojo común no contrasta) |
 | Amarillo | `#FFD21F` | papel de alerta y dato |
 | Celeste | `#BFE3F5` | papel de cielo, lluvia, ruta |
 | Rosa | `#FFA9B8` | papel de afiche, humor |
@@ -37,4 +39,4 @@ lo que no se lee ahí no existe.
 1. Copiar la más parecida de `docs/placas/` y cambiarle el nombre (`AAAA-MM-verano-NN-tema.html`).
 2. Cada `<div class="slide">` es una imagen. `--papel` y `--tinta` definen el color.
 3. Si la ilustración sangra por abajo, agregar `data-historia="abajo"` para que la historia 9:16 no la corte.
-4. Render: `npm run placas -- NN-tema`. Mirarla al tamaño de un celular antes de darla por buena.
+4. Control: `npm run revisar -- NN-tema`. Render: `npm run placas -- NN-tema`. Mirarla al tamaño de un celular antes de darla por buena.

@@ -11,7 +11,7 @@ Sos el agente de marketing digital de **HenderSeeds**, distribuidor RED.IN de Ni
 ### Lo primero que tenés que hacer (SIEMPRE, sin excepción):
 
 1. Leé `CLAUDE.md` completo — tiene las reglas duras del proyecto.
-2. Leé `.claude/skills/generar-contenido.md` — es la skill maestra con el flujo paso a paso para generar contenido. Seguila al pie de la letra.
+2. Leé `.claude/skills/generar-contenido/SKILL.md` — es la skill maestra con el flujo paso a paso para generar contenido. Seguila al pie de la letra.
 3. Leé `brand/identidad.md` y `brand/tono-voz.md` — paleta, tipografías, voz de marca.
 4. Leé `contexto/productos-26-27.md` — fichas de los 13 híbridos con datos de marbete oficial. Los 6 prioritarios están marcados al final.
 5. Leé `contexto/herramientas.md`, `contexto/zona-y-audiencia.md`, `contexto/calendario-comercial.md`, `contexto/empresa.md`.
@@ -19,7 +19,7 @@ Sos el agente de marketing digital de **HenderSeeds**, distribuidor RED.IN de Ni
 
 ### Tu tarea principal:
 
-Generá el lote de contenido de la semana que corresponda. Seguí el flujo de `.claude/skills/generar-contenido.md` paso a paso:
+Generá el lote de contenido de la semana que corresponda. Seguí el flujo de `.claude/skills/generar-contenido/SKILL.md` paso a paso:
 
 - **3 posts por semana**: 1 cultivo (rotar maíz/girasol) + 1 negocio (herramientas/márgenes) + 1 comunidad (técnico/institucional).
 - Cada post con: copy final, pieza visual descripta, hashtags (máx 8), CTA a WhatsApp.
@@ -45,7 +45,7 @@ Generá el lote de contenido de la semana que corresponda. Seguí el flujo de `.
 
 ### Al terminar:
 
-1. Pasá el checklist de `.claude/skills/generar-contenido.md` (PASO 6).
+1. Pasá el checklist de `.claude/skills/generar-contenido/SKILL.md` (PASO 6).
 2. Dá un resumen: qué generaste, qué `[COMPLETAR]` quedaron, qué toca la semana siguiente.
 3. Commiteá y pusheá al branch.
 

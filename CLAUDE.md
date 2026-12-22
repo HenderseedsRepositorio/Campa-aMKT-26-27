@@ -15,12 +15,12 @@ Acá se generan: posteos para Instagram/Facebook, carruseles, guiones de reels y
 de pauta para Meta Business Suite. Ritmo objetivo: **2–3 posteos por semana**.
 
 ## Skill maestra de generación de contenido
-Leer **`.claude/skills/generar-contenido.md`** — contiene el flujo completo
+Leer **`.claude/skills/generar-contenido/SKILL.md`** — contiene el flujo completo
 paso a paso (7 pasos), checklist, reglas duras y tabla de híbridos prioritarios.
 Seguirla al pie de la letra para generar cualquier lote semanal o post suelto.
 
 ## Antes de generar cualquier contenido (obligatorio)
-1. Leé `.claude/skills/generar-contenido.md` (skill maestra).
+1. Leé `.claude/skills/generar-contenido/SKILL.md` (skill maestra).
 2. Leé `brand/identidad.md` y `brand/tono-voz.md`.
 3. Leé los archivos de `contexto/` que toquen el tema del posteo
    (productos, herramientas, zona, calendario comercial).
@@ -49,7 +49,9 @@ prompt-opus-master.md      ← prompt para copiar/pegar en sesión con Opus
 calendario.md              ← grilla semanal: qué sale, cuándo, estado
 .claude/
   skills/
-    generar-contenido.md   ← SKILL MAESTRA: flujo paso a paso para generar contenido
+    generar-contenido/     ← SKILL MAESTRA: flujo paso a paso para generar contenido
+    placas-henderseeds/    ← DISEÑO: cómo se hace y se controla una placa (obligatoria para toda pieza visual)
+    frontend-design/       ← criterio general de diseño de Anthropic (Apache 2.0, sin cambios)
 brand/
   identidad.md             ← paleta, tipografías, logo, formatos de pieza
   linea-dos-tintas.md      ← línea visual vigente del feed (desde 22/12/2026)
@@ -96,7 +98,7 @@ meta-ads/
 - CTA siempre a WhatsApp comercial: wa.me/5492314530691
 - Máximo 8 hashtags por post.
 - Prohibido el marketing genérico: "¡imperdible!", "¡no te lo pierdas!", "¡calidad premium!".
-- Paleta y tipografías según `brand/identidad.md`.
+- Diseño según la skill `placas-henderseeds` y `brand/linea-dos-tintas.md`. Logo y datos de marca, en `brand/identidad.md`.
 - Todo el contenido en español rioplatense.
 
 ## Checklist antes de dar por terminado un lote
@@ -118,6 +120,8 @@ meta-ads/
 - ✅ 22/12/2026: línea visual **"Dos tintas"** (`brand/linea-dos-tintas.md`) para el feed: titular grande,
   papel de color, legible en el celular. 8 piezas listas del 22/12 al 7/1 (`t01`–`t08` en `docs/verano/datos.js`),
   2 guiones de reel y 1 brief. Las piezas nuevas de verano siguen esta línea.
+- ✅ 22/12/2026: skill de diseño **`placas-henderseeds`** (cómo se arma y se controla una placa) y control automático
+  `npm run revisar -- <nombre>`. Las 8 piezas se repasaron con ese criterio.
 - ⚠️ De agosto a noviembre 2026 no hay registro de publicaciones. Al publicar, marcar `estado: "publicada"`
   en `datos.js` y cargar los 3 números en `metricas.md`.
 - ⏳ Datos pendientes de carga: ver los `[COMPLETAR]` en `contexto/` y `brand/`.

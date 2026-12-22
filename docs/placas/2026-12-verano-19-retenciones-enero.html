@@ -23,7 +23,7 @@
   <div class="abs" style="left:838px;top:850px;width:26px;height:330px;background:#7b8798"></div>
   <div class="cont">
     <h1 class="h" style="font-size:134px;line-height:1.08">El 1° de enero bajan las retenciones</h1>
-    <div class="mano" style="font-size:92px;margin:14px 0 26px 6px;transform:rotate(-2deg);color:var(--rojo)">¿te cambia algo?</div>
+    <div class="mano" style="font-size:92px;margin:14px 0 26px 6px;transform:rotate(-2deg);color:var(--rojo-tinta)">¿te cambia algo?</div>
     <div class="cartel" style="margin:0 44px 0"><div>
       <div class="fila"><span>Maíz</span><span>8,25%</span></div>
       <div class="fila"><span>Girasol</span><span>4,25%</span></div>
@@ -56,31 +56,44 @@
 </div>
 
 <!-- 3 -->
-<div class="slide" style="--papel:var(--navy);--tinta:#FFFDF7">
+<div class="slide" style="--papel:var(--navy);--tinta:#FFFDF7" data-historia="abajo">
+  <svg class="abs" id="monedas" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
   <div class="cont">
-    <h2 class="h" style="font-size:116px">¿Cuánto es en plata?</h2>
-    <p class="p" style="margin-top:22px;font-size:44px">Maíz a US$ 200 la tonelada FOB, lote de 80 quintales, y si la baja llega entera al precio:</p>
-    <div style="display:grid;gap:26px;margin-top:38px">
-      <div style="background:var(--celeste);color:var(--navy);padding:26px 40px 30px"><div style="font-weight:800;font-size:42px">Desde enero</div>
-        <div style="display:flex;align-items:baseline;gap:22px"><span class="h" style="font-size:168px">US$ 4</span><span style="font-weight:700;font-size:46px">por hectárea</span></div></div>
-      <div style="background:var(--celeste);color:var(--navy);padding:26px 40px 30px"><div style="font-weight:800;font-size:42px">Desde octubre de 2027</div>
-        <div style="display:flex;align-items:baseline;gap:22px"><span class="h" style="font-size:168px">US$ 16</span><span style="font-weight:700;font-size:46px">por hectárea</span></div></div>
-    </div>
+    <h2 class="h" style="font-size:103px;white-space:nowrap">¿Cuánto es en plata?</h2>
+    <p class="p abs" style="top:160px;left:0;width:430px;font-size:42px">Lote de 80 quintales, maíz a US$ 200 FOB, si la baja llega entera al precio.</p>
   </div>
-  <p class="fuente abs" style="left:420px;right:80px;bottom:76px;text-align:right">Cuenta de ejemplo, no es<br>un pronóstico de precio</p>
+  <div class="abs" style="left:120px;top:656px;width:390px"><div class="h" style="font-size:134px;white-space:nowrap">US$ 4</div><p class="p" style="font-size:42px">por hectárea<br><b>desde enero</b></p></div>
+  <div class="abs" style="left:566px;top:222px;width:440px"><div class="h" style="font-size:158px;white-space:nowrap;color:var(--amarillo)">US$ 16</div><p class="p" style="font-size:42px;white-space:nowrap">por hectárea<br><b>desde octubre de 2027</b></p></div>
+  <p class="fuente abs" style="left:420px;right:80px;bottom:60px;text-align:right">Cuenta de ejemplo, no es<br>un pronóstico de precio</p>
   <div class="pie"><img src="../assets/logo-hs-blanco.png" alt="Henderseeds"></div>
 </div>
 
 <!-- 4 -->
 <div class="slide" style="--papel:var(--amarillo)">
   <div class="cont">
-    <h2 class="h" style="font-size:134px">Toda la baja del año vale casi lo mismo que</h2>
-    <div style="display:flex;align-items:center;gap:36px;margin-top:20px">
-      <span class="h" style="font-size:370px;line-height:1;color:var(--rojo)">1</span>
-      <span class="h" style="font-size:140px;line-height:1.1;color:var(--rojo)">quintal<br>más</span></div>
-    <p class="p" style="margin-top:26px;font-size:46px">Suma, claro. Pero el margen se sigue definiendo en el lote.</p>
-    <p class="p" style="margin-top:22px;font-size:46px"><b>Hacé tu cuenta: margen.henderseeds.com</b></p>
+    <h2 class="h" style="font-size:98px;white-space:nowrap">Toda la baja del año<br>vale casi lo mismo que</h2>
+    <svg class="abs" style="left:110px;top:250px;overflow:visible" width="750" height="600" viewBox="0 0 700 560">
+      <path d="M250 150C214 60 262 14 350 14C438 14 486 60 450 150" fill="none" stroke="#0D2D5E" stroke-width="42"/>
+      <path d="M268 126C244 66 276 34 350 34" fill="none" stroke="#5f7fb0" stroke-width="9" stroke-linecap="round"/>
+      <path d="M176 150H524L552 214H148Z" fill="#17407f"/>
+      <path d="M148 214H552L640 508C646 534 634 552 606 552H94C66 552 54 534 60 508Z" fill="#0D2D5E"/>
+      <path d="M552 214L640 508C646 534 634 552 606 552H520C552 440 536 310 498 214Z" fill="#0A1F44"/>
+      <path d="M166 236L92 500" stroke="#5f7fb0" stroke-width="10" stroke-linecap="round"/>
+      <text x="340" y="420" text-anchor="middle" font-family="Anton" font-size="196" fill="#FFFDF7">1</text>
+      <text x="340" y="516" text-anchor="middle" font-family="Anton" font-size="80" fill="#FFFDF7">QUINTAL MÁS</text>
+    </svg>
+    <p class="p abs" style="top:884px;font-size:46px">Suma, claro. Pero el margen se sigue definiendo en el lote.</p>
+    <p class="p abs" style="top:1018px;font-size:46px;white-space:nowrap"><b>Hacé tu cuenta: margen.henderseeds.com</b></p>
   </div>
   <div class="pie"><img src="../assets/logo-hs-tinta.png" alt="Henderseeds"><div class="wa"><small>WhatsApp</small>2314 53-0691</div></div>
 </div>
+<script>
+{
+/* una moneda = un dólar por hectárea: 4 contra 16, a escala */
+const pila=(x,n)=>{let h='';for(let i=0;i<n;i++){const y=1122-i*35,dx=[0,7,-5,4,-8,3][i%6];
+  h+=`<g transform="translate(${x+dx} ${y})"><path d="M-150 0V-34C-150 6 150 6 150-34V0C150 44-150 44-150 0Z" fill="#D98A12"/><path d="M60 30C116 22 150 12 150 0V-34C150-22 116-12 60-6Z" fill="#B36D08"/><path d="M-118 0V20M-84 8V29M-46 14V34M-6 16V36M34 14V35" stroke="#8f5606" stroke-width="5"/>`+
+  `<ellipse cy="-34" rx="150" ry="40" fill="#FFD21F"/><ellipse cy="-34" rx="116" ry="28" fill="none" stroke="#D98A12" stroke-width="6"/></g>`}return h};
+document.getElementById('monedas').innerHTML='<path d="M0 1080C300 1052 780 1052 1080 1080V1350H0Z" fill="#0A1F44"/>'+pila(270,4)+pila(790,16);
+}
+</script>
 </body></html>

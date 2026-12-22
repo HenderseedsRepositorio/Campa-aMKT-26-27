@@ -1,4 +1,9 @@
-# Skill: Generar contenido semanal Henderseeds
+---
+name: generar-contenido
+description: Flujo completo para producir contenido de redes de Henderseeds (posteos, carruseles, reels, briefs de pauta). Usala cuando pidan qué publicar, generar un lote semanal o un posteo suelto, escribir un copy o armar una pauta.
+---
+
+# Generar contenido semanal Henderseeds
 
 ## Qué es esta skill
 Guía maestra paso a paso para generar lotes de contenido de marketing digital
@@ -19,6 +24,8 @@ Leer en este orden:
 7. `contexto/calendario-comercial.md` — hitos y regla de no publicar precios
 8. `contexto/empresa.md` — quiénes somos, contacto, cifras
 9. `calendario.md` — qué se publicó, qué toca esta semana
+10. De diciembre a mayo: `docs/verano/datos.js` es el plan vigente y `contexto/radar-marcas-verano-26-27.md`
+    trae los temas del momento con fuente. Las piezas de verano se cargan ahí, no en `posts/`.
 
 ## PASO 2 — Determinar la semana y qué toca
 
@@ -27,7 +34,7 @@ Leer en este orden:
    - ¿Qué se publicó en las últimas 2 semanas? No repetir pilar.
    - ¿Qué está propuesto (💡) para esta semana?
    - ¿Hay hito de `calendario-comercial.md` que pise la rotación?
-3. Definir el lote: **3 posts por semana** siguiendo la rotación:
+3. Definir el lote: **3 posts por semana**. En verano se rotan los 5 ejes de `datos.js`; en precampaña, así:
    - **Post 1 — Cultivo:** maíz o girasol (alternar semana a semana).
      Rotar entre los 6 prioritarios: NS 7765, NS 7621, NS 7921 (maíz) /
      NS 1113, NS 1115, NS 1117 (girasol).
@@ -48,12 +55,9 @@ Para cada post, seguir `posts/_plantilla-post.md`. Producir:
   Base: #Henderseeds #Nidera + cultivo + zona (Henderson/Daireaux/Bolivar).
 
 ### B) Pieza visual (descripción precisa)
-- Describir composición, textos que van EN la pieza, dato destacado,
-  foto de referencia, colores exactos de `brand/identidad.md`.
-- Fondo navy oscuro (`#0A0F1B`) por defecto, estilo agro-tech.
-- Logo Henderseeds arriba derecha + sello RED.IN Nidera abajo.
-- Cifras grandes en DM Mono o Space Grotesk bold.
-- Un solo mensaje por placa. Limpio.
+- Describir composición, textos que van EN la pieza, dato destacado y foto de referencia.
+- **El diseño lo manda la skill `placas-henderseeds`** (línea "Dos tintas"). Usala antes de armar cualquier placa.
+- Un solo mensaje por placa.
 
 ### C) Validación de datos
 - Todo dato numérico (rinde, kg/ha, qq/ha, % éxito) DEBE venir de
@@ -65,11 +69,8 @@ Para cada post, seguir `posts/_plantilla-post.md`. Producir:
 ## PASO 4 — Formatos especiales (si corresponden)
 
 ### Carrusel
-- HTML single-file 1080x1350 en `carruseles/`.
-- Usar como referencia: `brand/referencias/Primer post precampaña...html`.
-- Variables CSS del carrusel de referencia: `--navy`, `--orange`, `--mono`, `--sans`, `--arch`.
-- Una sección por slide. Numerador "01 / 05".
-- Screenshoteable sin scroll.
+- HTML 1080x1350 en `docs/placas/`, un `<div class="slide">` por imagen, según `placas-henderseeds`.
+- Se convierte a JPG con `npm run placas -- <nombre>`.
 - Si hay MCP de Canva conectado, armar directo en Canva y poner el link.
 
 ### Reel
@@ -98,6 +99,7 @@ Para cada post, seguir `posts/_plantilla-post.md`. Producir:
 - [ ] ¿Cada post tiene copy final, pieza visual descripta, hashtags (max 8) y CTA a WhatsApp?
 - [ ] ¿Ningún dato inventado? ¿Los `[COMPLETAR]` están listados?
 - [ ] ¿No publiqué precios, descuentos ni condiciones comerciales?
+- [ ] ¿Las placas pasaron el control de calidad de `placas-henderseeds` (`npm run revisar`)?
 - [ ] ¿Actualicé `calendario.md`?
 - [ ] ¿Creé el brief de pauta si corresponde?
 - [ ] ¿Pasa el checklist de `brand/tono-voz.md`? (gancho, una idea, voseo, fuente, CTA)
@@ -121,7 +123,7 @@ Al terminar, dar un resumen con:
 3. **Nunca publicar precios/descuentos/condiciones.** La venta se cierra por WhatsApp o cara a cara.
 4. **Nunca marketing genérico.** Prohibido: "imperdible", "no te lo pierdas", "calidad premium", "líder", "revolucionario".
 5. **Máximo 8 hashtags.**
-6. **Paleta navy + naranja.** Fondo oscuro por defecto. Naranja para UN acento por pieza.
+6. **Diseño según `placas-henderseeds`.** El fondo navy con naranja de la precampaña no va más.
 7. **CTA siempre a WhatsApp** (wa.me/5492314530691).
 8. **Datos > adjetivos.** "+392 kg/ha en 191 comparaciones" vence a "excelente rendimiento".
 
