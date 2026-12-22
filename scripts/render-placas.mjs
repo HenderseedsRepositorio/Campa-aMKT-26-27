@@ -142,7 +142,13 @@ async function main() {
       await slide.screenshot({ path: rutaFeed, type: 'jpeg', quality: CALIDAD_JPG });
 
       const rutaHistoria = path.join(DIR_SALIDA, `${nombre}-historia-1080x1920.jpg`);
-      await componerHistoria(navegador, rutaFeed, rutaHistoria);
+      // El lienzo de la historia toma el color de papel de la placa (--papel) si
+      // lo tiene; las ilustraciones que sangran por abajo llevan data-historia="abajo".
+      const lienzo = await slide.evaluate((el) => ({
+        fondo: getComputedStyle(el).getPropertyValue('--papel').trim(),
+        abajo: el.dataset.historia === 'abajo',
+      }));
+      await componerHistoria(navegador, rutaFeed, rutaHistoria, lienzo);
 
       generados.push(nombre);
       console.log(`  ${nombre}  ->  feed + historia`);
@@ -166,7 +172,7 @@ async function main() {
  * Se compone en una pagina aparte a partir del JPG del feed, asi la historia
  * es siempre identica al feed (no se vuelve a renderizar el CSS).
  */
-async function componerHistoria(navegador, rutaFeed, rutaSalida) {
+async function componerHistoria(navegador, rutaFeed, rutaSalida, { fondo, abajo } = {}) {
   const pagina = await navegador.newPage({
     viewport: HISTORIA,
     deviceScaleFactor: 1,
@@ -179,11 +185,11 @@ async function componerHistoria(navegador, rutaFeed, rutaSalida) {
 
   await pagina.setContent(`
     <style>
-      html,body{margin:0;padding:0;background:${FONDO_HISTORIA};}
+      html,body{margin:0;padding:0;background:${fondo || FONDO_HISTORIA};}
       body{width:${HISTORIA.width}px;height:${HISTORIA.height}px;
-           display:flex;align-items:center;justify-content:center;overflow:hidden}
+           display:flex;align-items:${abajo ? 'flex-end' : 'center'};justify-content:center;overflow:hidden}
       img{width:${FEED.width}px;height:${FEED.height}px;display:block;
-          box-shadow:0 0 0 2px rgba(245,166,35,0.25)}
+          box-shadow:${fondo ? 'none' : '0 0 0 2px rgba(245,166,35,0.25)'}}
     </style>
     <img src="data:image/jpeg;base64,${b64}">
   `);
@@ -194,6 +200,27 @@ async function componerHistoria(navegador, rutaFeed, rutaSalida) {
     const img = document.querySelector('img');
     return img && img.complete && img.naturalWidth > 0;
   }, null, { timeout: 15000 });
+
+  // El grano del papel oscurece apenas el color: para que no se note el empalme,
+  // arriba y abajo se usa el promedio real del borde de la imagen.
+  if (fondo) {
+    await pagina.evaluate(() => {
+      const img = document.querySelector('img');
+      const c = document.createElement('canvas');
+      c.width = img.naturalWidth; c.height = img.naturalHeight;
+      const x = c.getContext('2d');
+      x.drawImage(img, 0, 0);
+      const borde = (y) => {
+        const d = x.getImageData(0, y, c.width, 6).data;
+        const t = [0, 0, 0];
+        for (let i = 0; i < d.length; i += 4) for (let k = 0; k < 3; k++) t[k] += d[i + k];
+        return `rgb(${t.map((v) => Math.round(v / (d.length / 4))).join(',')})`;
+      };
+      document.documentElement.style.background = 'none';
+      document.body.style.background =
+        `linear-gradient(${borde(0)} 50%, ${borde(c.height - 6)} 50%)`;
+    });
+  }
 
   await pagina.screenshot({ path: rutaSalida, type: 'jpeg', quality: CALIDAD_JPG });
   await pagina.close();

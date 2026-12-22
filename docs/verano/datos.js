@@ -6,6 +6,7 @@
    - placa: nombre base del HTML en docs/placas/ (sin .html). Las imágenes las
      genera GitHub Actions en docs/placas/img/ al publicar.
    - completar: datos que NO se inventan y hay que cargar antes de publicar.
+   - fecha "comodín": sale solo si se da la condición que dicen sus notas.
    ========================================================================== */
 
 window.EJES = {
@@ -38,12 +39,21 @@ window.OBJETOS = {
   revista:   { nombre: "Revista / anuario",     tipo: "Tapa de revista + sumario", uso: "Balance de campaña, resúmenes.", ejemplo: null },
   recorte:   { nombre: "Recorte de diario en el corcho", tipo: "Fraunces de diario + chinches + post-it", uso: "Noticias técnicas del sector con fuente (REM, INTA, Bolsa).", ejemplo: "2026-12-verano-13-recorte-yuyo-colorado" },
   laminaescolar: { nombre: "Lámina escolar", tipo: "Lámina Rivadavia + ilustración didáctica", uso: "Explicar estadios, procesos, conceptos técnicos.", ejemplo: "2026-12-verano-14-lamina-escolar-v6" },
+  /* Línea "Dos tintas": papel de color + tinta navy + una segunda tinta */
+  cultivo:   { nombre: "Afiche de cultivo",     tipo: "Dos tintas · planta gigante + Anton", uso: "Momentos clave del cultivo.", ejemplo: "2026-12-verano-15-maiz-30-dias" },
+  trampa:    { nombre: "Trampa amarilla",       tipo: "Dos tintas · grilla de la trampa pegajosa", uso: "Informe de chicharrita cada 15 días.", ejemplo: "2026-12-verano-16-chicharrita-96" },
+  tarjeta:   { nombre: "Tarjeta ilustrada",     tipo: "Dos tintas · escena de noche", uso: "Navidad, efemérides con escena de campo.", ejemplo: "2026-12-verano-17-navidad-trillando" },
+  remate:    { nombre: "Afiche de remate",      tipo: "Dos tintas · imprenta de pueblo (Alfa Slab)", uso: "Humor, listas, convocatorias.", ejemplo: "2026-12-verano-18-remate-inocentes" },
+  ruta:      { nombre: "Cartel de ruta",        tipo: "Dos tintas · señal vial (Overpass)", uso: "Fechas y números que cambian: retenciones, plazos.", ejemplo: "2026-12-verano-19-retenciones-enero" },
+  prode:     { nombre: "Boleta de Prode",       tipo: "Dos tintas · boleta de juego", uso: "Juegos de pronóstico: lluvia, rinde, fecha de cosecha.", ejemplo: "2027-01-verano-20-prode-lluvia" },
+  recetario: { nombre: "Recetario",             tipo: "Dos tintas · receta con birome", uso: "Sanidad: qué buscar y en qué momento.", ejemplo: "2027-01-verano-21-girasol-turno" },
+  naipes:    { nombre: "Naipes",                tipo: "Dos tintas · baraja española", uso: "Decisiones comerciales: vender, esperar, financiar.", ejemplo: "2027-01-verano-22-trigo-truco" },
   reel:      { nombre: "Reel de celular",       tipo: "Vertical, sin editar, con subtítulos", uso: "Un día de recorrida, cosecha, la oficina.", ejemplo: null }
 };
 
 window.MESES = [
-  { id: "dic", temas: ["Maíz tardío: cerró la ventana de siembra; foco en nitrógeno desde V6 y monitoreo temprano","Chicharrita: informes de la Red Nacional de Monitoreo (capturas bajas, seguir monitoreando)","Yuyo colorado: primera resistencia a un preemergente PPO (REM-Aapresid)","El Niño: pico en el verano 2027; oeste bonaerense cerca de lo normal con focos de exceso","Girasol récord: 3 M ha (Bolsa de Cereales)","Cosecha de trigo y variedades nuevas"], nombre: "Diciembre", anio: 2026, momento: "Implantación y primeros estadíos. Cosecha de trigo. Cierre de año.", foco: "Abrir la temporada: pasamos de vender la bolsa a estar en el lote." },
-  { id: "ene", temas: ["Floración del girasol: se definen los granos; manchas foliares (Alternaria, Phoma), Verticillium","Golpe de calor en floración del maíz temprano","Monitoreo semanal de plagas desde V3","Nitrógeno tardío si hay humedad"], nombre: "Enero", anio: 2027, momento: "Floración del maíz temprano. Girasol en botón y floración. Calor y plagas.", foco: "Ser útiles: qué mirar, qué hacer. Arranca el Diario de lote." },
+  { id: "dic", temas: ["Maíz tardío: cerró la ventana de siembra; foco en nitrógeno desde V6 y monitoreo temprano","Chicharrita: informe 56, 96% de las localidades del Centro-Sur sin capturas (2 al 15/12)","Período crítico del maíz temprano","Yuyo colorado: primera resistencia a un preemergente PPO (REM-Aapresid)","El Niño: el SMN espera más lluvia que lo normal en el oeste bonaerense (dic–feb)","Retenciones: nueva baja para maíz y girasol desde el 1/1/2027","Girasol récord: 3 M ha (Bolsa de Cereales)","Cosecha de trigo con el precio en mínimos de diez meses: vender o guardar"], nombre: "Diciembre", anio: 2026, momento: "Implantación y primeros estadíos. Cosecha de trigo. Cierre de año.", foco: "Abrir la temporada: pasamos de vender la bolsa a estar en el lote." },
+  { id: "ene", temas: ["Girasol en año Niño: cancro del tallo en botón floral, roya negra en floración (INTA)","Golpe de calor en floración del maíz temprano","Monitoreo semanal de plagas desde V3","Nitrógeno tardío si hay humedad"], nombre: "Enero", anio: 2027, momento: "Floración del maíz temprano. Girasol en botón y floración. Calor y plagas.", foco: "Ser útiles: qué mirar, qué hacer. Arranca el Diario de lote." },
   { id: "feb", temas: ["Llenado de grano y estimación de rinde","Chicharrita: el vector crece en verano","Previa de Expoagro: anuncios de lanzamientos"], nombre: "Febrero", anio: 2027, momento: "Llenado de grano. Maíz tardío en floración. Estimación de rinde.", foco: "Números: estimar rinde, financiar, prepararse para cosechar." },
   { id: "mar", temas: ["Expoagro 2027: 9 al 12/3 en San Nicolás","Cosecha de girasol","Lanzamientos de híbridos y campaña de trigo"], nombre: "Marzo", anio: 2027, momento: "Cosecha de girasol. Expoagro.", foco: "Primeros resultados reales de nuestros lotes." },
   { id: "abr", temas: ["Cosecha de maíz","Resultados de ensayos y brechas de manejo","Jornadas de resultados"], nombre: "Abril", anio: 2027, momento: "Cosecha de maíz temprano. Balance.", foco: "Datos propios con fuente: lo que rindió cada ambiente." },
@@ -132,7 +142,7 @@ Por eso hablamos de ambientes: cada parte del lote pide su híbrido y su densida
     horario: "18–20 h", pauta: "No. Busca comentarios.",
     notas: ["En historia: sticker de pregunta '¿Qué falta en la lista?'."] },
 
-  { id: "v07", mes: "dic", semana: "2026-W52", fecha: "mar 22/12", eje: "gente", objeto: "pizarron", formato: "Placa",
+  { id: "v07", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "pizarron", formato: "Historia",
     titulo: "Pizarrón: cierre 2026 y felices fiestas", estado: "lista", placa: "2026-12-verano-04-pizarron-cierre",
     copy: `Así quedó el pizarrón de la oficina este año.
 
@@ -141,20 +151,9 @@ Gracias a cada productor que nos abrió la tranquera, que nos llamó un domingo 
 ¡Felices fiestas! 🎄
 — El equipo de Henderseeds`,
     hashtags: `${H} #FelicesFiestas`,
-    horario: "10–12 h", pauta: "No.",
+    horario: "18 h, solo en historias", pauta: "No.",
+    notas: ["El feed del 24/12 lo ocupa la tarjeta de Navidad (t03). Esta va de historia y de estado de WhatsApp."],
     completar: ["Opcional: sumar al pizarrón un logro real del año (cantidad de lotes recorridos, productores nuevos, etc.)."] },
-
-  { id: "v08", mes: "dic", semana: "2026-W53", fecha: "lun 28/12", eje: "gente", objeto: "lamina", formato: "Placa + historia",
-    titulo: "¿Cuánto llovió en tu campo? (convocatoria)", estado: "lista", placa: "2026-12-verano-07-pluviometro",
-    copy: `¿Cuánto llovió en tu campo este mes? 🌧️
-
-Arrancamos algo nuevo: mandanos la foto de tu pluviómetro (de frente, que se lean los milímetros) y la localidad. Juntamos los datos de Henderson, Daireaux, Bolívar y alrededores, y todos los meses publicamos el mapa de lluvias de la zona.
-
-Hecho por los productores, para los productores.
-📲 wa.me/5492314530691`,
-    hashtags: `${H} #Lluvias #Pluviometro`,
-    horario: "8–10 h", pauta: "Sí: Mensajes de WhatsApp, 5 días, radio 60 km. Es la base de una serie mensual.",
-    notas: ["Armar una planilla simple (fecha, localidad, campo, mm) para registrar lo que llega.", "No publicar el nombre de nadie sin permiso: en el mapa van solo la localidad y los mm."] },
 
   { id: "v09", mes: "dic", semana: "2026-W53", fecha: "jue 31/12", eje: "gente", objeto: "almanaque", formato: "Placa",
     titulo: "Almanaque 2027: ¡feliz año!", estado: "lista", placa: "2026-12-verano-09-almanaque-2027",
@@ -167,8 +166,150 @@ Que el 2027 venga con lluvias a tiempo, buenos precios y lotes parejos. Nosotros
     hashtags: `${H} #FelizAño`,
     horario: "18–20 h del 31 o 10 h del 1/1", pauta: "No." },
 
+  /* ─────── Línea "Dos tintas" · 22/12/2026 → 07/01/2027 (brand/linea-dos-tintas.md) ─────── */
+  { id: "t01", mes: "dic", semana: "2026-W52", fecha: "mar 22/12", eje: "mirar", objeto: "cultivo", formato: "Carrusel 4",
+    titulo: "El maíz se juega los granos en 30 días", estado: "lista", placa: "2026-12-verano-15-maiz-30-dias", slides: 4,
+    copy: `Al maíz temprano le toca rendir justo para las fiestas 🌽
+
+Desde 15 días antes de que salga la barba hasta unos 15 días después, la planta define cuántos granos va a cargar. Lo que le falte en esos 30 días (agua, nitrógeno, hoja sana) después casi no se recupera.
+
+Si esta semana pasás por el lote, mirá esto:
+✅ Que la barba salga junto con el polen.
+✅ Que la hoja de la espiga y las de arriba estén verdes y sin manchas.
+✅ Los bajos. Donde quedó agua, la raíz no respira y no toma nitrógeno. Si amarillea, anotá dónde.
+
+A las dos semanas abrí la chala y contá: hileras × granos por hilera × espigas por m². Guardá ese número, que en febrero te mostramos cómo pasarlo a quintales.
+
+¿Ves algo raro en la espiga? Mandanos la foto: wa.me/5492314530691
+
+Fuente del período crítico: INTA`,
+    hashtags: `${H} #Maiz #MaizTemprano`,
+    horario: "19–21 h", pauta: "No. Primero medir guardados y compartidos.",
+    notas: ["Mandarlo también a los grupos y al estado de WhatsApp: es de los que se reenvían.", "Se continúa el 04/02 con 'Estimá tu rinde' (v19)."] },
+
+  { id: "t02", mes: "dic", semana: "2026-W52", fecha: "mié 23/12", eje: "mirar", objeto: "trampa", formato: "Placa + historia",
+    titulo: "Chicharrita: 96 de cada 100 localidades, sin capturas", estado: "lista", placa: "2026-12-verano-16-chicharrita-96",
+    copy: `Una buena noticia para brindar tranquilo 🌽
+
+Salió el último informe de la Red Nacional de Monitoreo, con datos del 2 al 15 de diciembre. En el Centro-Sur, que incluye Buenos Aires y La Pampa, el 96% de las localidades no capturó ni una chicharrita.
+
+Tranquilos, pero no dormidos: en verano la población crece, y el maíz tardío está en las primeras hojas, que es cuando más hay que cuidarlo. Mirá el cogollo una vez por semana. Es chiquita, color paja, con dos puntos negros entre los ojos.
+
+¿Encontraste un bicho y no sabés qué es? Mandanos la foto: wa.me/5492314530691
+
+Fuente: Red Nacional de Monitoreo de Dalbulus maidis, informe 56`,
+    hashtags: `${H} #Maiz #Chicharrita`,
+    horario: "8–10 h", pauta: "No. Es noticia: vale por salir rápido.",
+    notas: ["Repetirla cada vez que sale un informe nuevo: se cambia el número y los cuadraditos rojos. Sale cada 15 días aprox."] },
+
+  { id: "t03", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "tarjeta", formato: "Placa + historia",
+    titulo: "Feliz Navidad, también a los que están trillando", estado: "lista", placa: "2026-12-verano-17-navidad-trillando",
+    copy: `Hay mesas que hoy van a arrancar tarde porque falta terminar un lote 🌾
+
+Al que está arriba de la máquina, al que lleva el gasoil, al que espera con la comida tapada: feliz Navidad.
+
+Y gracias a cada productor de Henderson, Daireaux y Bolívar que este año nos abrió la tranquera.
+
+— El equipo de Henderseeds`,
+    hashtags: `${H} #FelizNavidad`,
+    horario: "10–12 h", pauta: "No.",
+    notas: ["Si ese día hay un cliente trillando y se deja sacar una foto, subila en historias después de esta."] },
+
+  { id: "t04", mes: "dic", semana: "2026-W53", fecha: "lun 28/12", eje: "gente", objeto: "remate", formato: "Placa + historia",
+    titulo: "Remate de mentiras de campo (Día de los Inocentes)", estado: "lista", placa: "2026-12-verano-18-remate-inocentes",
+    copy: `Hoy, 28 de diciembre, salen a remate las mentiras más dichas del campo 🔨
+
+Sin base, al mejor postor y sin devolución.
+
+¿Cuál escuchaste esta semana? ¿Y cuál dijiste vos? El lote 6 lo ponen ustedes: el mejor de los comentarios sale mañana en historias.
+
+Etiquetá al que siempre está a cinco minutos.`,
+    hashtags: `${H} #DiaDeLosInocentes #HumorDeCampo`,
+    horario: "8–10 h", pauta: "No. Busca comentarios y reenvíos.",
+    notas: ["Solo sirve ese día.", "Contestar todos los comentarios la primera hora.", "Al otro día, historia con el lote 6 ganador."] },
+
+  { id: "t05", mes: "dic", semana: "2026-W53", fecha: "mié 30/12", eje: "numeros", objeto: "ruta", formato: "Carrusel 4",
+    titulo: "El 1° de enero bajan las retenciones. ¿Cuánto es?", estado: "lista", placa: "2026-12-verano-19-retenciones-enero", slides: 4,
+    copy: `El 1° de enero bajan las retenciones del maíz y del girasol. Hicimos la cuenta de cuánto es por hectárea 👇
+
+📉 Maíz: pasa de 8,5% a 8,25% y baja cada tres meses hasta llegar a 7,5% en octubre.
+📉 Girasol: pasa de 4,5% a 4,25%, y a 4% desde julio.
+
+Con un maíz de 80 quintales y US$ 200 la tonelada FOB, si la baja llega entera al precio, son unos US$ 4 por hectárea desde enero y US$ 16 desde octubre. Más o menos lo que vale un quintal.
+
+Suma. Y un quintal también se gana o se pierde en el lote.
+
+Cargá tus números: margen.henderseeds.com
+¿La hacemos juntos? wa.me/5492314530691
+
+Es una cuenta de ejemplo, no un pronóstico de precio. Fuente: Decreto 423/2026.`,
+    hashtags: `${H} #Retenciones #Maiz #Girasol`,
+    horario: "12–14 h", pauta: "No hace falta: el tema se mueve solo.",
+    notas: ["El cronograma se confirmó cruzando tres medios (DataPortuaria, Infobae, Ruralnet). No se pudo abrir el anexo oficial.", "No opinar de política en los comentarios: responder siempre con la cuenta."],
+    completar: ["Antes de publicar, mirar que no haya salido un decreto nuevo en la última semana."] },
+
+  { id: "t06", mes: "ene", semana: "2027-W01", fecha: "lun 04/01", eje: "gente", objeto: "prode", formato: "Placa + historia",
+    titulo: "Prode de la lluvia: enero 2027", estado: "lista", placa: "2027-01-verano-20-prode-lluvia",
+    copy: `¿Cuánto va a llover en enero en Henderson? Jugá tu boleta 🌧️
+
+Escribila en los comentarios así: 2 – 3 – 137
+El primer número es el total del mes, el segundo es la tormenta más grande y el último son los milímetros exactos, para desempatar.
+
+Se juega hasta el viernes 8. El 2 de febrero publicamos el resultado, y el que más se acerque queda como Pronosticador Oficial 2027. No hay premio: hay derecho a cargar a los amigos todo el año.
+
+Pasáselo al que en la familia sabe de lluvias.
+
+¿Anotás los milímetros de tu campo? Mandanos los de enero y armamos el mapa de la zona: wa.me/5492314530691`,
+    hashtags: `${H} #Lluvias #ProdeDeLaLluvia`,
+    horario: "8–10 h", pauta: "Opcional: Interacción, 3 días, radio 60 km.",
+    notas: ["Sin premio a propósito: un sorteo o concurso con premio puede necesitar autorización.", "Hacer una captura de los comentarios el viernes 8 a la noche."],
+    completar: ["De quién es el pluviómetro que cuenta como oficial en Henderson, y avisarlo en el primer comentario."] },
+
+  { id: "t07", mes: "ene", semana: "2027-W01", fecha: "mar 05/01", eje: "mirar", objeto: "recetario", formato: "Carrusel 5",
+    titulo: "El girasol pidió turno: dos controles en año Niño", estado: "lista", placa: "2027-01-verano-21-girasol-turno", slides: 5,
+    copy: `En un año Niño el girasol necesita dos controles 🌻
+
+1️⃣ Con el botón a la vista (R1): buscá una mancha marrón donde la hoja se une al tallo. Es cancro, y termina quebrando la planta.
+
+2️⃣ En floración (R5): da vuelta la hoja. Si tiene puntitos color canela que te manchan el dedo, es roya negra.
+
+Y un dato para la próxima siembra: en la Red Nacional de Girasol, el híbrido explicó el 12% de la variación del rinde y el fungicida, el 4%. La sanidad se empieza a elegir con la bolsa.
+
+¿Viste una mancha? Mandanos la foto y la miramos: wa.me/5492314530691
+
+Fuentes: INTA Marcos Juárez (dic. 2026) y marbetes oficiales Nidera 26/27. Si hay que aplicar, siempre con receta de tu ingeniero agrónomo.`,
+    hashtags: `${H} #Girasol #SanidadVegetal`,
+    horario: "19–21 h", pauta: "Sí, es la única de la tanda: Mensajes de WhatsApp, 7 días. Brief: meta-ads/briefs/2027-W01-girasol-turno.md",
+    notas: ["Tener definido quién contesta las fotos por WhatsApp mientras corre la pauta."],
+    completar: ["Que el técnico lea los slides 2, 3 y 5 antes de publicar."] },
+
+  { id: "t08", mes: "ene", semana: "2027-W01", fecha: "jue 07/01", eje: "numeros", objeto: "naipes", formato: "Carrusel 4",
+    titulo: "Trigo: ¿quiero o no quiero?", estado: "lista", placa: "2027-01-verano-22-trigo-truco", slides: 4,
+    copy: `¿Vender el trigo o esperar? Antes de cantar, hacé esta cuenta 🃏
+
+Lo que vale hoy + la tasa de los meses que vas a esperar + lo que cuesta guardarlo. Ese es el precio que tenés que ver para salir empatado.
+
+Un ejemplo con base 100: 2 por mes durante 4 meses son 8, más 3 de bolsa y movimiento. Para empatar necesitás 111.
+
+¿Creés que llega? Quiero. ¿No te parece? No quiero. Y también se puede partir la mano: vendés lo que hace falta para pagar y guardás el resto con un precio anotado de antemano.
+
+Mandanos tus números y hacemos la cuenta juntos: wa.me/5492314530691`,
+    hashtags: `${H} #Trigo #Silobolsa`,
+    horario: "12–14 h", pauta: "No. Si anda bien orgánico, pautar en la segunda quincena.",
+    notas: ["Los números son de ejemplo, no hay precio ni tasa real publicados.", "En historias: encuesta 'Quiero / No quiero'."] },
+
+  { id: "rl1", mes: "dic", semana: "2026-W53", fecha: "mar 29/12", eje: "lote", objeto: "reel", formato: "Reel 25 s",
+    titulo: "Reel: así está el lote hoy", estado: "idea",
+    copy: `Guion completo y caption en reels/2026-W53-reel-asi-esta-el-lote.md. Se graba en 10 minutos con el celular, en cualquier maíz de un cliente. Es la pieza que más falta hace: una cara, una voz y un lote de la zona.`,
+    completar: ["Quién sale a cámara y en qué lote (con permiso del dueño)."] },
+
+  { id: "rl2", mes: "ene", semana: "2027-W02", fecha: "mié 13/01", eje: "mirar", objeto: "reel", formato: "Reel 30 s",
+    titulo: "Reel: abrí la chala y contá", estado: "idea",
+    copy: `Guion completo y caption en reels/2027-W02-reel-abri-la-chala.md. Continúa el carrusel del 22/12: a dos semanas de la barba, contar hileras y granos en la mano.`,
+    completar: ["Quién sale a cámara y en qué lote (con permiso del dueño)."] },
+
   /* ─────────────── ENERO ─────────────── */
-  { id: "v10", mes: "ene", semana: "2027-W01", fecha: "lun 04/01", eje: "lote", objeto: "cuaderno", formato: "Placa",
+  { id: "v10", mes: "ene", semana: "2027-W02", fecha: "lun 11/01", eje: "lote", objeto: "cuaderno", formato: "Placa",
     titulo: "Diario de lote · Ep. 0: arranca la serie", estado: "lista", placa: "2026-12-verano-11-diario-de-lote-tapa",
     copy: `Abrimos un cuaderno nuevo 📓
 
@@ -181,12 +322,7 @@ Activá las notificaciones para no perderte los capítulos.`,
     horario: "8–10 h", pauta: "Sí: Alcance/Interacción, 5 días. Es la serie estrella: queremos seguidores.",
     completar: ["Elegir 1 o 2 lotes de clientes que acepten aparecer (maíz y/o girasol) y quién saca las fotos.", "Definir punto fijo de foto en cada lote (siempre el mismo encuadre)."] },
 
-  { id: "v11", mes: "ene", semana: "2027-W01", fecha: "jue 07/01", eje: "gente", objeto: "mapa", formato: "Placa",
-    titulo: "Mapa de lluvias de diciembre", estado: "idea",
-    copy: `Mapa dibujado de la zona con los milímetros de diciembre que mandaron los productores. Agradecer a quienes participaron y pedir los de enero.`,
-    completar: ["Datos reales de pluviómetros (convocatoria del 28/12)."] },
-
-  { id: "v12", mes: "ene", semana: "2027-W02", fecha: "mar 12/01", eje: "mirar", objeto: "chapa", formato: "Placa",
+  { id: "v12", mes: "ene", semana: "2027-W02", fecha: "comodín", eje: "mirar", objeto: "chapa", formato: "Placa",
     titulo: "Calor en floración: el maíz no se queja, pero sufre", estado: "lista", placa: "2026-12-verano-12-cartel-calor",
     copy: `Con calor en floración el maíz no se queja. Pero sufre 🌡️🌽
 
@@ -195,24 +331,19 @@ Si un golpe de calor cae justo cuando el maíz está floreciendo, cuesta la poli
 Qué hacer: unas dos semanas después de la floración, abrí algunas espigas en distintas partes del lote y fijate cuántos granos quedaron. Si tenés dudas, te acompañamos: wa.me/5492314530691`,
     hashtags: `${H} #Maiz #GolpeDeCalor`,
     horario: "8–10 h", pauta: "Opcional: si hay pronóstico de ola de calor, pautar 3 días ese momento.",
-    notas: ["Ideal publicarla cuando el pronóstico anuncie calor extremo: se vuelve noticia."] },
+    notas: ["Comodín: publicarla solo si el pronóstico anuncia ola de calor, y ese día corre a lo que estaba previsto. El SMN espera un verano más fresco que lo normal en el oeste bonaerense, así que puede no usarse."] },
 
-  { id: "v13", mes: "ene", semana: "2027-W02", fecha: "jue 14/01", eje: "lote", objeto: "foto", formato: "Carrusel 3",
+  { id: "v13", mes: "ene", semana: "2027-W03", fecha: "jue 21/01", eje: "lote", objeto: "foto", formato: "Carrusel 3",
     titulo: "Diario de lote · Ep. 1: cómo nació", estado: "idea",
     copy: `Foto real del lote desde el punto fijo + anotaciones a mano encima (estadío, plantas/ha contadas, mm acumulados, una observación). 2.º slide: detalle de una planta. 3.º slide: la libreta del día.`,
     completar: ["Fotos reales del lote elegido.", "Datos del recuento (plantas/10 m), estadío, lluvia acumulada."] },
-
-  { id: "v14", mes: "ene", semana: "2027-W03", fecha: "mar 19/01", eje: "mirar", objeto: "libreta", formato: "Placa",
-    titulo: "Girasol en floración: qué mirar", estado: "idea",
-    copy: `Libreta: checklist de floración del girasol (sanidad de capítulo, plagas, estado hídrico, polinizadores). Nota en rojo sobre lo más importante.`,
-    completar: ["Validar el checklist con el técnico."] },
 
   { id: "v15", mes: "ene", semana: "2027-W03", fecha: "vie 22/01", eje: "numeros", objeto: "ticket", formato: "Carrusel 3",
     titulo: "¿Pesos o dólares? Dos tickets, una decisión", estado: "idea",
     copy: `Dos tickets lado a lado: financiarse en pesos vs. en dólares. El resultado queda en "???" y lleva a la herramienta pesos vs. dólares de la suite financiera.`,
     notas: ["No poner tasas ni condiciones reales: solo la pregunta y la herramienta."] },
 
-  { id: "v16", mes: "ene", semana: "2027-W04", fecha: "lun 25/01", eje: "lote", objeto: "foto", formato: "Carrusel 3",
+  { id: "v16", mes: "feb", semana: "2027-W05", fecha: "lun 01/02", eje: "lote", objeto: "foto", formato: "Carrusel 3",
     titulo: "Diario de lote · Ep. 2", estado: "idea",
     copy: `Mismo punto fijo, 10 días después. Comparar con la foto anterior (antes/después).`,
     completar: ["Fotos y datos del lote."] },
@@ -222,10 +353,22 @@ Qué hacer: unas dos semanas después de la floración, abrí algunas espigas en
     copy: `Grabado con el celular, sin edición pesada: la camioneta, la tranquera, la pala, contar plantas, el mate. Subtítulos siempre. Cierra con "¿Pasamos por tu lote?".`,
     completar: ["Grabar clips reales en una recorrida."] },
 
+  { id: "v08", mes: "ene", semana: "2027-W04", fecha: "vie 29/01", eje: "gente", objeto: "lamina", formato: "Placa + historia",
+    titulo: "¿Cuánto llovió en tu campo? (convocatoria)", estado: "lista", placa: "2026-12-verano-07-pluviometro",
+    copy: `¿Cuánto llovió en tu campo este mes? 🌧️
+
+Arrancamos algo nuevo: mandanos la foto de tu pluviómetro (de frente, que se lean los milímetros) y la localidad. Juntamos los datos de Henderson, Daireaux, Bolívar y alrededores, y todos los meses publicamos el mapa de lluvias de la zona.
+
+Hecho por los productores, para los productores.
+📲 wa.me/5492314530691`,
+    hashtags: `${H} #Lluvias #Pluviometro`,
+    horario: "8–10 h", pauta: "Sí: Mensajes de WhatsApp, 5 días, radio 60 km. Es la base de una serie mensual.",
+    notas: ["Se movió del 28/12: junta los datos de enero para el resultado del Prode y el primer mapa (02/02).", "Armar una planilla simple (fecha, localidad, campo, mm) para registrar lo que llega.", "No publicar el nombre de nadie sin permiso: en el mapa van solo la localidad y los mm."] },
+
   /* ─────────────── FEBRERO ─────────────── */
-  { id: "v18", mes: "feb", semana: "2027-W05", fecha: "mar 02/02", eje: "gente", objeto: "mapa", formato: "Placa",
-    titulo: "Mapa de lluvias de enero", estado: "idea",
-    copy: `Segunda entrega del mapa mensual. Comparar con diciembre.`, completar: ["Datos de pluviómetros de enero."] },
+  { id: "v18", mes: "feb", semana: "2027-W05", fecha: "mar 02/02", eje: "gente", objeto: "mapa", formato: "Carrusel 2",
+    titulo: "Resultado del Prode + mapa de lluvias de enero", estado: "idea",
+    copy: `Primero el ganador del Prode (nombre y boleta, con su permiso), después el mapa dibujado de la zona con los milímetros que mandaron los productores.`, completar: ["Milímetros de enero del pluviómetro oficial y los que manden los productores."] },
 
   { id: "v19", mes: "feb", semana: "2027-W05", fecha: "jue 04/02", eje: "numeros", objeto: "libreta", formato: "Carrusel 5",
     titulo: "Estimá tu rinde con una libreta y una birome", estado: "idea",
@@ -341,12 +484,7 @@ Desde V6 (seis hojas desplegadas) el maíz entra en crecimiento activo y acelera
     horario: "8–10 h", pauta: "Sí: Mensajes de WhatsApp, 5 días. Es el tema técnico del momento.",
     completar: ["Confirmar si ofrecemos el muestreo de nitratos en V6 (o con qué laboratorio)."] },
 
-  { id: "r03", mes: "dic", semana: "2026-W52", fecha: "mié 23/12", eje: "mirar", objeto: "mapa", formato: "Placa",
-    titulo: "Chicharrita: qué dice el último monitoreo", estado: "idea",
-    copy: `Mapa dibujado de la región Centro-Sur con lo que informa la Red Nacional de Monitoreo (Maizar / Gobierno) para la zona, y el mensaje: aunque las capturas vengan bajas, el maíz tardío se sigue monitoreando. Link al informe oficial.`,
-    completar: ["Datos del informe vigente de la Red Nacional de Monitoreo para la zona Centro-Sur."] },
-
-  { id: "r04", mes: "ene", semana: "2027-W01", fecha: "vie 08/01", eje: "gente", objeto: "carta", formato: "Carrusel 3",
+  { id: "r04", mes: "ene", semana: "2027-W02", fecha: "vie 15/01", eje: "gente", objeto: "carta", formato: "Carrusel 3",
     titulo: "Lo que no se ve: un verano con El Niño", estado: "idea",
     copy: `En la línea de las campañas que humanizan al productor: una nota manuscrita del equipo sobre lo que pesa en un verano con El Niño (mirar el cielo, el pronóstico que cambia, la cabeza en el lote). Cierra con "No estás solo en esto: escribinos". Sin dramatizar ni hablar de productos.`,
     notas: ["Inspirado en el enfoque de Syngenta 'Las otras plagas' (tema, no formato ni marca)."] },

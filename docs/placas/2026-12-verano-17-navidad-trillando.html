@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 17 · Navidad: a los que hoy están trillando</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<link rel="stylesheet" href="../assets/dos-tintas.css">
+<style>
+  .slide{--papel:#0B2149;--tinta:#FFF6DC}
+</style></head><body>
+<div class="slide" data-historia="abajo">
+  <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350">
+    <defs>
+      <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1C40"/><stop offset=".62" stop-color="#173a72"/><stop offset=".8" stop-color="#2a5590"/></linearGradient>
+      <linearGradient id="haz" x1="1" y1="0" x2="0" y2=".6"><stop offset="0" stop-color="#FFE48A" stop-opacity=".95"/><stop offset="1" stop-color="#FFE48A" stop-opacity="0"/></linearGradient>
+      <linearGradient id="campo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98F2B"/><stop offset="1" stop-color="#7a5417"/></linearGradient>
+      <linearGradient id="pie" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1830" stop-opacity="0"/><stop offset=".6" stop-color="#0A1830" stop-opacity=".82"/><stop offset="1" stop-color="#0A1830" stop-opacity=".95"/></linearGradient>
+    </defs>
+    <rect width="1080" height="1350" fill="url(#cielo)"/>
+    <g id="estrellas"></g>
+    <!-- estrella de Belen -->
+    <g transform="translate(830 205)" fill="#FFD21F"><path d="M0-130L15-20L60-60L20-15L112 0L20 15L60 60L15 20L0 215L-15 20L-60 60L-20 15L-112 0L-20-15L-60-60L-15-20Z"/></g>
+    <!-- monte -->
+    <path d="M0 985C60 960 90 968 130 950C170 935 210 958 250 962C300 950 340 972 400 975H1080V1020H0Z" fill="#0A1830"/>
+    <!-- trigo -->
+    <rect y="1010" width="1080" height="340" fill="url(#campo)"/>
+    <g id="espigas"></g>
+    <!-- luz -->
+    <path d="M462 776L0 930V1180L250 1120Z" fill="url(#haz)"/>
+    <!-- cosechadora -->
+    <g>
+      <!-- tubo de descarga -->
+      <path d="M640 742L1010 700" stroke="#8e1d10" stroke-width="30" stroke-linecap="round"/>
+      <path d="M1010 700V736" stroke="#8e1d10" stroke-width="30"/>
+      <!-- tolva -->
+      <path d="M612 770L588 716H892L868 770Z" fill="#b52a18"/>
+      <!-- cuerpo -->
+      <path d="M585 770H960C985 770 1000 785 1000 810V985C1000 1000 990 1010 975 1010H560V870Z" fill="#D2331F"/>
+      <path d="M600 960H1000V985C1000 1000 990 1010 975 1010H560V960Z" fill="#8e1d10"/>
+      <rect x="720" y="815" width="225" height="96" rx="8" fill="#b52a18"/>
+      <g stroke="#8e1d10" stroke-width="9"><path d="M745 838H920M745 863H920M745 888H920"/></g>
+      <!-- cabina -->
+      <path d="M470 780H588V950H500C482 950 470 938 470 920Z" fill="#0A1830"/>
+      <path d="M484 796H574V900H498C490 900 484 894 484 886Z" fill="#FFE48A"/>
+      <!-- chofer -->
+      <path d="M546 900C546 868 536 858 524 858C510 858 502 870 500 900Z" fill="#0A1830"/><circle cx="524" cy="838" r="17" fill="#0A1830"/><path d="M500 834H548L542 822C536 814 514 814 508 824Z" fill="#0A1830"/>
+      <rect x="455" y="766" width="146" height="20" rx="6" fill="#D2331F"/>
+      <circle cx="468" cy="776" r="13" fill="#FFF6DC"/>
+      <!-- embocador y plataforma -->
+      <path d="M560 930L420 1030V1078L580 1010Z" fill="#8e1d10"/>
+      <path d="M300 1000H430V1094H270Z" fill="#b52a18"/>
+      <g fill="none" stroke="#FFF6DC" stroke-width="9"><circle cx="275" cy="1008" r="64"/><path d="M275 944V1072M211 1008H339M230 963L320 1053M320 963L230 1053"/></g>
+      <path d="M252 1098H430" stroke="#FFF6DC" stroke-width="12"/>
+      <!-- ruedas -->
+      <circle cx="652" cy="1032" r="96" fill="#0A1830"/><circle cx="652" cy="1032" r="46" fill="#FFD21F"/><circle cx="652" cy="1032" r="16" fill="#0A1830"/>
+      <circle cx="920" cy="1062" r="62" fill="#0A1830"/><circle cx="920" cy="1062" r="28" fill="#FFD21F"/>
+    </g>
+    <rect y="1130" width="1080" height="220" fill="url(#pie)"/>
+  </svg>
+  <div class="cont" style="top:78px">
+    <h1 class="h" style="font-size:210px;line-height:1.08">Feliz<br>Navidad</h1>
+    <div class="mano" style="font-size:88px;margin-top:20px;line-height:.95;transform:rotate(-2deg);width:800px;color:#FFD21F">también a los que<br>hoy están trillando</div>
+  </div>
+  <div class="pie"><img src="../assets/logo-hs-blanco.png" alt="Henderseeds"><div class="wa" style="font-weight:600">Henderson · Daireaux · Bolívar</div></div>
+</div>
+<script>
+{
+let r=11;const rnd=()=>{r=(r*16807)%2147483647;return r/2147483647};
+let h='';for(let i=0;i<70;i++)h+=`<circle cx="${rnd()*1080}" cy="${rnd()*880}" r="${1.5+rnd()*3}" fill="#FFF6DC" opacity="${.35+rnd()*.6}"/>`;
+document.getElementById('estrellas').innerHTML=h;
+let e='';for(let i=0;i<260;i++){const y=1015+Math.pow(rnd(),.8)*330,x=rnd()*1080,k=(y-1000)/330;const hh=16+k*34;
+  e+=`<path d="M${x} ${y+hh}V${y}" stroke="${rnd()<.5?'#E9B44C':'#5b3d0e'}" stroke-width="${2+k*5}" stroke-linecap="round" opacity=".75"/>`}
+document.getElementById('espigas').innerHTML=e;
+}
+</script></body></html>

@@ -52,6 +52,7 @@ calendario.md              ← grilla semanal: qué sale, cuándo, estado
     generar-contenido.md   ← SKILL MAESTRA: flujo paso a paso para generar contenido
 brand/
   identidad.md             ← paleta, tipografías, logo, formatos de pieza
+  linea-dos-tintas.md      ← línea visual vigente del feed (desde 22/12/2026)
   tono-voz.md              ← voz de marca, ejemplos, checklist de calidad
   referencias/             ← logos, carrusel HTML de referencia, capturas
 contexto/
@@ -114,4 +115,9 @@ meta-ads/
   nueva "toque humano" (`brand/linea-verano-toque-humano.md`), 12 piezas listas y plan
   dic→may en `docs/verano/` (datos en `docs/verano/datos.js`). Para contenido de verano,
   seguir esa línea y no la estética navy agro-tech de la precampaña.
+- ✅ 22/12/2026: línea visual **"Dos tintas"** (`brand/linea-dos-tintas.md`) para el feed: titular grande,
+  papel de color, legible en el celular. 8 piezas listas del 22/12 al 7/1 (`t01`–`t08` en `docs/verano/datos.js`),
+  2 guiones de reel y 1 brief. Las piezas nuevas de verano siguen esta línea.
+- ⚠️ De agosto a noviembre 2026 no hay registro de publicaciones. Al publicar, marcar `estado: "publicada"`
+  en `datos.js` y cargar los 3 números en `metricas.md`.
 - ⏳ Datos pendientes de carga: ver los `[COMPLETAR]` en `contexto/` y `brand/`.

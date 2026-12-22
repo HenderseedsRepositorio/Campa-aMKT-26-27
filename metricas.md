@@ -45,6 +45,25 @@ mencionen redes/posteo (o que lleguen por el link wa.me sin contacto previo).
 Guard. = guardados · Comp. = compartidos · DMs = conversaciones nuevas por DM
 atribuibles al post · WA = ídem por WhatsApp.
 
+### Diciembre 2026 y enero 2027 — con tres números alcanza
+
+> La planilla completa nunca se cargó. Desde acá, solo tres datos por post, a las 72 h:
+> **compartidos**, **guardados** y **conversaciones de WhatsApp**. Dos minutos por semana.
+
+| Fecha | Post | Compartidos | Guardados | WhatsApp | Qué aprendimos |
+|---|---|---|---|---|---|
+| 22/12 | Maíz: 30 días | | | | |
+| 23/12 | Chicharrita 96 | | | | |
+| 24/12 | Navidad trillando | | | | |
+| 28/12 | Remate de mentiras | | | | |
+| 30/12 | Retenciones | | | | |
+| 31/12 | Almanaque 2027 | | | | |
+| 04/01 | Prode de la lluvia | | | | |
+| 05/01 | Girasol pidió turno 📣 | | | | |
+| 07/01 | Trigo: quiero / no quiero | | | | |
+
+**El viernes 8/1 se decide:** el tema con más compartidos se repite en enero con otra pieza, y el que menos tuvo se saca.
+
 ### Junio 2026
 
 | Post | Pilar | Fecha pub. | Formato | Alcance | Inter. | Guard. | Comp. | DMs | WA | Notas |

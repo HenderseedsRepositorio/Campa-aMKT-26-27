@@ -1,5 +1,7 @@
 # Línea "toque humano" — verano 26/27 (dic 2026 → may 2027)
 
+> Desde el 22/12/2026, para piezas nuevas de feed ver también `linea-dos-tintas.md` (tamaños de letra, color y logo).
+
 > Propuesta en prueba (diciembre 2026). Corrige un problema concreto: las placas
 > de precampaña se parecían todas entre sí y "sonaban a IA": siempre fondo navy,
 > grilla, glow, titular + dato + CTA en el mismo lugar.

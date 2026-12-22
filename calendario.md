@@ -61,9 +61,10 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 
 > Plan completo, piezas listas, copys y descargas en la página
 > **[Verano 26/27](docs/verano/index.html)** (`docs/verano/`, publicada en GitHub Pages).
-> Temas de la industria por mes: `contexto/radar-marcas-verano-26-27.md` (relevamiento 05/12/2026).
+> Temas de la industria por mes: `contexto/radar-marcas-verano-26-27.md` (actualizado el 21/12/2026).
 > La fuente de verdad del plan es `docs/verano/datos.js`: al publicar una pieza, cambiar
-> su `estado` a `"publicada"`. Línea visual: `brand/linea-verano-toque-humano.md`.
+> su `estado` a `"publicada"`. Línea visual: `brand/linea-verano-toque-humano.md`
+> y, desde el 22/12, `brand/linea-dos-tintas.md`.
 
 | Semana | Lunes | Pieza | Estilo | Estado |
 |--------|-------|-------|--------|--------|
@@ -75,13 +76,22 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 | 2026-W51 | 14/12 | Álbum del verano: 4 plagas (carrusel 6) | Figuritas | ✅ lista |
 | 2026-W51 | 14/12 | Un lote, tres lotes (ambientes) | Croquis | ✅ lista |
 | 2026-W51 | 14/12 | Post-it: antes del 31 | Post-it | ✅ lista |
-| 2026-W52 | 21/12 | Pizarrón: cierre 2026 y felices fiestas | Pizarrón | ✅ lista |
-| 2026-W53 | 28/12 | ¿Cuánto llovió en tu campo? (convocatoria) | Lámina | ✅ lista |
-| 2026-W53 | 28/12 | Almanaque 2027 | Almanaque | ✅ lista |
-| 2027-W01 | 04/01 | Diario de lote · Ep. 0 | Tapa de cuaderno | ✅ lista `[COMPLETAR: lote y fotógrafo]` |
-| 2027-W02 | 11/01 | Calor en floración | Cartel de chapa | ✅ lista |
+| 2026-W52 | mar 22/12 | El maíz se juega los granos en 30 días (carrusel 4) | Afiche de cultivo | ✅ lista |
+| 2026-W52 | mié 23/12 | Chicharrita: 96 de cada 100, sin capturas | Trampa amarilla | ✅ lista |
+| 2026-W52 | jue 24/12 | Feliz Navidad, también a los que están trillando · en historias, el pizarrón de cierre | Tarjeta | ✅ lista |
+| 2026-W53 | lun 28/12 | Remate de mentiras de campo (Día de los Inocentes) | Afiche de remate | ✅ lista |
+| 2026-W53 | mar 29/12 | [Reel: así está el lote hoy](reels/2026-W53-reel-asi-esta-el-lote.md) | Reel de celular | 💡 guion listo, falta filmar |
+| 2026-W53 | mié 30/12 | El 1° de enero bajan las retenciones (carrusel 4) | Cartel de ruta | ✅ lista |
+| 2026-W53 | jue 31/12 | Almanaque 2027 | Almanaque | ✅ lista |
+| 2027-W01 | lun 04/01 | Prode de la lluvia | Boleta de Prode | ✅ lista `[COMPLETAR: pluviómetro oficial]` |
+| 2027-W01 | mar 05/01 | El girasol pidió turno (carrusel 5) · 📣 [brief](meta-ads/briefs/2027-W01-girasol-turno.md) | Recetario | ✅ lista `[COMPLETAR: lectura del técnico]` |
+| 2027-W01 | jue 07/01 | Trigo: ¿quiero o no quiero? (carrusel 4) | Naipes | ✅ lista |
+| 2027-W02 | lun 11/01 | Diario de lote · Ep. 0 | Tapa de cuaderno | ✅ lista `[COMPLETAR: lote y fotógrafo]` |
+| 2027-W02 | mié 13/01 | [Reel: abrí la chala y contá](reels/2027-W02-reel-abri-la-chala.md) | Reel de celular | 💡 guion listo, falta filmar |
+| comodín | con ola de calor | Calor en floración | Cartel de chapa | ✅ lista |
+| 2027-W04 | vie 29/01 | ¿Cuánto llovió en tu campo? (convocatoria) | Lámina | ✅ lista |
 | 2027-W19 | 10/05 | Sobre cerrado: precampaña 27/28 | Sobre | ✅ lista |
-| ene → may | — | 28 ideas en banco (incluye 5 del radar de marcas: chicharrita, El Niño, girasol en floración, jornada a campo, brechas) (Diario de lote, mapa de lluvias, carnaval, cheques, Expoagro, cosecha, anuario…) | varios | 💡 ver página |
+| ene → may | — | 25 ideas en banco (incluye las del radar de marcas: El Niño, girasol en floración, jornada a campo, brechas) (Diario de lote, mapa de lluvias, carnaval, cheques, Expoagro, cosecha, anuario…) | varios | 💡 ver página |
 
 ## Reglas de mantenimiento
 - Al generar un lote semanal: actualizar el estado (💡 → ✍️) y linkear el archivo del post.

@@ -248,7 +248,7 @@ footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
 
 <section class="idea" id="radar" style="background:rgba(13,45,94,.04)">
   <div class="wrap">
-    <div class="sec-h"><h2>Radar: qué comunican <em>las grandes</em></h2><p>Relevamiento del 05/12/2026 (Syngenta, Nidera, Corteva/Pioneer, Bayer, Advanta, Stine). Copiamos temas y momentos, nunca productos. Informe con fuentes en <code>contexto/radar-marcas-verano-26-27.md</code>.</p></div>
+    <div class="sec-h"><h2>Radar: qué comunican <em>las grandes</em></h2><p>Relevamiento del 05/12/2026, actualizado el 21/12 (Syngenta, Nidera, Corteva/Pioneer, Bayer, Advanta, Stine). Copiamos temas y momentos, nunca productos. Informe con fuentes en <code>contexto/radar-marcas-verano-26-27.md</code>.</p></div>
     <div class="tres" style="grid-template-columns:repeat(4,1fr)">
       <article><div class="n">Syngenta</div><h3>Humanizar</h3><p>"Las otras plagas": historias reales sobre la incertidumbre y el desgaste del productor. Cero producto.</p></article>
       <article><div class="n">Nidera · Bayer</div><h3>Acompañar todo el ciclo</h3><p>Nidera dejó de "ofrecer solo semillas" y acompaña todo el proceso con RED.IN. Es nuestra Temporada de lote.</p></article>
@@ -322,8 +322,10 @@ footer a.wa{color:#0a7a35;text-decoration:none;font-weight:600}
 <script src="datos.js"></script>
 <script>
 const $=s=>document.querySelector(s);
-const ICONOS={recorte:'📌',laminaescolar:'🏫',libreta:'📓',ticket:'🧾',editorial:'❝',pizarron:'🟩',album:'🃏',postit:'📌',lamina:'📐',croquis:'✏️',almanaque:'📅',sobre:'✉️',cuaderno:'📒',chapa:'🪧',foto:'📷',mapa:'🗺️',carton:'📦',cheque:'💵',monitor:'🖥️',carta:'✍️',revista:'📰',reel:'🎬'};
+const ICONOS={cultivo:'🌽',trampa:'🟨',tarjeta:'✨',remate:'🔨',ruta:'🛣️',prode:'🌧️',recetario:'🩺',naipes:'🃏',recorte:'📌',laminaescolar:'🏫',libreta:'📓',ticket:'🧾',editorial:'❝',pizarron:'🟩',album:'🃏',postit:'📌',lamina:'📐',croquis:'✏️',almanaque:'📅',sobre:'✉️',cuaderno:'📒',chapa:'🪧',foto:'📷',mapa:'🗺️',carton:'📦',cheque:'💵',monitor:'🖥️',carta:'✍️',revista:'📰',reel:'🎬'};
 const IMG='../placas/img/', SRC='../placas/';
+/* orden cronológico; lo que no tiene dd/mm (comodines) va al final de su semana */
+const orden=p=>{ const x=p.fecha.match(/(\d+)\/(\d+)/); return p.semana+(x?(+x[2]>6?'0':'1')+x[2]+x[1]:'9'); };
 const estadoTxt={lista:'Lista',idea:'Idea',publicada:'Publicada'};
 const filtro={mes:'',estado:'',eje:''};
 
@@ -367,7 +369,7 @@ function render(){
   const cont=$('#meses'); cont.innerHTML=''; let total=0;
   MESES.forEach(m=>{
     if(filtro.mes&&filtro.mes!==m.id) return;
-    const posts=POSTS.filter(p=>p.mes===m.id&&(!filtro.estado||p.estado===filtro.estado)&&(!filtro.eje||p.eje===filtro.eje));
+    const posts=POSTS.filter(p=>p.mes===m.id&&(!filtro.estado||p.estado===filtro.estado)&&(!filtro.eje||p.eje===filtro.eje)).sort((a,b)=>orden(a).localeCompare(orden(b)));
     if(!posts.length) return; total+=posts.length;
     const sec=document.createElement('section'); sec.className='mes'; sec.id='mes-'+m.id;
     sec.innerHTML=`<div class="mes-h"><h2>${m.nombre}<small>${m.anio}</small></h2>
@@ -376,7 +378,7 @@ function render(){
     semanas.forEach(s=>{
       const ps=posts.filter(p=>p.semana===s);
       const w=document.createElement('div'); w.className='semana';
-      w.innerHTML=`<div class="lbl"><b>${s.split('-')[1]}</b><span class="mono">${ps[0].fecha.split(' ')[1]} ·${s.slice(0,4)}</span></div><div class="cards"></div>`;
+      w.innerHTML=`<div class="lbl"><b>${s.split('-')[1]}</b><span class="mono">${ps[0].fecha.split(' ')[1]||''} ·${s.slice(0,4)}</span></div><div class="cards"></div>`;
       ps.forEach(p=>w.querySelector('.cards').appendChild(card(p)));
       sec.appendChild(w);
     });

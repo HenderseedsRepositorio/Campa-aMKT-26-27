@@ -7,6 +7,28 @@
 > prensa, notas patrocinadas y comunicados. Usar esto para **temas y enfoques**, nunca para
 > promocionar productos de otras marcas.
 
+## 0. Actualización del 21/12/2026
+
+> Misma limitación: Instagram no se puede abrir desde acá. Son datos de prensa y de búsquedas web.
+
+**Qué están haciendo las marcas ahora**
+- **Syngenta** sigue con "Las otras plagas" (historias de productores, sin producto) y llevó a 40 productores de NK de viaje: contenido con caras.
+- **Bayer / DEKALB** habla de prescripción de densidad y nitrógeno por ambiente.
+- **Brevant** relanza girasol. **Nidera** insiste con el acompañamiento de RED.IN y suma 15 Centros de Entrenamiento a campo.
+- **AgroActiva** busca tiktokers del agro y **La Joya Agro** hace videos de un minuto: el video corto con una persona hablando es el formato que crece.
+
+**Qué premia Instagram en 2026:** compartidos por mensaje privado y tiempo de visualización. Interacción promedio: carrusel 0,50%, reel 0,48%, imagen sola 0,33% (Socialinsider, citado por Perroly). Por eso la tanda tiene más carruseles, y las placas solas se usan para humor, noticia y saludo.
+
+**Temas del momento, con dato y fuente**
+| Tema | Dato | Fuente |
+|---|---|---|
+| Retenciones | Maíz 8,5% → 8,25% (ene–mar), 8%, 7,75% y 7,5% (oct–dic). Girasol 4,5% → 4,25% (ene–jun) y 4% (jul–dic). Decreto 423/2026, sin acceso al anexo oficial | [DataPortuaria](https://dataportuaria.com/es/argentina/agro/el-gobierno-amplio-la-baja-gradual-de-retenciones-al-maiz-el-girasol-y-el-sorgo-desde-enero-de-2027) · [Infobae](https://www.infobae.com/economia/2026/05/22/el-gobierno-extendio-la-baja-de-retenciones-al-maiz-el-girasol-y-el-sorgo-cuando-empezara-a-regir-el-esquema/) · [Ruralnet](https://ruralnet.com.ar/cronograma-retenciones-agro-decreto-423-2026-cuanto-baja-cuando/) |
+| Chicharrita | Informe 56 (2–15/12): 96% de las localidades del Centro-Sur sin capturas | [Agroverdad](https://agroverdad.com.ar/2026/12/chicharrita-del-maiz-se-mantiene-un-escenario-sanitario-favorable-aunque-hay-senales-para-seguir-de-cerca) · [El Litoral](https://www.ellitoral.com/campolitoral/chicharrita-dalbulusmaidis-monitoreo-achaparramiento-misiones-corrientes-litoral-rednacionaldemonitoreo-maicesvoluntarios-noa-nea-centronorte-centrosur_0_sZP1lGPTBL.html) |
+| Girasol | Cancro del tallo: intervenir en R1. Roya negra: R5. Peso en el rinde: ambiente 33%, híbrido 12%, fungicida 4% | [Noticias de Campo / INTA](https://www.noticiasdecampo.com/2026/12/18/girasol-cuando-aplicar-fungicidas-enfermedades-inta-marcos-juarez/) · [Infocampo](https://www.infocampo.com.ar/con-el-nino-las-enfermedades-acechan-al-girasol-que-fungicidas-son-los-mas-eficaces/) |
+| Maíz | Período crítico: unos 15 días antes a 15–21 después de la floración | [INTA](https://repositorio.inta.gob.ar/xmlui/bitstream/handle/20.500.12123/11453/INTA_CRPatagoniaNorte_EEAAltoValle_Domini_S_Recomendaciones_basicas_para_la_implantacion_y_el_manejo_del_maiz_bajo_riego.pdf?sequence=1&isAllowed=y) |
+| Lluvias | SMN dic–feb: más lluvia y menos calor que lo normal en el oeste bonaerense. Excesos en oeste y sur bonaerense al 13/12 | [Infobae / SMN](https://www.infobae.com/america/ciencia-america/2026/12/01/pronostico-climatico-trimestral-del-smn-donde-llovera-mas-este-verano-y-que-pasara-con-las-altas-temperaturas/) · [Ruralnet / ORA](https://ruralnet.com.ar/reservas-agua-suelo-maiz-15-diciembre-2026/) |
+| Trigo | Precio en mínimo de casi diez meses (9/12). Trilla nacional 53,9% (20/12) | [La Nación](https://www.lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026/) · [Infobae](https://www.infobae.com/revista-chacra/2026/12/20/la-cosecha-de-trigo-gana-velocidad-y-comienza-la-trilla-de-girasol/) |
+
 ## 1. Las 4 tendencias de comunicación de las grandes
 
 | Tendencia | Quién | Qué hacen | Cómo lo tomamos nosotros |

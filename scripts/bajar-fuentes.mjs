@@ -31,6 +31,10 @@ const FAMILIAS = [
   { nombre: 'Fraunces', query: 'Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600' },
   { nombre: 'Courier Prime', query: 'Courier+Prime:wght@400;700' },
   { nombre: 'Permanent Marker', query: 'Permanent+Marker' },
+  // Linea "dos tintas" (ene 2027): afiche de remate, cartel de ruta, boleta.
+  { nombre: 'Anton', query: 'Anton' },
+  { nombre: 'Alfa Slab One', query: 'Alfa+Slab+One' },
+  { nombre: 'Overpass', query: 'Overpass:wght@500;700;900' },
 ];
 
 async function bajar(url, binario = false) {
