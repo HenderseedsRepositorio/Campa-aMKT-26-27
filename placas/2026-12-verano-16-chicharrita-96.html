@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Verano 26/27 · 16 · Chicharrita: 96 de cada 100</title>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<link rel="stylesheet" href="../assets/dos-tintas.css">
+<style>.slide{--papel:var(--amarillo)}</style></head><body>
+<div class="slide">
+  <div class="cont">
+    <h1 class="h" style="font-size:138px">96 de cada 100,<br>sin chicharrita</h1>
+    <svg id="trampa" class="abs" style="left:0;top:366px" width="590" height="590" viewBox="0 0 600 600"></svg>
+    <div class="abs" style="left:655px;top:360px;width:265px">
+      <svg viewBox="-4 0 168 350" width="172" style="display:block;transform:rotate(9deg);margin:0 0 0 34px"><g id="b">
+  <g stroke="#0D2D5E" stroke-width="7" stroke-linecap="round" fill="none"><path d="M42 118L8 92M34 150L2 156M40 190L6 226M118 118L152 92M126 150L158 156M120 190L154 226"/><path d="M62 40C54 24 44 14 32 8M98 40C106 24 116 14 128 8" stroke-width="5"/></g>
+  <path d="M80 34C112 34 128 60 128 92C132 190 112 290 80 344C48 290 28 190 32 92C32 60 48 34 80 34Z" fill="#FFFDF7" stroke="#0D2D5E" stroke-width="7"/>
+  <path d="M34 96C60 112 100 112 126 96M80 150V336M56 130C52 200 60 270 76 320M104 130C108 200 100 270 84 320" fill="none" stroke="#0D2D5E" stroke-width="5"/>
+  <circle cx="66" cy="66" r="9" fill="#0D2D5E"/><circle cx="94" cy="66" r="9" fill="#0D2D5E"/>
+  <ellipse cx="40" cy="70" rx="8" ry="15" fill="#D2331F"/><ellipse cx="120" cy="70" rx="8" ry="15" fill="#D2331F"/></g></svg>
+      <div class="mano" style="font-size:68px;color:var(--rojo);margin-top:34px;transform:rotate(-3deg)">tranquilos,<br>pero no<br>dormidos</div>
+    </div>
+    <p class="p abs" style="top:980px;left:0;right:0;font-size:37px;line-height:1.25">En el <b>Centro-Sur</b>, Buenos Aires incluida, el 96% de las localidades no tuvo capturas (2 al 15/12).</p>
+  </div>
+  <p class="fuente abs" style="left:400px;right:80px;bottom:72px;text-align:right;font-size:26px">Fuente: Red Nacional de Monitoreo<br>de Dalbulus maidis, informe 56</p>
+  <div class="pie"><img src="../assets/logo-hs-tinta.png" alt="Henderseeds"></div>
+</div>
+<script>
+{
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('trampa');
+const add=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);s.appendChild(e);return e};
+const con=[17,42,68,91];
+for(let i=0;i<100;i++){const x=(i%10)*60,y=Math.floor(i/10)*60,h=con.includes(i);
+  add('rect',{x:x+3,y:y+3,width:54,height:54,rx:4,fill:h?'#D2331F':'#FFFDF7'});
+  if(h){const g=add('g',{transform:`translate(${x+9} ${y+17}) scale(1)`});
+    g.innerHTML='<path d="M21-8C29-8 33-2 33 6C33 18 28 28 21 35C14 28 9 18 9 6C9-2 13-8 21-8Z" fill="#FFFDF7"/><path d="M8 4L2-2M8 14L1 15M34 4L40-2M34 14L41 15" stroke="#FFFDF7" stroke-width="3" stroke-linecap="round"/>';}
+}
+}
+</script></body></html>
