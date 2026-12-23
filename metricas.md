@@ -54,7 +54,8 @@ atribuibles al post · WA = ídem por WhatsApp.
 |---|---|---|---|---|---|
 | 22/12 | Maíz: 30 días | | | | |
 | 23/12 | Chicharrita 96 | | | | |
-| 24/12 | Navidad trillando | | | | |
+| 24/12 | Reel Papá Noel | | | | |
+| 24/12 | Navidad trillando (historia) | | | | |
 | 28/12 | Remate de mentiras | | | | |
 | 30/12 | Retenciones | | | | |
 | 31/12 | Almanaque 2027 | | | | |

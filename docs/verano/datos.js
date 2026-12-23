@@ -152,7 +152,7 @@ Gracias a cada productor que nos abrió la tranquera, que nos llamó un domingo 
 — El equipo de Henderseeds`,
     hashtags: `${H} #FelicesFiestas`,
     horario: "18 h, solo en historias", pauta: "No.",
-    notas: ["El feed del 24/12 lo ocupa la tarjeta de Navidad (t03). Esta va de historia y de estado de WhatsApp."],
+    notas: ["El feed del 24/12 lo ocupa el reel de Papá Noel (rl0). Esta va de historia y de estado de WhatsApp."],
     completar: ["Opcional: sumar al pizarrón un logro real del año (cantidad de lotes recorridos, productores nuevos, etc.)."] },
 
   { id: "v09", mes: "dic", semana: "2026-W53", fecha: "jue 31/12", eje: "gente", objeto: "almanaque", formato: "Placa",
@@ -202,6 +202,19 @@ Fuente: Red Nacional de Monitoreo de Dalbulus maidis, informe 56`,
     horario: "8–10 h", pauta: "No. Es noticia: vale por salir rápido.",
     notas: ["Repetirla cada vez que sale un informe nuevo: se cambia el número y los cuadraditos rojos. Sale cada 15 días aprox."] },
 
+  { id: "rl0", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "reel", formato: "Reel 19 s",
+    titulo: "Reel: Papá Noel llega a Henderson", estado: "lista",
+    copy: `¿Viste eso en el cielo de Henderson? 🎅
+
+Pasó por arriba de los que están trillando, por arriba de tu casa, y bajó en la plaza.
+
+Mandáselo al que este año no pudo venir. Y contanos: ¿encontraste tu casa?
+
+Feliz Navidad de parte de todo el equipo de Henderseeds.`,
+    hashtags: `#Henderseeds #Henderson #HipolitoYrigoyen #FelizNavidad`,
+    horario: "10–12 h", pauta: "No.",
+    notas: ["Video y portada en reels/2026-12-24-papa-noel-henderson/. Se sube con su propia música."] },
+
   { id: "t03", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "tarjeta", formato: "Placa + historia",
     titulo: "Feliz Navidad, también a los que están trillando", estado: "lista", placa: "2026-12-verano-17-navidad-trillando",
     copy: `Hay mesas que hoy van a arrancar tarde porque falta terminar un lote 🌾
@@ -213,7 +226,7 @@ Y gracias a cada productor de Henderson, Daireaux y Bolívar que este año nos a
 — El equipo de Henderseeds`,
     hashtags: `${H} #FelizNavidad`,
     horario: "10–12 h", pauta: "No.",
-    notas: ["Si ese día hay un cliente trillando y se deja sacar una foto, subila en historias después de esta."] },
+    notas: ["El feed del 24/12 lo ocupa el reel de Papá Noel: esta va en historias.", "Si ese día hay un cliente trillando y se deja sacar una foto, subila en historias después de esta."] },
 
   { id: "t04", mes: "dic", semana: "2026-W53", fecha: "lun 28/12", eje: "gente", objeto: "remate", formato: "Placa + historia",
     titulo: "Remate de mentiras de campo (Día de los Inocentes)", estado: "lista", placa: "2026-12-verano-18-remate-inocentes",

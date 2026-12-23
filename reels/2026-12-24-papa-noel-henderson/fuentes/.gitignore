@@ -1,0 +1,6 @@
+bundle.js
+data/models.*
+out/
+fin/
+*.wav
+node_modules/
