@@ -16,7 +16,10 @@ def escena():
     for y in np.arange(-20,28,4.3):P.append((-31+r.normal()*.4,y,r.uniform(9,13.5)));P.append((60+r.normal()*.4,y,r.uniform(9,13.5)))
     P=np.array(P);W=G.L2W(np.c_[P[:,:2],0*P[:,0]]);h=P[:,2];c=coll('alamos');PB.scatter('alamos',W,np.c_[0*h,0*h,r.random(len(h))*6.28],np.c_[h*1.15,h*1.15,h],np.full(len(h),6),bpy.data.collections['v_arbol'],c)
     with bpy.data.libraries.load(S+'galpon.blend') as (A,B):B.collections=['galpon']
-    g=bpy.data.collections['galpon'];sc.collection.children.link(g);root=bpy.data.objects.new('GALPON',None);sc.collection.objects.link(root);root.matrix_world=M4(G.RG,G.GO);T_=[]
+    g=bpy.data.collections['galpon']
+    for e in [o for o in g.objects if o.name.startswith('silo')]:   # el predio real no tiene silos a la derecha
+        for o in list(e.children_recursive)+[e]:bpy.data.objects.remove(o)
+    sc.collection.children.link(g);root=bpy.data.objects.new('GALPON',None);sc.collection.objects.link(root);root.matrix_world=M4(G.RG,G.GO);T_=[]
     for o in g.objects:
         if o.parent is None:o.parent=root
         if o.name.startswith('tela'):T_.append(o)
