@@ -17,6 +17,6 @@ if __name__=='__main__':
     print('inicios',{q:round(v/FPS,2) for q,v in ini.items()},'total',TOT,TOT/FPS)
     if len(sys.argv)>2:
         Image.fromarray(np.concatenate([cv2.resize(cuadro(int(float(t)*FPS)),(540,960),interpolation=cv2.INTER_AREA) for t in sys.argv[2].split(',')],1)).save(R+'b3d/v.jpg',quality=92);raise SystemExit
-    p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r {FPS} -i - -i {R}mus2.wav -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset slow -crf 17 -maxrate 20M -bufsize 30M -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 256k -ar 48000 -t {TOT/FPS} -movflags +faststart {sys.argv[1]}'.split(),stdin=subprocess.PIPE)
+    p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r {FPS} -i - -i {R}mus2.wav -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset slow -crf 19 -maxrate 13M -bufsize 20M -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 256k -ar 48000 -t {TOT/FPS} -movflags +faststart {sys.argv[1]}'.split(),stdin=subprocess.PIPE)
     for n in range(TOT):p.stdin.write(cuadro(n).tobytes())
     p.stdin.close();print('ffmpeg',p.wait())

@@ -55,16 +55,17 @@ def textos(o,t,C):
     a=lambda x,y:min(seg(t,x,x+.4),1-seg(t,y-.3,y))
     if t<b:franja(o,215,640,.26*a(0,b-1.0));renglon(o,t,w('¿VISTE ESO EN EL'),408,116,.02,b-1.0,dt=.05);renglon(o,t,w('CIELO DE HENDERSON?',('HENDERSON?',)),552,116,.20,b-.96,dt=.06)
     x,y=b+.45,c+.02
-    if x-.1<t<y:franja(o,205,610,.30*a(x,y));renglon(o,t,w('PASÓ POR ARRIBA DE'),388,104,x,y);renglon(o,t,w('LOS QUE ESTÁN TRILLANDO',('TRILLANDO',)),520,104,x+.22,y)
+    if x-.1<t<y:franja(o,205,610,.30*a(x,y));renglon(o,t,w('PASÓ POR ARRIBA DE'),388,98,x,y);renglon(o,t,w('LOS QUE ESTÁN TRILLANDO',('TRILLANDO',)),512,98,x+.22,y)
     x,y=c+.55,d-.35
     if x-.1<t<y:franja(o,230,560,.22*a(x,y));renglon(o,t,w('PASÓ POR EL GALPÓN',('GALPÓN',)),440,126,x,y,dt=.09)
     x,y=d+.55,e-1.3
     if x-.1<t<y:franja(o,205,640,.30*a(x,y));renglon(o,t,w('Y DESPACITO, POR'),402,116,x,y,dt=.10);renglon(o,t,w('ARRIBA DE TU CASA',('TU','CASA')),546,116,x+.38,y,dt=.10)
-    x,y=e+.55,e+3.75
+    x,y=e+.45,e+2.95
     if x-.1<t<y:franja(o,1150,1500,.22*a(x,y));renglon(o,t,w('HASTA QUE BAJÓ'),1290,112,x,y,dt=.08);renglon(o,t,w('EN LA PLAZA',('PLAZA',)),1428,112,x+.26,y,dt=.08)
     x=e+6.25
     if t>x-.1:
-        franja(o,170,860,.34*seg(t,x,x+.7));renglon(o,t,w('FELIZ NAVIDAD,'),382,112,x,99,dt=.12);renglon(o,t,w('HENDERSON',('HENDERSON',)),590,200,x+.32,99,ls=3,dur=.55,golpe=.10,alza=30);renglon(o,t,[('Mandáselo al que este año no pudo venir.',(255,255,255))],690,66,x+1.0,99,f='Caveat',ls=0,peso=700,alza=20,rot=1.0);l=eO(seg(t,x+1.35,x+1.95));franja(o,1330,1640,.42*l);logo(o,540,1470,320,l);P,wd,m,bs=palabra('Mapa: © OpenStreetMap · Overture · Copernicus · Meta/WRI','DMMono',23,(226,232,246),0);pega(o,P,540-wd/2-m,1580-bs,l*.92)
+        franja(o,170,860,.34*seg(t,x,x+.7));renglon(o,t,w('FELIZ NAVIDAD,'),382,112,x,99,dt=.12);renglon(o,t,w('HENDERSON',('HENDERSON',)),590,200,x+.32,99,ls=3,dur=.55,golpe=.10,alza=30);renglon(o,t,[('Mandáselo al que este año no pudo venir.',(255,255,255))],690,66,x+1.45,99,f='Caveat',ls=0,peso=700,alza=20,rot=1.0);l=eO(seg(t,x+1.75,x+2.3));franja(o,1440,1720,.30*l);logo(o,270,1530,320,l)
+        for k,tx in enumerate(('Mapa: © OpenStreetMap · Overture','Copernicus · Meta/WRI')):P,wd,m,bs=palabra(tx,'DMMono',23,(226,232,246),0);pega(o,P,110-m,1640+k*34-bs,l*.92)
     return o
 if __name__=='__main__':
     C=dict(b=4.10,c=7.10,d=12.52,e=20.18,fin=30.4);R=[]
