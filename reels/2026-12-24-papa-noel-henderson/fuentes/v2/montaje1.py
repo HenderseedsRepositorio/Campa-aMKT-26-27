@@ -1,6 +1,6 @@
 # compone los cuadros ya renderizados de una toma a 1080x1920: montaje1.py toma ini fin [paso]
 import sys,os,time
-T=sys.argv[1];M={'1b':('c1b','nub1',.35,.012,'s1b'),'2':('c2','nub2',.55,.010,'s2'),'3':('c3','nub3',.55,.010,'s3'),'4':('c4','nub4',.45,.010,'s4'),'5':('c5','nub5',.50,.010,'s5')}[T]
+T=sys.argv[1];M={'7':('c7','nub7',.45,.010,'s7'),'3a':('c3a','nub3a',.55,.010,'s3a'),'1b':('c1b','nub1',.35,.012,'s1b'),'2':('c2','nub2',.55,.010,'s2'),'3':('c3','nub3',.55,.010,'s3'),'4':('c4','nub4',.45,.010,'s4'),'5':('c5','nub5',.50,.010,'s5')}[T]
 s=open(M[0]+'.py').read();exec(compile(s[:s.index("if __name__")],M[0],'exec'));cv2.setNumThreads(2);os.makedirs(ROOT+'fin',exist_ok=True)
 for f in range(int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]) if len(sys.argv)>4 else 1):
     o=f'{ROOT}fin/{M[4]}_{f:04d}.png'

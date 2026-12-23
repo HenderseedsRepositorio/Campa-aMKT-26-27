@@ -1,8 +1,8 @@
-# musica y sonidos del reel v2 (30,4 s). Todo sintetizado: "Jingle Bells" (1857) y "Noche de Paz" (1818), dominio publico
+# musica y sonidos del reel v2 (39,6 s). Todo sintetizado: "Jingle Bells" (1857) y "Noche de Paz" (1818), dominio publico
 import re
-src=open('/tmp/claude-0/s/039252651263/scratchpad/audio.py').read();src=src[:src.index("B=(12.35-2.75)/7")].replace("D=19.0","D=30.45");exec(src)
+src=open('/tmp/claude-0/s/039252651263/scratchpad/audio.py').read();src=src[:src.index("B=(12.35-2.75)/7")].replace("D=19.0","D=39.58");exec(src)
 import sys
-C_=dict(b=4.10,c=7.10,d=12.52,e=20.18,A=22.38,stop=24.40,fin=30.4)
+C_=dict(b=4.82,c=31.57,d=7.82,e=22.49,A=24.69,stop=26.71,fin=39.54)   # c = galpon, ahora al final
 if len(sys.argv)>1:C_.update({k:float(v) for k,v in (q.split('=') for q in sys.argv[1].split(','))})
 t0=C_['b'];A=C_['A'];B=(A-t0)/16;q=B/4;print('compas',round(B,3),'negra/min',round(60/q))
 sm=lambda u,a,b:np.clip((u-a)/(b-a),0,1)
@@ -21,8 +21,8 @@ def grillo(d,f,g,p,ti,s):
 grillo(6.0,4350,.040,-.6,C_['c']-.2,1);grillo(6.0,4720,.030,.6,C_['c']+.1,2);grillo(C_['fin']-C_['e']+.05,4350,.036,-.6,C_['e'],3);grillo(C_['fin']-C_['e']+.05,4650,.028,.6,C_['e']+.2,4)
 # --- intro: celesta que pregunta, cuerdas, cascabeles que se acercan
 for m,g in((48,.9),(55,.7),(64,.6),(67,.55),(74,.35)):put(strg(m,t0-.25,.7,.55,1800),0,.32*g,(m-60)/40,.5)
-for i,(d,m) in enumerate(((.10,79),(.50,84),(.90,88),(1.30,91),(2.05,88),(2.45,86),(2.85,84),(3.25,86))):put(cel(m,2.3),d,.21,.3-.09*i,.65);put(cel(m+12,1.6,.4),d,.05,-.3+.09*i,.65)
-for i in range(14):put(jing(),.2+i*.286,.10+.022*i,(-1)**i*.35,.25)
+for i,(d,m) in enumerate(((.10,79),(.50,84),(.90,88),(1.30,91),(2.05,88),(2.45,86),(2.85,84),(3.25,86),(3.65,88),(4.05,91))):put(cel(m,2.3),d,.21,.3-.09*i,.65);put(cel(m+12,1.6,.4),d,.05,-.3+.09*i,.65)
+for i in range(16):put(jing(),.2+i*.286,.10+.022*i,(-1)**i*.35,.25)
 # --- Jingle Bells, estribillo entero: 16 compases hasta el aterrizaje
 E,F,G,C5,Dd,C,A5=76,77,79,84,74,72,81
 m1=[[(0,E,1),(1,E,1),(2,E,2)],[(0,E,1),(1,E,1),(2,E,2)],[(0,E,1),(1,G,1),(2,C,1.5),(3.5,Dd,.5)],[(0,E,4)],[(0,F,1),(1,F,1),(2,F,1.5),(3.5,F,.5)],[(0,F,1),(1,E,1),(2,E,1.5),(3.5,E,.5)]]
@@ -52,7 +52,7 @@ for m in(60,67,72):put(horn(m-12,1.5),A,.10,-.25,.5)
 for i,m in enumerate((72,76,79,84,88,91,96)):put(cel(m,3),A+i*.035,.26,-.5+i*.16,.6)
 for i in range(16):put(jing(),A+i*.085,.44*np.exp(-i*.16),(-1)**i*.5,.3)
 # --- Noche de Paz en caja de musica, hasta el final
-b3=1.30;s0=C_['stop']+.05;u=b3/3
+b3=2.70;s0=C_['stop']+.05;u=b3/3
 for t_,m in((0,79),(1.5,81),(2,79),(3,76),(6,79),(7.5,81),(8,79),(9,76)):put(cel(m,3),s0+t_*u,.42,.1,.6);put(cel(m+12,2.2,.5),s0+t_*u,.11,-.2,.6)
 for k in range(4):
     tb=s0+k*b3
@@ -64,5 +64,5 @@ for i,m in enumerate((84,88,91,96)):put(cel(m,2.4),s0+4*b3-.05+i*.11,.19-.02*i,-
 n=int(2.8*SR);ir=rg.standard_normal((2,n))*np.exp(-np.arange(n)/SR*2.2);ir=np.concatenate([np.zeros((2,int(.018*SR))),ir],1);ir=sosfilt(butter(1,[240,6500],'band',fs=SR,output='sos'),ir);ir/=np.sqrt((ir**2).sum(1,keepdims=True))
 o=np.stack([L+.55*fftconvolve(rev,ir[0])[:len(L)],Rr+.55*fftconvolve(rev,ir[1])[:len(L)]],1)[:N];o=sosfilt(butter(2,32,'high',fs=SR,output='sos'),o,axis=0)
 o/=np.percentile(np.abs(o),99.97)/1.15;o=np.tanh(o)*.92;fo=int(.8*SR);o[-fo:]*=np.linspace(1,0,fo)[:,None]**1.3
-wavfile.write('mus2_raw.wav',SR,(o*32000).astype('int16'));ed=[0]+[C_[k] for k in('b','c','d','e','A','stop')]+[C_['fin']]
+wavfile.write('mus2_raw.wav',SR,(o*32000).astype('int16'));ed=[0]+[C_[k] for k in('b','d','e','A','stop','c')]+[C_['fin']]
 for a,b in zip(ed[:-1],ed[1:]):x=o[int(a*SR):int(b*SR)];print(f'{a:5.2f}-{b:5.2f}  rms {20*np.log10(np.sqrt((x**2).mean())+1e-9):6.1f} dB  pico {np.abs(x).max():.2f}')

@@ -1,9 +1,9 @@
 # une las tomas con fundidos cortos, pone los textos y codifica. armar.py salida.mp4 [solo=t1,t2,...]
 import sys,os,subprocess,numpy as np,cv2
 from textos import *
-R='/tmp/claude-0/s/039252651263/scratchpad/';FPS=24;C=dict(b=4.82,c=7.82,d=13.24,e=20.90,fin=31.12);X=8
-N=dict(s1b=124,s2=80,s4=138,s3=192,s5=246);ini={};k=0
-for q in('s1b','s2','s4','s3','s5'):ini[q]=k;k+=N[q]-X
+R='/tmp/claude-0/s/039252651263/scratchpad/';FPS=24;C=dict(b=4.82,d=7.82,g=14.82,e=22.49,h=31.57,fin=39.54);X=8
+N=dict(s1b=124,s2=80,s3a=168,s3=192,s5=226,s7=192);ini={};k=0
+for q in('s1b','s2','s3a','s3','s5','s7'):ini[q]=k;k+=N[q]-(0 if q=='s3a' else X)   # s3a y s3 son la misma toma: sin fundido
 TOT=k+X
 def img(q,f):
     p=f'{R}fin/{q}_{f:04d}.png';i=cv2.imread(p)
