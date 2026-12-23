@@ -156,7 +156,27 @@ for i in o:
     if dead[i]:continue
     keep.append(i)
     for j in T.query_ball_point((tx_[i],ty_[i]),1.2+.26*th[i]):dead[j]=1
-keep=np.array(keep);out['tree']=np.c_[tx_[keep],ty_[keep],th[keep]].astype('f4');print('arboles',len(keep),round(time.time()-t0,1))
+keep=np.array(keep);TR=np.c_[tx_[keep],ty_[keep],th[keep]]
+# --- arboleda plaza: rellena las manchas reales de copa (cada mancha son varios arboles) y los verdes oscuros del satelite
+pz=lambda x,y:(x>-524)&(x<-296)&(y>309)&(y<530)
+TR=TR[~pz(TR[:,0],TR[:,1])|(TR[:,2]<2.2)];gx_,gy_=np.meshgrid(np.arange(-524,-296,1.),np.arange(309,530,1.));q_=np.c_[gx_.ravel(),gy_.ravel()]+rg.uniform(-.5,.5,(gx_.size,2));px,py=topx(q_[:,0],q_[:,1]);h_=mc(chm,[py,px],order=1);s_=sat(q_[:,0],q_[:,1]).sum(1);LAG=[Polygon([(x,-y) for x,y in a['p']]) for a in osm['areas'] if a['k']=='water' and len(a['p'])>3]
+gi,gj=G(q_[:,0],q_[:,1]);lib=sd[gj.astype(int),gi.astype(int)]>1.0
+clave=np.where(h_>2.6,h_+3,np.where(s_<np.percentile(s_,38),rg.uniform(1.,2.6,len(s_)),0));o_=np.argsort(-(clave+rg.uniform(0,2.5,len(clave))));NW=[]
+def libre(x,y):
+    if math.hypot(x+405,y-417)<10.5:return False
+    # pista de aterrizaje y encuadre: corredor laguna -> parada, y cono de camara
+    a_=np.array([-452.,414.]);b_=np.array([-350.,388.]);d_=b_-a_;t_=np.clip(((x-a_[0])*d_[0]+(y-a_[1])*d_[1])/(d_@d_),0,1);w_=11. if t_>.25 else 6.
+    if math.hypot(x-a_[0]-t_*d_[0],y-a_[1]-t_*d_[1])<w_:return False
+    if -405<x<-340 and 366<y<417 and math.hypot(x+372,y-390)<26:return False
+    return not any(l_.buffer(1.5).contains(Point(x,y)) for l_ in LAG)
+for i in o_:
+    if clave[i]<=0 or not lib[i]:continue
+    x,y=q_[i];re_=h_[i]>2.6;H_=float(np.clip(h_[i]*1.18+rg.normal()*.8,4.5,19)) if re_ else rg.uniform(4.2,8.5)
+    if not re_ and rg.random()<.45:continue
+    if any((x-a)**2+(y-b)**2<(.21*(H_+c)+1.0)**2 for a,b,c in NW) or not libre(x,y):continue
+    NW.append((x,y,H_))
+    if len(NW)>330:break
+NW=np.array(NW);print('arboleda plaza',len(NW),'altos',int((NW[:,2]>9).sum()));TR=np.vstack([TR,NW]);out['tree']=TR.astype('f4');print('arboles',len(TR),round(time.time()-t0,1))
 # --- autos estacionados
 cars=[]
 for c,p in R8:

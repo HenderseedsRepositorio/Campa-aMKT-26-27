@@ -115,11 +115,30 @@ def auto(name,c,pick,Mm):
     if pick:v=np.array([(-2.45,-.74,1.03),(-1.05,-.74,1.03),(-1.05,.74,1.03),(-2.45,.74,1.03)]);mesh(name+'caja',v,[[0,1,2,3]],Mm['goma'],c=c,smooth=False)
     R=[lathe([(0,-.11),(.20,-.11),(.33,-.10),(.35,-.06),(.35,.06),(.33,.10),(.20,.11),(0,.11)],18,(x,y,.35),(0,1,0)) for x in((-1.6,1.62) if pick else (-1.3,1.32)) for y in(-W_/2+.09,W_/2-.09)];a_,b_=joinm(R);mesh(name+'rue',a_,b_,Mm['goma'],c=c,sharp=40)
 def navidad(c):
-    ho=bpy.data.materials['hoja'];tr=bpy.data.materials['tronco'];r=np.random.default_rng(9);x,y,h=-405.,417.,15.
-    # cono denso de ramas en pisos
-    n=60000;u=r.random(n);z=.07+.91*(1-np.sqrt(1-u*.995));a=r.random(n)*6.283;pis=np.abs(((z*17)%1)-.15);R=(1-z)*.315*(1-.38*pis)*(.72+.30*r.random(n)**.4);p=np.c_[np.cos(a)*R,np.sin(a)*R,z-.018*(R/.3)];d=np.c_[np.cos(a),np.sin(a),-.35+0*a]+r.normal(size=(n,3))*.45;d/=np.linalg.norm(d,axis=1,keepdims=True);s_=np.cross(d,r.normal(size=(n,3)));s_/=np.linalg.norm(s_,axis=1,keepdims=True);l=.020*(.6+.8*r.random(n))[:,None]*(1.2-z[:,None]*.6);v=np.stack([p-s_*l*.18,p+s_*l*.18,p+d*l+s_*l*.10,p+d*l-s_*l*.10],1).reshape(-1,3)*h+[x,y,0];cc=np.repeat(np.array([[.045,.095,.032]])*(.45+.9*(R/((1-z)*.33+1e-6)))[:,None],4,0);q=newmat('pino');at=q.attr('col');b=q('BsdfPrincipled',Base_Color=at,Roughness=.6);q.set(b,'Emission Color',q.mix(1.,at,(1,.62,.25),'MULTIPLY'));q.set(b,'Emission Strength',1.6);q.out(b);q.m.cycles.emission_sampling='NONE';mesh('navidad',v,np.arange(4*n).reshape(-1,4),q.m,smooth=False,attrs={'col':np.c_[cc,np.ones(len(cc))]},c=c)
-    mesh('nav_tr',*tube(np.array([(x,y,0),(x,y,h*.5),(x,y,h)]),np.array([.32,.20,.05]),10),tr,c=c)
-    k=10;an=np.arange(k)*math.pi/5+math.pi/2;rr=np.where(np.arange(k)%2==0,.95,.40);st=np.c_[np.cos(an)*rr,0*an,np.sin(an)*rr];ro=YA=math.radians(43);st=np.c_[st[:,0]*-math.sin(ro),st[:,0]*math.cos(ro),st[:,2]];V=np.vstack([st+[x,y,h+.8],[[x+.16*math.cos(ro),y+.16*math.sin(ro),h+.8],[x-.16*math.cos(ro),y-.16*math.sin(ro),h+.8]]]);F=[[i,(i+1)%k,k] for i in range(k)]+[[(i+1)%k,i,k+1] for i in range(k)];mesh('estrella',V,F,emit('estrella',(1,.74,.30),9),smooth=False,c=c)
+    """arbol de la plaza: ramas con ramitas y agujas, lamparitas en las puntas (nav_luces.npz las usa la composicion) y bolas"""
+    from scipy.spatial import cKDTree
+    tr=bpy.data.materials['tronco'];r=np.random.default_rng(9);O=np.array([-405.,417.,0.]);h=15.
+    nb=1500;u=(np.arange(nb)+.5)/nb;z=.050+.925*(1-np.sqrt(1-u*.998));az=np.arange(nb)*2.39996+r.normal(size=nb)*.25;L=(.318*(1-z)**.93+.010)*r.uniform(.74,1.10,nb);el=np.radians(np.interp(z,[.05,.5,.95],[-16,-2,34])+r.normal(size=nb)*6)
+    s=np.linspace(0,1,9);D=np.c_[np.cos(az)*np.cos(el),np.sin(az)*np.cos(el),np.sin(el)];P=np.array([0,0,1.])*z[:,None,None]+D[:,None]*(L[:,None]*s[None])[...,None];P[...,2]+=L[:,None]*(-.20*s**1.6+.13*s**4)[None]   # caen y levantan la punta
+    at=lambda b,q:np.stack([np.array([np.interp(q[i],s,P[b[i],:,k]) for i in range(len(b))]) for k in range(3)],1) if False else P[b,np.minimum((q*8).astype(int),7)]*(1-(q*8)%1)[:,None]+P[b,np.minimum((q*8).astype(int)+1,8)]*((q*8)%1)[:,None]
+    # ramitas
+    nt=20;b=np.repeat(np.arange(nb),nt);q=np.tile(np.linspace(.20,.995,nt),nb);sg=np.tile(np.array([1,-1]*(nt//2)),nb);p0=at(b,np.minimum(q,.9999));sd=np.c_[-np.sin(az),np.cos(az),0*az][b];d=D[b]*.75+sd*sg[:,None]*.72+np.array([0,0,-.16])+r.normal(size=(len(b),3))*.16;d/=np.linalg.norm(d,axis=1,keepdims=True);lt=L[b]*.36*(1.12-q)**.7*r.uniform(.7,1.2,len(b))+.004
+    # agujas en manojos
+    nn=11;T=np.repeat(np.arange(len(b)),nn);w=np.tile(np.linspace(.05,1.,nn),len(b));p=p0[T]+d[T]*(lt[T]*w)[:,None];a=np.cross(d[T],r.normal(size=(len(T),3)));a/=np.linalg.norm(a,axis=1,keepdims=True);nd=d[T]*.62+a*.72;nd/=np.linalg.norm(nd,axis=1,keepdims=True);sdn=np.cross(nd,a+.3*r.normal(size=a.shape));sdn/=np.linalg.norm(sdn,axis=1,keepdims=True);ln=(.0062*r.uniform(.7,1.3,len(T)))[:,None];wd=ln*.17
+    V=np.stack([p-sdn*wd,p+sdn*wd,p+nd*ln+sdn*wd*.4,p+nd*ln-sdn*wd*.4],1).reshape(-1,3)*h+O
+    # lamparitas en las puntas y sobre las ramas
+    ib=np.r_[np.arange(nb),r.integers(0,nb,420)];qb=np.r_[r.uniform(.86,.99,nb),r.uniform(.5,.85,420)];B=at(ib,qb)*h+O+r.normal(size=(len(ib),3))*.03+[0,0,.05];kb=np.where(r.random(len(B))<.20,r.integers(1,6,len(B)),0);np.savez(S+'nav_luces.npz',p=B.astype('f4'),k=kb)
+    G,ig=cKDTree(B).query(p*h+O,k=3);gl=(1/(G**2+.020)).sum(1)*.020;rad=np.linalg.norm(p[:,:2],axis=1)/(.318*(1-p[:,2]).clip(.01)**.93+.012);base_=np.array([.030,.072,.026])*(.40+.85*np.clip(rad,0,1.1)**1.5)[:,None]*r.uniform(.7,1.3,len(p))[:,None];em=base_*(gl*3.0+.10)[:,None]*np.array([1.,.66,.30])*2.4
+    n=newmat('pino');x=n('BsdfPrincipled',Base_Color=n.attr('col'),Roughness=.55);n.set(x,'Emission Color',n.attr('em'));n.set(x,'Emission Strength',1.);n.out(x);n.m.cycles.emission_sampling='NONE';one=lambda q:np.c_[np.repeat(q,4,0),np.ones(4*len(q))];mesh('navidad',V,np.arange(len(V)).reshape(-1,4),n.m,smooth=False,attrs={'col':one(base_*1.25),'em':one(em)},c=c);print('agujas',len(p))
+    g=[tube(P[i]*h+O,np.linspace(.030,.006,9)*(1.4-z[i]),4) for i in range(0,nb,2)];a_,b_=joinm(g);mesh('nav_ramas',a_,b_,tr,c=c);mesh('nav_tr',*tube(np.array([O,O+[0,0,h*.5],O+[0,0,h*.99]]),np.array([.30,.19,.04]),10),tr,c=c)
+    # bolas
+    ib=r.choice(nb,230,replace=False,p=(L/L.sum()));Bo=at(ib,r.uniform(.80,.97,230))*h+O;M=[pbr('bola_r',(.62,.012,.010),.12,.25,Coat_Weight=1.),pbr('bola_o',(1.,.66,.22),.16,1.),pbr('bola_p',(.86,.88,.92),.10,1.)]
+    for k in range(3):a_,b_=joinm([sphere(q-[0,0,.17],(rr,)*3,16,10) for q,rr in zip(Bo[k::3],r.uniform(.105,.165,80))]);mesh(f'bolas{k}',a_,b_,M[k],c=c)
+    # estrella con volumen: dos cruzadas, facetadas
+    k=10;an=np.arange(k)*math.pi/5+math.pi/2;rr=np.where(np.arange(k)%2==0,.98,.40);Vs=[];Fs=[]
+    for ro in(math.radians(43),math.radians(133)):
+        st=np.c_[np.cos(an)*rr,0*an,np.sin(an)*rr];st=np.c_[st[:,0]*-math.sin(ro),st[:,0]*math.cos(ro),st[:,2]];C_=O+[0,0,h+.72];o0=len(Vs)*0+sum(len(v) for v in Vs);Vs.append(np.vstack([st+C_,[C_+[.17*math.cos(ro),.17*math.sin(ro),0],C_-[.17*math.cos(ro),.17*math.sin(ro),0]]]));Fs+=[[o0+i,o0+(i+1)%k,o0+k] for i in range(k)]+[[o0+(i+1)%k,o0+i,o0+k+1] for i in range(k)]
+    mesh('estrella',np.vstack(Vs),Fs,emit('estrella',(1,.72,.28),9),smooth=False,c=c)
 def autos(c):
     M={};n=newmat('pintura');r=n('ObjectInfo').outputs['Random'];col=n.ramp(r,[(0,(.62,.62,.61)),(.30,(.36,.37,.38)),(.48,(.030,.031,.034)),(.62,(.17,.18,.19)),(.74,(.30,.015,.012)),(.83,(.025,.055,.16)),(.90,(.50,.48,.42)),(.96,(.10,.13,.10))]);n.m.node_tree.nodes[-1].color_ramp.interpolation='CONSTANT';L,_=lum(n,6.,0);b=n('BsdfPrincipled',Base_Color=col,Roughness=.28,Metallic=.25,i={'Coat Weight':.8,'Coat Roughness':.06});lit(n,b,col,L,LK*.55);M['pint']=n.out(b);n.m.cycles.emission_sampling='NONE';M['vid']=pbr('vid_a',(.012,.014,.017),.05,0,Coat_Weight=.6);M['goma']=pbr('goma_a',(.016,.016,.017),.75)
     T=coll('v_auto',False)

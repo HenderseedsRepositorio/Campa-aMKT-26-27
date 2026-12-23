@@ -10,8 +10,8 @@ def matsR():
     n=newmat('correa');v=n('TexVoronoi');v.inputs['Scale'].default_value=260;n.set(v,'Vector',n.obj());f=n.noise(12,4);M['correa']=n.out(n('BsdfPrincipled',Base_Color=n.mix(f,(.30,.010,.010),(.42,.022,.018)),Roughness=n.math('ADD',.32,n.math('MULTIPLY',f,.2)),Normal=n.bump(v.outputs[0],.16,.002),i={'Coat Weight':.2,'Coat Roughness':.2}))
     n=newmat('oro_r');f=n.noise(40,4,.6);M['oro']=n.out(n('BsdfPrincipled',Base_Color=n.mix(f,(1,.68,.26),(.86,.52,.17)),Metallic=1,Roughness=n.math('ADD',.13,n.math('MULTIPLY',f,.2))))
     return M
-def build(phases=range(20),N=95000,hair=True,M=None,seed=1):
-    M=M or matsR();Z=np.load(S+'reno.npz');v,f,W=Z['v'],Z['f'],Z['W'].astype(float);nm=list(Z['N']);MR,MT=Z['MR'],Z['MT'];col,ln,n,man=Z['col'],Z['len'],Z['n'],Z['man'];ih=nm.index('cabeza');rng=np.random.default_rng(seed)
+def build(phases=range(20),N=95000,hair=True,M=None,seed=1,src='reno.npz',dst='reno_info.npz'):
+    M=M or matsR();Z=np.load(S+src);v,f,W=Z['v'],Z['f'],Z['W'].astype(float);nm=list(Z['N']);MR,MT=Z['MR'],Z['MT'];col,ln,n,man=Z['col'],Z['len'],Z['n'],Z['man'];ih=nm.index('cabeza');rng=np.random.default_rng(seed)
     leg=W[:,[i for i,q in enumerate(nm) if q[:3] in('br2','br3','br4','pt3','pt4')]].sum(1);hd=W[:,ih];neck=W[:,nm.index('cuello')]
     F4=np.c_[f,f[:,2]];wt=1+1.6*leg+2.2*hd+.9*man
     T=np.concatenate([f]);a=v[T];nn=np.cross(a[:,1]-a[:,0],a[:,2]-a[:,0]);A=np.linalg.norm(nn,axis=1)*wt[T].mean(1);A/=A.sum();i=rng.choice(len(T),N,p=A);r=rng.random((N,2));s=np.sqrt(r[:,0]);b=np.stack([1-s,s*(1-r[:,1]),s*r[:,1]],1);g=lambda q:(q[T[i]]*b.reshape(N,3,*([1]*(q.ndim-1)))).sum(1)
@@ -63,8 +63,8 @@ def build(phases=range(20),N=95000,hair=True,M=None,seed=1):
             a1=cA[np.argmin(np.abs(cA[:,2]-(cA[:,2].min()*.45+cA[:,2].max()*.55))+(cA[:,1]*s<0)*9)];b1=cB[np.argmin(np.abs(cB[:,2]-(cB[:,2].min()*.45+cB[:,2].max()*.55))+(cB[:,1]*s<0)*9)];G.append(sweep(spline(np.array([a1,(a1+b1)/2+[0,s*.022,0],b1]),20),rrect(.034,.007,.002,2),1,up=(0,0,1)));Au.append(sphere(b1+[0,s*.008,0],(.020,.007,.020),14,8));info[(ph,'tiro',s)]=b1
             h1,h2=info[(ph,'hocico')],info[(ph,'nuca')];p1=h1[np.argmax(h1[:,1]*s)];p2=h2[np.argmin(np.abs(h2[:,2]-h2[:,2].mean())+(h2[:,1]*s<0)*9)];G.append(sweep(spline(np.array([p1,(p1+p2)/2+[0,s*.012,0],p2]),16),rrect(.015,.004,.001,2),1,up=(0,0,1)));Au.append(sphere(p1+[0,s*.004,0],(.012,.004,.012),12,6));info[(ph,'riend',s)]=p1
         a_,b_=joinm(G);mesh(f'correas{ph}',a_,b_,M['correa'],c=C,sharp=40);a_,b_=joinm(Au);mesh(f'campanas{ph}',a_,b_,M['oro'],c=C)
-    np.savez(S+'reno_info.npz',**{'_'.join(map(str,k)):v_ for k,v_ in info.items() if k[1] in('tiro','riend')});return M
+    np.savez(S+dst,**{'_'.join(map(str,k)):v_ for k,v_ in info.items() if k[1] in('tiro','riend')});return M
 if __name__=='__main__':
-    reset();ph=[int(q) for q in sys.argv[1].split(',')] if len(sys.argv)>1 else range(20);build(ph,int(sys.argv[2]) if len(sys.argv)>2 else 95000)
+    reset();ph=[int(q) for q in sys.argv[1].split(',')] if len(sys.argv)>1 else range(20);build(ph,int(sys.argv[2]) if len(sys.argv)>2 else 95000,**(dict(src='reno_st.npz',dst='reno_info_st.npz') if min(ph)>=20 else {}))
     for c in bpy.data.collections:c.use_fake_user=True
     bpy.ops.wm.save_as_mainfile(filepath=S+(sys.argv[3] if len(sys.argv)>3 else 'renos.blend'))

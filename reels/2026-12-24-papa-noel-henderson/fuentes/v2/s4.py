@@ -25,7 +25,7 @@ def escena():
     D=[];cp=coll('perros');M=PE.matsP()
     for n,(x,y),a in PERROS:
         E,H,C=PE.perro(n,cp,M);E.parent=root;E.location=(x,y,.035);E.rotation_euler=(0,0,math.radians(a));D.append((n,E,H,C))
-    T=Tren();luces4(T);world(S+'tex/dusk.exr',1.35,math.radians(-150));sc.cycles_curves.shape='RIBBONS';sc.cycles_curves.subdivisions=2;return T,O,D
+    T=Tren();luces4(T);world(S+'tex/dusk.exr',1.35,math.radians(150));sc.cycles_curves.shape='RIBBONS';sc.cycles_curves.subdivisions=2;return T,O,D
 def cuadro(T,O,D,f):
     t=f/24.;yw,nd=G.gira4(t);T.set(t+4.0,G.C4.path(G.S4+G.V4*t),yaw=yw,nod=nd,wave=1.15);GA.ondear(O,t+3);bpy.context.view_layer.update()
     for i,(n,E,H,C) in enumerate(D):

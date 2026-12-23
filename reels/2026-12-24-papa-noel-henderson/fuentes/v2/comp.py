@@ -55,7 +55,7 @@ def bulbs(seed=8):
     for i in np.r_[ch,ot]:
         x,y,h=T[i];n=int(np.clip(h*h*1.5,40,230)) if pz[i] else int(np.clip(h*h*1.3,30,100));w=np.cumsum(r.normal(size=n))*.10;k=np.arange(n)/n;ph=r.random(4)*6.28;z=.30+.62*k+.035*np.sin(k*40+ph[0])+r.normal(size=n)*.012;a=k*n*.30*(1+.15*np.sin(k*9+ph[1]))+w*.3;R=.37*np.sqrt(np.clip(1-((z-.62)/.38)**2,.03,1))*(1+.16*np.sin(a*3+ph[2])+.12*np.sin(z*31+ph[3])+r.normal(size=n)*.05);add(np.c_[x+np.cos(a)*R*h,y+np.sin(a)*R*h,z*h-.01*h],0 if r.random()<.62 else 2,.75)
     # arbol grande de la plaza
-    x,y,h=ARB;n=1150;u=(np.arange(n)+.5)/n;z=1.2+(h-1.2)*(1-np.sqrt(1-u*.985));R=(h-z)*.30+.05;a=np.arange(n)*.36;q_=1+.10*np.sin(a*5.3)+r.normal(size=n)*.05;add(np.c_[x+np.cos(a)*R*q_,y+np.sin(a)*R*q_,z+r.normal(size=n)*.06],0,.55,.05);m=260;u=r.random(m);z=1.4+(h-1.6)*(1-np.sqrt(1-u*.97));R=(h-z)*.31+.08;a=r.random(m)*6.28;add(np.c_[x+np.cos(a)*R,y+np.sin(a)*R,z],2,1.4,.085)
+    Q_=np.load(S+'nav_luces.npz');q_,k_=Q_['p'].astype(float),Q_['k'];add(q_[k_==0],0,.62,.050);add(q_[k_>0],2,1.25,.075)
     # guirnaldas de lado a lado en las calles de la plaza
     for (a,b) in(((-534,299),(-287,299)),((-287,299),(-287,540)),((-287,540),(-534,540)),((-534,540),(-534,299)),((-287,540),(-100,734)),((-287,299),(-60,40)),((-534,299),(-640,185))):
         a,b=np.array(a,float),np.array(b,float);l=np.linalg.norm(b-a);d=(b-a)/l;nn=np.array([d[1],-d[0]])
@@ -77,6 +77,9 @@ def luces_pueblo(im,c,z,t,k=1.,lamp=1.,dmax=900,Lz=5000.):
     return im
 def luces_autos(im,c,z,F,k=1.):
     H,W=im.shape[:2];x,y,d=proj(c,F[:,:3],W,H);v=c['o'][None,:2]-F[:,:2];v/=np.linalg.norm(v,axis=1,keepdims=True)+1e-9;fr=np.clip((v*F[:,7:9]).sum(1),0,1)**1.5;q=(d>1)&(x>0)&(x<W-1)&(y>0)&(y<H-1)&(fr>.02);xi,yi=np.clip(x.astype(int),0,W-1),np.clip(y.astype(int),0,H-1);q&=z[yi,xi]>d-1.2;pr=F[:,6]/np.maximum(d,1)*H/(2*c['t']);return splat(im,x[q],y[q],(F[:,3:6]*(130*k*fr*np.pi*pr**2)[:,None])[q],np.maximum(pr*.6,.8)[q])
+def baja(n,d,e0=.35,e1=3.4):
+    """desvanece la capa de nubes contra el horizonte (evita el corte recto)"""
+    a,b=math.sin(math.radians(e0)),math.sin(math.radians(e1));w=np.clip((d[...,2]-a)/(b-a),0,1);w=(w*w*(3-2*w))[...,None];return np.concatenate([n[...,:3]*w,1-(1-n[...,3:])*w],2).astype('f4')
 # --- estela de chispas
 def chispas(im,c,z,t,pos,R,n=1500,rate=420,life=2.3,k=1.,seed=3,t0=-9,rear=(-1.2,0,.35)):
     """pos(t)->posicion del trineo; particulas doradas que quedan flotando"""

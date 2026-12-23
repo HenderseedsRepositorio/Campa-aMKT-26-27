@@ -18,7 +18,7 @@ def escena():
     bpy.ops.wm.open_mainfile(filepath=S+'pueblo.blend')
     for o in list(bpy.data.objects):
         if o.type=='CAMERA':bpy.data.objects.remove(o)
-    T=Tren();world(S+'tex/dusk.exr',1.25,math.radians(-150));luces(T);sc=bpy.context.scene;sc.cycles_curves.shape='RIBBONS';sc.cycles_curves.subdivisions=2;return T
+    T=Tren();world(S+'tex/dusk.exr',1.25,math.radians(150));luces(T);sc=bpy.context.scene;sc.cycles_curves.shape='RIBBONS';sc.cycles_curves.subdivisions=2;return T
 class Coches:
     def __init__(s,n=15):
         s.o=[];sc=bpy.context.scene.collection
