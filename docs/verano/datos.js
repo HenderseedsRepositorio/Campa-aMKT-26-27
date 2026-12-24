@@ -202,11 +202,11 @@ Fuente: Red Nacional de Monitoreo de Dalbulus maidis, informe 56`,
     horario: "8–10 h", pauta: "No. Es noticia: vale por salir rápido.",
     notas: ["Repetirla cada vez que sale un informe nuevo: se cambia el número y los cuadraditos rojos. Sale cada 15 días aprox."] },
 
-  { id: "rl0", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "reel", formato: "Reel 31 s",
+  { id: "rl0", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "reel", formato: "Reel 40 s",
     titulo: "Reel: Papá Noel llega a Henderson", estado: "lista",
     copy: `¿Viste eso en el cielo de Henderson? 🎅
 
-Pasó por arriba de los que están trillando, por el galpón y, despacito, por arriba de tu casa. Hasta que bajó en la plaza.
+Pasó por arriba de los que están trillando y, despacito, por arriba de tu casa. Bajó en la plaza y se fue pasando por el galpón.
 
 Mandáselo al que este año no pudo venir. Y contanos: ¿encontraste tu casa?
 

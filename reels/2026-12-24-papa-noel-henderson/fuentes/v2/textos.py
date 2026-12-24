@@ -64,9 +64,9 @@ def textos(o,t,C):
     if x-.1<t<y:franja(o,1150,1500,.22*a(x,y));renglon(o,t,w('HASTA QUE BAJÓ'),1290,112,x,y,dt=.08);renglon(o,t,w('EN LA PLAZA',('PLAZA',)),1428,112,x+.26,y,dt=.08)
     x,y=e+5.7,h-.05
     if x-.1<t<y:franja(o,170,760,.34*a(x,y));renglon(o,t,w('FELIZ NAVIDAD,'),382,112,x,y,dt=.12);renglon(o,t,w('HENDERSON',('HENDERSON',)),590,200,x+.32,y,ls=3,dur=.55,golpe=.10,alza=30)
-    x,y=h+.45,h+3.7
+    x,y=h+.12,h+2.45
     if x-.1<t<y:franja(o,205,640,.30*a(x,y));renglon(o,t,w('Y SE FUE,'),402,116,x,y,dt=.09);renglon(o,t,w('PASANDO POR EL GALPÓN',('GALPÓN',)),540,104,x+.26,y,dt=.07)
-    x=h+4.7
+    x=h+4.2
     if t>x-.1:
         franja(o,205,640,.30*seg(t,x,x+.5));renglon(o,t,w('MANDÁSELO AL QUE',('MANDÁSELO',)),402,112,x,99,dt=.09);renglon(o,t,w('ESTE AÑO NO PUDO VENIR'),540,100,x+.3,99,dt=.07);l=eO(seg(t,x+1.,x+1.5))
         for k,tx in enumerate(('Mapa: © OpenStreetMap · Overture','Copernicus · Meta/WRI')):P,wd,m,bs=palabra(tx,'DMMono',23,(226,232,246),0);pega(o,P,540-wd/2-m,1690+k*34-bs,l*.9)
