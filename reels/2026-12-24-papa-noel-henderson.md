@@ -4,12 +4,13 @@
 - **Objetivo:** saludo de Navidad que la gente del pueblo comparta. No busca consultas.
 - **Duración:** 40 s · **Formato:** 1080×1920, 24 fps, con música · **Horario:** 24/12, 10–12 h
 - **Video:** `reels/2026-12-24-papa-noel-henderson/papa-noel-henderson.mp4` · **Portada:** `portada.jpg` (misma carpeta)
+- **Versión corta (15 s), para historias y estado de WhatsApp:** `papa-noel-henderson-corto.mp4` (misma carpeta)
 - **Pauta:** no.
 
-## Escenas (versión final, 24/12: un solo texto, al cierre)
+## Escenas (versión final, 24/12: un texto chico al abrir y el saludo al cierre)
 | Seg | Qué se ve | Texto en pantalla |
 |---|---|---|
-| 0–4,8 | Papá Noel saluda de cerca, en el trineo, sobre las nubes | — |
+| 0–4,8 | Papá Noel saluda de cerca, en el trineo, sobre las nubes | Nochebuena en Henderson (chico) |
 | 4,8–7,8 | El trineo pasa sobre dos cosechadoras y una tolva trillando de noche | — |
 | 7,8–14,8 | El pueblo se ve lejos, con las luces prendidas, y el trineo se va acercando | — |
 | 14,8–22,5 | Vuelo lento sobre el pueblo | — |

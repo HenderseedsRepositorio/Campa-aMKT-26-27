@@ -50,7 +50,8 @@ def logo(o,cx,cy,w,al):
     pega(o,_lg,cx-_lg.shape[1]/2,cy-_lg.shape[0]/2,al)
 def textos(o,t,C):
     """C: cortes b,c,d,e (inicio de cada toma) y fin"""
-    # un solo saludo, al final, sobre el galpon
+    # un texto chico al abrir y el saludo al final, sobre el galpon
+    if t<3.6:franja(o,300,520,.20*min(seg(t,.2,.6),1-seg(t,3.2,3.6)));renglon(o,t,[('NOCHEBUENA',PAP),('EN',PAP),('HENDERSON',AM)],430,78,.25,3.6,ls=2,dt=.12,alza=24)
     x=C['h']+4.1
     if t>x-.1:
         franja(o,130,680,.34*seg(t,x,x+.5));renglon(o,t,[('FELIZ',PAP),('NAVIDAD',AM)],350,158,x,99,dt=.14,dur=.5);renglon(o,t,[('LES',PAP),('DESEA',PAP)],442,62,x+.45,99,ls=5,dt=.1);logo(o,540,545,430,eO(seg(t,x+.8,x+1.3)));l=eO(seg(t,x+1.3,x+1.8))
