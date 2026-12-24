@@ -38,7 +38,7 @@
 - La plaza principal figura sin nombre en el mapa: por eso el texto dice solo "la plaza".
 
 ## Música
-Arreglo propio de "Jingle Bells" (1857) y "Noche de Paz" (1818), de dominio público. Se sube con el audio del video, sin agregar otro.
+Arreglo propio de "Jingle Bells" (1857) y "Deck the Halls" (tradicional galesa), de dominio público. Se sube con el audio del video, sin agregar otro.
 
 ## Créditos (obligatorios, ya están en el último plano)
 Mapa: © OpenStreetMap · Overture · Copernicus · Meta/WRI (altura de árboles).
