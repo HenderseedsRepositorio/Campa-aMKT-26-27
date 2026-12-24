@@ -6,15 +6,15 @@
 - **Video:** `reels/2026-12-24-papa-noel-henderson/papa-noel-henderson.mp4` · **Portada:** `portada.jpg` (misma carpeta)
 - **Pauta:** no.
 
-## Escenas (versión 3, 24/12)
+## Escenas (versión final, 24/12: un solo texto, al cierre)
 | Seg | Qué se ve | Texto en pantalla |
 |---|---|---|
-| 0–4,8 | Papá Noel saluda de cerca, en el trineo, sobre las nubes | ¿Viste eso en el cielo de Henderson? |
-| 4,8–7,8 | El trineo pasa sobre dos cosechadoras y una tolva trillando de noche | Pasó por arriba de los que están trillando |
-| 7,8–14,8 | El pueblo se ve lejos, con las luces prendidas, y el trineo se va acercando | Y ahí abajo, Henderson |
-| 14,8–22,5 | Vuelo lento sobre el pueblo | Y despacito, por arriba de tu casa |
-| 22,5–31,6 | Aterriza en la plaza, la gente corre a saludarlo | Hasta que bajó en la plaza · Feliz Navidad, Henderson |
-| 31,6–39,6 | Se va pasando por el galpón de Henderseeds; cierra con el cartel grande iluminado | Y se fue, pasando por el galpón · Mandáselo al que este año no pudo venir |
+| 0–4,8 | Papá Noel saluda de cerca, en el trineo, sobre las nubes | — |
+| 4,8–7,8 | El trineo pasa sobre dos cosechadoras y una tolva trillando de noche | — |
+| 7,8–14,8 | El pueblo se ve lejos, con las luces prendidas, y el trineo se va acercando | — |
+| 14,8–22,5 | Vuelo lento sobre el pueblo | — |
+| 22,5–31,6 | Aterriza en la plaza, la gente corre a saludarlo | — |
+| 31,6–39,6 | Se va pasando por el galpón de Henderseeds; cierra con el cartel grande iluminado | Feliz Navidad les desea + logo Henderseeds |
 
 ## Caption para publicar
 > ¿Viste eso en el cielo de Henderson? 🎅

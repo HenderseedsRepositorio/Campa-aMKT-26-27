@@ -50,25 +50,10 @@ def logo(o,cx,cy,w,al):
     pega(o,_lg,cx-_lg.shape[1]/2,cy-_lg.shape[0]/2,al)
 def textos(o,t,C):
     """C: cortes b,c,d,e (inicio de cada toma) y fin"""
-    w=lambda s,hl=():[(q.replace('_',' '),AM if q in hl else PAP) for q in s.split()]
-    b,d,e,h,fin=C['b'],C['d'],C['e'],C['h'],C['fin']
-    a=lambda x,y:min(seg(t,x,x+.4),1-seg(t,y-.3,y))
-    if t<b:franja(o,215,640,.26*a(0,b-1.0));renglon(o,t,w('¿VISTE ESO EN EL'),408,116,.02,b-1.0,dt=.05);renglon(o,t,w('CIELO DE HENDERSON?',('HENDERSON?',)),552,116,.20,b-.96,dt=.06)
-    x,y=b+.45,d+.02
-    if x-.1<t<y:franja(o,205,610,.30*a(x,y));renglon(o,t,w('PASÓ POR ARRIBA DE'),388,98,x,y);renglon(o,t,w('LOS QUE ESTÁN TRILLANDO',('TRILLANDO',)),512,98,x+.22,y)
-    x,y=d+.55,d+5.2
-    if x-.1<t<y:franja(o,205,610,.26*a(x,y));renglon(o,t,w('Y AHÍ ABAJO,'),388,116,x,y,dt=.10);renglon(o,t,w('HENDERSON',('HENDERSON',)),556,150,x+.30,y,ls=2)
-    x,y=C['g']+.3,e-1.3
-    if x-.1<t<y:franja(o,205,640,.30*a(x,y));renglon(o,t,w('Y DESPACITO, POR'),402,116,x,y,dt=.10);renglon(o,t,w('ARRIBA DE TU CASA',('TU','CASA')),546,116,x+.38,y,dt=.10)
-    x,y=e+.45,e+2.95
-    if x-.1<t<y:franja(o,1150,1500,.22*a(x,y));renglon(o,t,w('HASTA QUE BAJÓ'),1290,112,x,y,dt=.08);renglon(o,t,w('EN LA PLAZA',('PLAZA',)),1428,112,x+.26,y,dt=.08)
-    x,y=e+5.7,h-.05
-    if x-.1<t<y:franja(o,170,760,.34*a(x,y));renglon(o,t,w('FELIZ NAVIDAD,'),382,112,x,y,dt=.12);renglon(o,t,w('HENDERSON',('HENDERSON',)),590,200,x+.32,y,ls=3,dur=.55,golpe=.10,alza=30)
-    x,y=h+.12,h+2.45
-    if x-.1<t<y:franja(o,205,640,.30*a(x,y));renglon(o,t,w('Y SE FUE,'),402,116,x,y,dt=.09);renglon(o,t,w('PASANDO POR EL GALPÓN',('GALPÓN',)),540,104,x+.26,y,dt=.07)
-    x=h+4.2
+    # un solo saludo, al final, sobre el galpon
+    x=C['h']+4.1
     if t>x-.1:
-        franja(o,205,640,.30*seg(t,x,x+.5));renglon(o,t,w('MANDÁSELO AL QUE',('MANDÁSELO',)),402,112,x,99,dt=.09);renglon(o,t,w('ESTE AÑO NO PUDO VENIR'),540,100,x+.3,99,dt=.07);l=eO(seg(t,x+1.,x+1.5))
+        franja(o,130,680,.34*seg(t,x,x+.5));renglon(o,t,[('FELIZ',PAP),('NAVIDAD',AM)],350,158,x,99,dt=.14,dur=.5);renglon(o,t,[('LES',PAP),('DESEA',PAP)],442,62,x+.45,99,ls=5,dt=.1);logo(o,540,545,430,eO(seg(t,x+.8,x+1.3)));l=eO(seg(t,x+1.3,x+1.8))
         for k,tx in enumerate(('Mapa: © OpenStreetMap · Overture','Copernicus · Meta/WRI')):P,wd,m,bs=palabra(tx,'DMMono',23,(226,232,246),0);pega(o,P,540-wd/2-m,1690+k*34-bs,l*.9)
     return o
 if __name__=='__main__':
