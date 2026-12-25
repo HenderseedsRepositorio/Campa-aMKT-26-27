@@ -78,7 +78,7 @@ Los hitos de `contexto/calendario-comercial.md` pisan la rotación cuando aparez
 | 2026-W51 | 14/12 | Post-it: antes del 31 | Post-it | ✅ lista |
 | 2026-W52 | mar 22/12 | El maíz se juega los granos en 30 días (carrusel 4) | Afiche de cultivo | ✅ lista |
 | 2026-W52 | mié 23/12 | Chicharrita: 96 de cada 100, sin capturas | Trampa amarilla | ✅ lista |
-| 2026-W52 | jue 24/12 | [Reel: Papá Noel llega a Henderson](reels/2026-12-24-papa-noel-henderson.md) | Reel animado 3D | ✅ listo |
+| 2026-W52 | vie 25/12 | [Reel: Papá Noel llega a Henderson](reels/2026-12-24-papa-noel-henderson.md) | Reel animado 3D | ✅ listo |
 | 2026-W52 | jue 24/12 | Feliz Navidad, también a los que están trillando · **en historias**, junto con el pizarrón de cierre | Tarjeta | ✅ lista |
 | 2026-W53 | lun 28/12 | Remate de mentiras de campo (Día de los Inocentes) | Afiche de remate | ✅ lista |
 | 2026-W53 | mar 29/12 | [Reel: así está el lote hoy](reels/2026-W53-reel-asi-esta-el-lote.md) | Reel de celular | 💡 guion listo, falta filmar |

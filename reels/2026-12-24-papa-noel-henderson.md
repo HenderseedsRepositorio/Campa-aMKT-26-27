@@ -1,26 +1,27 @@
 # Reel — Papá Noel llega a Henderson
 
-- **Semana:** 2026-W52 (jue 24/12) · **Eje:** Verano en el campo (comunidad)
+- **Semana:** 2026-W52 (vie 25/12) · **Eje:** Verano en el campo (comunidad)
 - **Objetivo:** saludo de Navidad que la gente del pueblo comparta. No busca consultas.
-- **Duración:** 40 s · **Formato:** 1080×1920, 24 fps, con música · **Horario:** 24/12, 10–12 h
+- **Duración:** 40 s · **Formato:** 1080×1920, 24 fps, con música · **Horario:** 25/12, 10–12 h
 - **Video:** `reels/2026-12-24-papa-noel-henderson/papa-noel-henderson.mp4` · **Portada:** `portada.jpg` (misma carpeta)
 - **Versión corta (15 s), para historias y estado de WhatsApp:** `papa-noel-henderson-corto.mp4` (misma carpeta)
 - **Pauta:** no.
 
-## Escenas (versión final, 24/12: un texto chico al abrir y el saludo al cierre)
+## Escenas (tres textos chicos manuscritos y el saludo al cierre)
 | Seg | Qué se ve | Texto en pantalla |
 |---|---|---|
-| 0–4,8 | Papá Noel saluda de cerca, en el trineo, sobre las nubes | Nochebuena en Henderson (chico) |
+| 0–4,8 | Papá Noel saluda de cerca, en el trineo, sobre las nubes | Feliz Navidad… (chico) |
 | 4,8–7,8 | El trineo pasa sobre dos cosechadoras y una tolva trillando de noche | — |
 | 7,8–14,8 | El pueblo se ve lejos, con las luces prendidas, y el trineo se va acercando | — |
-| 14,8–22,5 | Vuelo lento sobre el pueblo | — |
-| 22,5–31,6 | Aterriza en la plaza, la gente corre a saludarlo | — |
-| 31,6–39,6 | Se va pasando por el galpón de Henderseeds; cierra con el cartel grande iluminado | Feliz Navidad les desea + logo Henderseeds |
+| 14,8–22,5 | Vuelo lento sobre el pueblo | para vos y los tuyos… (chico) |
+| 22,5–30,1 | Aterriza en la plaza, la gente corre a saludarlo | — |
+| 30,1–36,4 | Pasa por delante del galpón, con el cartel a la vista, y sigue de largo | les desea… (chico) |
+| 36,4–39,6 | Se aleja hacia la luna | FELIZ NAVIDAD arriba, logo Henderseeds abajo |
 
 ## Caption para publicar
 > ¿Viste eso en el cielo de Henderson? 🎅
 >
-> Pasó por arriba de los que están trillando y, despacito, por arriba de tu casa. Bajó en la plaza y se fue pasando por el galpón.
+> Pasó por arriba de los que están trillando y, despacito, por arriba de tu casa. Bajó en la plaza, pasó por el galpón y siguió viaje.
 >
 > Mandáselo al que este año no pudo venir. Y contanos: ¿encontraste tu casa?
 >

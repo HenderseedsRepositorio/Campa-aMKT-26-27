@@ -152,7 +152,7 @@ Gracias a cada productor que nos abrió la tranquera, que nos llamó un domingo 
 — El equipo de Henderseeds`,
     hashtags: `${H} #FelicesFiestas`,
     horario: "18 h, solo en historias", pauta: "No.",
-    notas: ["El feed del 24/12 lo ocupa el reel de Papá Noel (rl0). Esta va de historia y de estado de WhatsApp."],
+    notas: ["El reel de Papá Noel (rl0) sale en el feed el 25/12. Esta va de historia y de estado de WhatsApp."],
     completar: ["Opcional: sumar al pizarrón un logro real del año (cantidad de lotes recorridos, productores nuevos, etc.)."] },
 
   { id: "v09", mes: "dic", semana: "2026-W53", fecha: "jue 31/12", eje: "gente", objeto: "almanaque", formato: "Placa",
@@ -202,11 +202,11 @@ Fuente: Red Nacional de Monitoreo de Dalbulus maidis, informe 56`,
     horario: "8–10 h", pauta: "No. Es noticia: vale por salir rápido.",
     notas: ["Repetirla cada vez que sale un informe nuevo: se cambia el número y los cuadraditos rojos. Sale cada 15 días aprox."] },
 
-  { id: "rl0", mes: "dic", semana: "2026-W52", fecha: "jue 24/12", eje: "gente", objeto: "reel", formato: "Reel 40 s",
+  { id: "rl0", mes: "dic", semana: "2026-W52", fecha: "vie 25/12", eje: "gente", objeto: "reel", formato: "Reel 40 s",
     titulo: "Reel: Papá Noel llega a Henderson", estado: "lista",
     copy: `¿Viste eso en el cielo de Henderson? 🎅
 
-Pasó por arriba de los que están trillando y, despacito, por arriba de tu casa. Bajó en la plaza y se fue pasando por el galpón.
+Pasó por arriba de los que están trillando y, despacito, por arriba de tu casa. Bajó en la plaza, pasó por el galpón y siguió viaje.
 
 Mandáselo al que este año no pudo venir. Y contanos: ¿encontraste tu casa?
 
